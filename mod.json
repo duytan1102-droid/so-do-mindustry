@@ -1,0 +1,10 @@
+{
+  "name": "so-do-cua-sep",
+  "displayName": "Trọn bộ sơ đồ của sếp",
+  "author": "sếp và cộng đồng",
+  "description": "179 sơ đồ có hướng dẫn tiếng Việt. Thẻ Sưu tầm là sơ đồ của cộng đồng, tác giả và nguồn ghi trong mô tả từng sơ đồ. Mod chỉ chứa sơ đồ, không đổi luật chơi.",
+  "version": "2.0",
+  "minGameVersion": "146",
+  "hidden": true,
+  "iosCompatible": true
+}
