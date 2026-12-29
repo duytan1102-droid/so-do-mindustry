@@ -1,6 +1,6 @@
 # Trọn bộ sơ đồ Mindustry
 
-207 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.12.
+207 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.13.
 
 ## Cài và cập nhật
 
@@ -20,98 +20,98 @@ Mod chỉ chứa sơ đồ, không đổi luật chơi. Đã thử trong lõi ga
 
 ## Danh sách
 
-Sơ đồ có tên tác giả là của cộng đồng; hướng dẫn đã viết lại bằng tiếng Việt, một số có chỉnh sửa.
+Sơ đồ có ghi nguồn là của cộng đồng; hướng dẫn đã viết lại bằng tiếng Việt, một số có chỉnh sửa.
 
 ### 01 Bệ phóng
 
 | Sơ đồ | Cỡ | Tác giả | Nguồn |
 |---|---|---|---|
-| 01 Phóng 1 - 4 bệ có vòm, kho nhô cạnh dưới | 13x14 |  |  |
-| 01 Phóng 2 - 4 bệ có vòm, kho ở góc | 13x15 |  |  |
-| 01 Phóng 3 - 4 bệ không vòm | 13x11 |  |  |
-| 01 Phóng 4 - 2 bệ dính core | 10x7 |  |  |
-| 01 Phóng 5 - 1 bệ dính core | 6x7 |  |  |
+| 01 Phóng 1 - 4 bệ có vòm, kho nhô cạnh dưới | 13x14 | Nông Duy Tân |  |
+| 01 Phóng 2 - 4 bệ có vòm, kho ở góc | 13x15 | Nông Duy Tân |  |
+| 01 Phóng 3 - 4 bệ không vòm | 13x11 | Nông Duy Tân |  |
+| 01 Phóng 4 - 2 bệ dính core | 10x7 | Nông Duy Tân |  |
+| 01 Phóng 5 - 1 bệ dính core | 6x7 | Nông Duy Tân |  |
 | 01 Phóng 6 - Trạm trung chuyển 6 bệ | 16x9 | iDupe | github.com/Topyrit/Telegram-scheme-pack |
-| 01 Phóng 7 - 8 bệ có vòm, 1 kho chạm core | 27x12 |  |  |
-| 01 Phóng 8 - 16 bệ có vòm, 1 kho chạm core | 29x23 |  |  |
-| 01 Phóng 9 - 8 bệ dùng dầu sẵn | 21x12 |  |  |
-| 01 Phóng 10 - 16 bệ dùng dầu sẵn | 21x24 |  |  |
-| 01 Phóng 11 - 4 bệ dùng dầu sẵn | 13x12 |  |  |
+| 01 Phóng 7 - 8 bệ có vòm, 1 kho chạm core | 27x12 | Nông Duy Tân |  |
+| 01 Phóng 8 - 16 bệ có vòm, 1 kho chạm core | 29x23 | Nông Duy Tân |  |
+| 01 Phóng 9 - 8 bệ dùng dầu sẵn | 21x12 | Nông Duy Tân |  |
+| 01 Phóng 10 - 16 bệ dùng dầu sẵn | 21x24 | Nông Duy Tân |  |
+| 01 Phóng 11 - 4 bệ dùng dầu sẵn | 13x12 | Nông Duy Tân |  |
 
 ### 02 Bãi đáp
 
 | Sơ đồ | Cỡ | Tác giả | Nguồn |
 |---|---|---|---|
-| 02 Đáp 1 - 4 bãi tự gọi hàng, kho ở góc | 11x13 |  |  |
-| 02 Đáp 2 - 4 bãi tự gọi hàng, kho nhô ra | 10x13 |  |  |
-| 02 Đáp 3 - 4 bãi chung 1 ô lọc | 11x9 |  |  |
-| 02 Đáp 4 - 4 bãi chung 1 ô lọc, kho nhô ra | 9x12 |  |  |
-| 02 Đáp 5 - 2 bãi dính core | 8x7 |  |  |
-| 02 Đáp 6 - 1 bãi dính core | 5x6 |  |  |
-| 02 Đáp 7 - 15 bãi đi chiến dịch, tự chiết nước | 28x19 |  |  |
-| 02 Đáp 8 - 4 bãi kèm điện vi sai và nước | 19x12 |  |  |
+| 02 Đáp 1 - 4 bãi tự gọi hàng, kho ở góc | 11x13 | Nông Duy Tân |  |
+| 02 Đáp 2 - 4 bãi tự gọi hàng, kho nhô ra | 10x13 | Nông Duy Tân |  |
+| 02 Đáp 3 - 4 bãi chung 1 ô lọc | 11x9 | Nông Duy Tân |  |
+| 02 Đáp 4 - 4 bãi chung 1 ô lọc, kho nhô ra | 9x12 | Nông Duy Tân |  |
+| 02 Đáp 5 - 2 bãi dính core | 8x7 | Nông Duy Tân |  |
+| 02 Đáp 6 - 1 bãi dính core | 5x6 | Nông Duy Tân |  |
+| 02 Đáp 7 - 15 bãi đi chiến dịch, tự chiết nước | 28x19 | Nông Duy Tân |  |
+| 02 Đáp 8 - 4 bãi kèm điện vi sai và nước | 19x12 | Nông Duy Tân |  |
 
 ### 03 Điện
 
 | Sơ đồ | Cỡ | Tác giả | Nguồn |
 |---|---|---|---|
-| 03 Điện 1 - 8 máy phát vi sai dính core | 12x21 |  |  |
-| 03 Điện 5 - Chống nổ lò thori | 3x2 |  |  |
-| 03 Điện 11 - 8 máy phát vi sai, quân chở hàng (có tường) | 15x18 |  |  |
-| 03 Điện 18 - 2 máy vi sai gọn, ghép bãi Đáp 4 | 10x7 |  |  |
-| 03 Điện 19 - Ắc quy vi sai, không hòa lưới | 12x11 |  |  |
-| 03 Điện 20 - Ắc quy vi sai, quân chở hàng, đặt xa core | 12x12 |  |  |
-| 03 Điện 21 - Ắc quy vi sai nhỏ 1.000 điện, quân chở hàng | 11x8 |  |  |
-| 03 Điện 22 - Ắc quy vi sai 3.000 điện, quân chở hàng | 16x12 |  |  |
+| 03 Điện 1 - 8 máy phát vi sai dính core | 12x21 | Nông Duy Tân |  |
+| 03 Điện 5 - Chống nổ lò thori | 3x2 | Nông Duy Tân |  |
+| 03 Điện 11 - 8 máy phát vi sai, quân chở hàng (có tường) | 15x18 | Nông Duy Tân |  |
+| 03 Điện 18 - 2 máy vi sai gọn, ghép bãi Đáp 4 | 10x7 | Nông Duy Tân |  |
+| 03 Điện 19 - Ắc quy vi sai, không hòa lưới | 12x11 | Nông Duy Tân |  |
+| 03 Điện 20 - Ắc quy vi sai, quân chở hàng, đặt xa core | 12x12 | Nông Duy Tân |  |
+| 03 Điện 21 - Ắc quy vi sai nhỏ 1.000 điện, quân chở hàng | 11x8 | Nông Duy Tân |  |
+| 03 Điện 22 - Ắc quy vi sai 3.000 điện, quân chở hàng | 16x12 | Nông Duy Tân |  |
 | 03 Điện 23 - 2 máy phát vi sai, đặt xa core | 8x6 | không ghi tên | https://mindustry-tool.com/en/schematics/019a6303-bdb9-7403-8d3d-6934e87a15c0 |
-| 03 Điện 24 - Bộ hòa lưới 3 nguồn, có công tắc | 7x16 |  |  |
-| 03 Điện 25 - Bộ hòa lưới 1 dàn, có công tắc | 7x8 |  |  |
-| 03 Điện 26 - 15 lò có vòm, bảng ngoài, có hòa lưới | 36x26 |  |  |
-| 03 Điện 27 - 10 lò có vòm, bản gọn, có hòa lưới | 26x24 |  |  |
-| 03 Điện 28 - 3 lò có vòm, bản gọn, có hòa lưới | 18x15 |  |  |
-| 03 Điện 29 - 1 lò có vòm, bản gọn, có hòa lưới | 14x11 |  |  |
-| 03 Điện 30 - 3 lò có vòm, dính core, có hòa lưới | 17x25 |  |  |
-| 03 Điện 31 - 1 lò có vòm, dính core, có hòa lưới | 14x16 |  |  |
-| 03 Điện 32 - 1 lò có vòm, 1 bãi đáp, có hòa lưới | 17x17 |  |  |
+| 03 Điện 24 - Bộ hòa lưới 3 nguồn, có công tắc | 7x16 | Nông Duy Tân |  |
+| 03 Điện 25 - Bộ hòa lưới 1 dàn, có công tắc | 7x8 | Nông Duy Tân |  |
+| 03 Điện 26 - 15 lò có vòm, bảng ngoài, có hòa lưới | 36x26 | Nông Duy Tân |  |
+| 03 Điện 27 - 10 lò có vòm, bản gọn, có hòa lưới | 26x24 | Nông Duy Tân |  |
+| 03 Điện 28 - 3 lò có vòm, bản gọn, có hòa lưới | 18x15 | Nông Duy Tân |  |
+| 03 Điện 29 - 1 lò có vòm, bản gọn, có hòa lưới | 14x11 | Nông Duy Tân |  |
+| 03 Điện 30 - 3 lò có vòm, dính core, có hòa lưới | 17x25 | Nông Duy Tân |  |
+| 03 Điện 31 - 1 lò có vòm, dính core, có hòa lưới | 14x16 | Nông Duy Tân |  |
+| 03 Điện 32 - 1 lò có vòm, 1 bãi đáp, có hòa lưới | 17x17 | Nông Duy Tân |  |
 
 ### 04 Lính cấp 5
 
 | Sơ đồ | Cỡ | Tác giả | Nguồn |
 |---|---|---|---|
-| 04 Lính 1 - T5 bộ binh trọn bộ | 27x22 |  |  |
-| 04 Lính 2 - T5 máy bay trọn bộ | 27x22 |  |  |
+| 04 Lính 1 - T5 bộ binh trọn bộ | 27x22 | Nông Duy Tân |  |
+| 04 Lính 2 - T5 máy bay trọn bộ | 27x22 | Nông Duy Tân |  |
 
 ### 05 Phụ trợ
 
 | Sơ đồ | Cỡ | Tác giả | Nguồn |
 |---|---|---|---|
-| 05 Phụ 1 - Trại bào tử 16 mỗi giây | 25x9 |  |  |
-| 05 Phụ 2 - Ép dầu 36 mỗi giây | 5x3 |  |  |
-| 05 Phụ 3 - Ép dầu 144 mỗi giây | 9x9 |  |  |
-| 05 Phụ 4 - Chất làm lạnh 250 mỗi giây | 9x18 |  |  |
-| 05 Phụ 5 - Vòm tăng tốc dính core | 3x6 |  |  |
-| 05 Phụ 6 - Kho lớn, đơn vị bay chở hàng | 6x4 |  |  |
-| 05 Phụ 7 - Quân đào titan, than, chì | 11x3 |  |  |
-| 05 Phụ 8 - Dầu nhỏ trên nền cát | 9x6 |  |  |
-| 05 Phụ 9 - Dầu nhỏ, nền nào cũng được | 10x10 |  |  |
-| 05 Phụ 10 - 4 máy khoan laser, quân chở về core | 8x8 |  |  |
+| 05 Phụ 1 - Trại bào tử 16 mỗi giây | 25x9 | Nông Duy Tân |  |
+| 05 Phụ 2 - Ép dầu 36 mỗi giây | 5x3 | Nông Duy Tân |  |
+| 05 Phụ 3 - Ép dầu 144 mỗi giây | 9x9 | Nông Duy Tân |  |
+| 05 Phụ 4 - Chất làm lạnh 250 mỗi giây | 9x18 | Nông Duy Tân |  |
+| 05 Phụ 5 - Vòm tăng tốc dính core | 3x6 | Nông Duy Tân |  |
+| 05 Phụ 6 - Kho lớn, đơn vị bay chở hàng | 6x4 | Nông Duy Tân |  |
+| 05 Phụ 7 - Quân đào titan, than, chì | 11x3 | Nông Duy Tân |  |
+| 05 Phụ 8 - Dầu nhỏ trên nền cát | 9x6 | Nông Duy Tân |  |
+| 05 Phụ 9 - Dầu nhỏ, nền nào cũng được | 10x10 | Nông Duy Tân |  |
+| 05 Phụ 10 - 4 máy khoan laser, quân chở về core | 8x8 | Nông Duy Tân |  |
 
 ### 06 Sản xuất
 
 | Sơ đồ | Cỡ | Tác giả | Nguồn |
 |---|---|---|---|
-| 06 01 Than chì, không cần điện | 7x5 |  |  |
-| 06 02 Silicon nhỏ | 7x5 |  |  |
-| 06 03 Thủy tinh nhỏ | 7x5 |  |  |
-| 06 04 Nhiệt thạch | 7x5 |  |  |
-| 06 05 Chất nổ | 7x5 |  |  |
-| 06 06 Nhựa | 7x5 |  |  |
-| 06 07 Than từ bào tử | 7x5 |  |  |
-| 06 08 Cát từ phế liệu | 5x5 |  |  |
-| 06 09 Silicon 3 máy lớn | 9x7 |  |  |
-| 06 10 Than chì 3 máy lớn | 9x8 |  |  |
-| 06 11 Hợp kim 3 lò | 9x7 |  |  |
-| 06 12 Sợi lượng tử 4 máy | 7x5 |  |  |
+| 06 01 Than chì, không cần điện | 7x5 | Nông Duy Tân |  |
+| 06 02 Silicon nhỏ | 7x5 | Nông Duy Tân |  |
+| 06 03 Thủy tinh nhỏ | 7x5 | Nông Duy Tân |  |
+| 06 04 Nhiệt thạch | 7x5 | Nông Duy Tân |  |
+| 06 05 Chất nổ | 7x5 | Nông Duy Tân |  |
+| 06 06 Nhựa | 7x5 | Nông Duy Tân |  |
+| 06 07 Than từ bào tử | 7x5 | Nông Duy Tân |  |
+| 06 08 Cát từ phế liệu | 5x5 | Nông Duy Tân |  |
+| 06 09 Silicon 3 máy lớn | 9x7 | Nông Duy Tân |  |
+| 06 10 Than chì 3 máy lớn | 9x8 | Nông Duy Tân |  |
+| 06 11 Hợp kim 3 lò | 9x7 | Nông Duy Tân |  |
+| 06 12 Sợi lượng tử 4 máy | 7x5 | Nông Duy Tân |  |
 | 06 13 Silicon 7 lò lớn | 13x11 | HUYVIESEA | https://mindustry-tool.com/en/schematics/019d2a8b-1665-71d8-8897-2c47f8e436b4 |
 | 06 14 Silicon 12 lò nhỏ | 8x11 | không ghi tên (trong sơ đồ: ULTIMATEN) | https://mindustry-tool.com/en/schematics/019b915d-f799-73f4-913a-974309d42c66 |
 | 06 15 Thủy tinh 28 lò | 9x24 | hh_, ngheo_doi làm lại | https://mindustry-tool.com/en/schematics/01a21bdd-c2cb-751a-9263-120625a6073c |
@@ -124,8 +124,8 @@ Sơ đồ có tên tác giả là của cộng đồng; hướng dẫn đã vi�
 | 06 22 Nhựa mini 8x6, tự khoan dầu | 8x6 | Seabwoorzy | gói CMD Scheme Pack (foxit, QE clan) |
 | 06 23 Hợp kim 3 lò, sợi lượng tử 3 máy | 8x9 | Giselle | github.com/Topyrit/Telegram-scheme-pack |
 | 06 24 Sợi lượng tử 9 máy | 10x9 | pObORnik | github.com/Topyrit/Telegram-scheme-pack |
-| 06 25 Chất nổ từ than và bào tử | 9x6 |  |  |
-| 06 26 Chất nổ cỡ lớn 900 mỗi phút | 25x9 |  |  |
+| 06 25 Chất nổ từ than và bào tử | 9x6 | Nông Duy Tân |  |
+| 06 26 Chất nổ cỡ lớn 900 mỗi phút | 25x9 | Nông Duy Tân |  |
 | 06 27 Chất nổ tự túc trên cát thường | 13x16 | mudol, có người sửa lại; em nối phần core | https://mindustry-tool.com/en/schematics/019a6301-c120-7782-bef6-cce47062d882 |
 | 06 28 Hợp kim 5 lò, có tăng tốc | 11x7 | không ghi tên | https://mindustry-tool.com/en/schematics/019b0814-731f-7229-aba8-1733f77972e9 |
 | 06 29 Hợp kim 14 lò có vòm | 15x16 | Username, Absolute, Yo | https://mindustry-tool.com/en/schematics/019a6304-72da-7d32-b237-67df926d7515 |
@@ -238,7 +238,7 @@ Sơ đồ có tên tác giả là của cộng đồng; hướng dẫn đã vi�
 
 | Sơ đồ | Cỡ | Tác giả | Nguồn |
 |---|---|---|---|
-| 09 Thủ 1 - Pháo dính core, hợp kim và sợi lượng tử | 12x10 |  |  |
+| 09 Thủ 1 - Pháo dính core, hợp kim và sợi lượng tử | 12x10 | Nông Duy Tân |  |
 | 09 Thủ 2 - 4 pháo Ripple | 6x7 | không ghi tên | https://mindustry-tool.com/en/schematics/019a6302-b894-70a2-9af9-f2039a232565 |
 | 09 Thủ 3 - 4 pháo Cyclone | 6x8 | không ghi tên | https://mindustry-tool.com/en/schematics/019a6301-ed9b-7bd3-9ebf-8259b580282b |
 | 09 Thủ 4 - 4 pháo Salvo | 5x5 | Plague | https://mindustryschematics.com/schematics/63bc831a9c10c2d91daee974 |
@@ -264,7 +264,7 @@ Sơ đồ có tên tác giả là của cộng đồng; hướng dẫn đã vi�
 | 10 Tiện ích 2 - Mạng Poly về core | 3x2 | BunsWoW | https://mindustry-tool.com/en/schematics/019d15a6-c72c-75c3-b433-550b65eef179 |
 | 10 Tiện ích 3 - Bảng theo dõi core | 10x17 | Pineapple Bread và nhiều người | https://mindustry-tool.com/en/schematics/019c845f-3bef-740b-8e86-c26917e034f4 |
 | 10 Tiện ích 4 - Một bộ xử lý nuôi cả cụm máy | 3x2 | đăng trên mindustry-tool.com với tên Universal Hauler V1 | https://mindustry-tool.com/en/schematics/019f9e55-7cad-71fa-9b31-317932e4bb1e |
-| 10 Tiện ích 5 - Gỡ khóa và đếm quân chở hàng | 2x2 |  |  |
+| 10 Tiện ích 5 - Gỡ khóa và đếm quân chở hàng | 2x2 | Nông Duy Tân |  |
 | 10 Tiện ích 6 - Bảng điện của lưới | 6x7 | VN_Shar (Việt Nam) | https://mindustry-tool.com/en/schematics/019a6304-48c8-7ad3-a536-a566f666bc6e |
 
 ### 11 Core lúc phóng
