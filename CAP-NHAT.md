@@ -1,6 +1,6 @@
-# Mod NDT, bản 2.26
+# Mod NDT, bản 2.27
 
-297 sơ đồ Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản này gộp mọi thay đổi từ 2.21 đến 2.26.
+297 sơ đồ Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản này gộp mọi thay đổi từ 2.21 đến 2.27.
 
 ## Mới
 - **Bệ phóng đặt xa core.** Phóng 13 là dàn 16 bệ có vòm, đặt đâu cũng được, cách trạm gửi tối đa 55 ô, khoảng 7.000 hàng/phút khi kho đã đầy.
@@ -15,10 +15,13 @@
 - **Sản xuất 71B:** silicon trên cát thường, đặt rời, xếp chồng nhiều tầng được.
 
 ## Tốt hơn
+- Silicon 09, 13, 14, 43 và 75 tăng khoảng 50% nhờ gắn thêm một máy tăng tốc ở mặt xa core. Bản zin giữ nguyên gốc, riêng số 75 không có bản zin.
+- Silicon 32: không có Flare vẫn chạy 5.700/phút, trước chỉ 320. Có Flare vẫn 14.000/phút.
 - Silicon 71 và 71B: khoảng 2.800/phút khi có sợi lượng tử, trước là 1.900. Hết sợi vẫn chạy 1.900.
 - Tên mod hiển thị là NDT.
 
 ## Đã sửa
+- Công tắc bộ bảo vệ của Silicon 32 không còn bị mạch khác bật nhầm.
 - Bộ bảo vệ không còn chắn mặt áp core, ghép như bản zin.
 - Phóng 13 không còn thiếu điện ở máy nhận bào tử (lỗi của bản 2.21).
 

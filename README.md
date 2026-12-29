@@ -1,9 +1,10 @@
 # NDT
 
-297 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.26.
+297 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.27.
 
-## Có gì mới trong bản 2.26
+## Có gì mới trong bản 2.27
 
+- Silicon nhanh hơn: số 09, 13, 14, 43, 75 tăng khoảng 50%. Số 32 không còn bắt buộc có Flare.
 - Dàn 16 bệ phóng đặt xa core (Phóng 13), khoảng 7.000 hàng/phút, kèm 4 kiểu trạm gửi: Phóng 12, 12B, 12C, 12D.
 - Core còn ít loại hàng nào thì trạm ngừng xuất riêng loại đó.
 - 83 sơ đồ tự ngừng khi core sắp cạn. Bản không có bộ bảo vệ có đuôi "zin".
@@ -142,7 +143,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 06 12 Sợi lượng tử 4 máy - zin | 7x5 | Tác giả: Nông Duy Tân |
 | 06 13 Silicon 7 lò lớn | 13x13 | Sưu tầm |
 | 06 13 Silicon 7 lò lớn - zin | 13x11 | Sưu tầm |
-| 06 14 Silicon 12 lò nhỏ | 9x11 | Sưu tầm |
+| 06 14 Silicon 12 lò nhỏ | 10x11 | Sưu tầm |
 | 06 14 Silicon 12 lò nhỏ - zin | 8x11 | Sưu tầm |
 | 06 15 Thủy tinh 28 lò | 10x24 | Sưu tầm |
 | 06 15 Thủy tinh 28 lò - zin | 9x24 | Sưu tầm |
@@ -175,7 +176,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 06 30 Hợp kim 25 lò có vòm - zin | 25x20 | Sưu tầm |
 | 06 31 Silicon 5 lò lớn, tự ngừng | 8x15 | Sưu tầm |
 | 06 31 Silicon 5 lò lớn, tự ngừng - zin | 7x15 | Sưu tầm |
-| 06 32 Silicon 18 lò lớn có vòm | 31x13 | Sưu tầm |
+| 06 32 Silicon 18 lò lớn có vòm | 31x15 | Sưu tầm |
 | 06 32 Silicon 18 lò lớn có vòm - zin | 31x13 | Sưu tầm |
 | 06 33 Silicon 3 lò lớn kèm sợi lượng tử | 9x10 | Sưu tầm |
 | 06 33 Silicon 3 lò lớn kèm sợi lượng tử - zin | 8x10 | Sưu tầm |
@@ -255,7 +256,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 06 72 Nhiệt thạch tự túc trên cát thường | 11x11 | Sưu tầm |
 | 06 73 Chất nổ mini, dải mỏng 15x4 | 15x4 | Sưu tầm |
 | 06 74 Silicon mini 7x7 | 7x7 | Sưu tầm |
-| 06 75 Silicon mini 13x7, 1.600 mỗi phút | 13x7 | Sưu tầm |
+| 06 75 Silicon mini 13x9, 2.400 mỗi phút | 13x9 | Sưu tầm |
 | 06 76 Thủy tinh mini 3x3 | 3x3 | Sưu tầm |
 | 06 77 Thủy tinh mini 5x5 | 5x5 | Sưu tầm |
 | 06 78 Thủy tinh mini 5x7 | 5x7 | Sưu tầm |
