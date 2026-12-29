@@ -1,6 +1,6 @@
 # Trọn bộ sơ đồ Mindustry
 
-211 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.7.
+214 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.8.
 
 ## Cài và cập nhật
 
@@ -78,6 +78,9 @@ Sơ đồ có tên tác giả là của cộng đồng; hướng dẫn đã vi�
 | 03 Điện 24 - Bộ hòa lưới 3 nguồn, có công tắc | 7x16 |  |  |
 | 03 Điện 25 - Bộ hòa lưới 1 dàn, có công tắc | 7x8 |  |  |
 | 03 Điện 26 - 15 lò có vòm, bảng ngoài, có hòa lưới | 36x26 |  |  |
+| 03 Điện 27 - 10 lò có vòm, bản gọn, có hòa lưới | 26x24 |  |  |
+| 03 Điện 28 - 3 lò có vòm, bản gọn, có hòa lưới | 18x15 |  |  |
+| 03 Điện 29 - 1 lò có vòm, bản gọn, có hòa lưới | 14x11 |  |  |
 
 ### 04 Lính cấp 5
 
