@@ -1,9 +1,9 @@
 {
   "name": "so-do-cua-sep",
-  "displayName": "SodocuaNongDuyTan",
+  "displayName": "NDT",
   "author": "Nông Duy Tân và cộng đồng",
-  "description": "211 sơ đồ có hướng dẫn tiếng Việt. Lọc theo thẻ biểu tượng tài nguyên, quân, máy. Thẻ Sưu tầm là sơ đồ của cộng đồng, do Nông Duy Tân tuyển chọn và Việt hóa. Mod chỉ chứa sơ đồ, không đổi luật chơi.",
-  "version": "2.23",
+  "description": "296 sơ đồ có hướng dẫn tiếng Việt. Lọc theo thẻ biểu tượng tài nguyên, quân, máy. Thẻ Sưu tầm là sơ đồ của cộng đồng, do Nông Duy Tân tuyển chọn và Việt hóa. Mod chỉ chứa sơ đồ, không đổi luật chơi.",
+  "version": "2.24",
   "minGameVersion": "146",
   "hidden": true,
   "iosCompatible": true

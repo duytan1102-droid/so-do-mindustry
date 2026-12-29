@@ -1,6 +1,6 @@
-# SodocuaNongDuyTan
+# NDT
 
-211 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.23.
+296 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.24.
 
 ## Cài và cập nhật
 
@@ -15,6 +15,8 @@ Muốn cập nhật thì nhập lại như trên.
 - Mỗi sơ đồ có thẻ là **biểu tượng** của thứ nó làm ra: silicon, chất nổ, nhiệt thạch, hợp kim, Zenith, Poly, lò động lực... Bấm biểu tượng trong hàng thẻ là ra hết sơ đồ của thứ đó.
 - Thẻ **Mini dính core**: sơ đồ nhỏ, đặt sát core, dễ xây.
 - Thẻ **Core phóng**: bộ core để chọn lúc phóng sang khu mới. Game chỉ hiện sơ đồ đúng loại core và đã mở khóa đủ khối.
+
+- Thẻ **Bản zin**: bản không có bộ bảo vệ tài nguyên. Bản cùng tên không có chữ zin sẽ tự ngừng khi core sắp cạn. Mặt áp core của hai bản giống nhau.
 
 Mod chỉ chứa sơ đồ, không đổi luật chơi. Đã thử trong lõi game v160.9, chưa thử hết trên điện thoại.
 
@@ -39,6 +41,8 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 01 Phóng 11 - 4 bệ dùng dầu sẵn | 13x12 | Tác giả: Nông Duy Tân |
 | 01 Phóng 12 - Trạm gửi cho 16 bệ xa core, kho ở góc | 10x10 | Tác giả: Nông Duy Tân |
 | 01 Phóng 12B - Trạm gửi ghép góc core đã kín kho | 11x10 | Tác giả: Nông Duy Tân |
+| 01 Phóng 12C - Trạm gửi cổ hẹp, khe 2 ô | 10x6 | Tác giả: Nông Duy Tân |
+| 01 Phóng 12D - Trạm gửi cổ hẹp, khe 1 ô | 10x8 | Tác giả: Nông Duy Tân |
 | 01 Phóng 13 - 16 bệ có vòm, đặt xa core | 29x29 | Tác giả: Nông Duy Tân |
 
 ### 02 Bãi đáp
@@ -104,75 +108,137 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | Sơ đồ | Cỡ | Ghi chú |
 |---|---|---|
 | 06 01 Than chì, không cần điện | 7x5 | Tác giả: Nông Duy Tân |
+| 06 01 Than chì, không cần điện - zin | 7x5 | Tác giả: Nông Duy Tân |
 | 06 02 Silicon nhỏ | 7x5 | Tác giả: Nông Duy Tân |
+| 06 02 Silicon nhỏ - zin | 7x5 | Tác giả: Nông Duy Tân |
 | 06 03 Thủy tinh nhỏ | 7x5 | Tác giả: Nông Duy Tân |
+| 06 03 Thủy tinh nhỏ - zin | 7x5 | Tác giả: Nông Duy Tân |
 | 06 04 Nhiệt thạch | 7x5 | Tác giả: Nông Duy Tân |
+| 06 04 Nhiệt thạch - zin | 7x5 | Tác giả: Nông Duy Tân |
 | 06 05 Chất nổ | 7x5 | Tác giả: Nông Duy Tân |
+| 06 05 Chất nổ - zin | 7x5 | Tác giả: Nông Duy Tân |
 | 06 06 Nhựa | 7x5 | Tác giả: Nông Duy Tân |
+| 06 06 Nhựa - zin | 7x5 | Tác giả: Nông Duy Tân |
 | 06 07 Than từ bào tử | 7x5 | Tác giả: Nông Duy Tân |
+| 06 07 Than từ bào tử - zin | 7x5 | Tác giả: Nông Duy Tân |
 | 06 08 Cát từ phế liệu | 5x5 | Tác giả: Nông Duy Tân |
+| 06 08 Cát từ phế liệu - zin | 5x5 | Tác giả: Nông Duy Tân |
 | 06 09 Silicon 3 máy lớn | 9x7 | Tác giả: Nông Duy Tân |
+| 06 09 Silicon 3 máy lớn - zin | 9x7 | Tác giả: Nông Duy Tân |
 | 06 10 Than chì 3 máy lớn | 9x8 | Tác giả: Nông Duy Tân |
+| 06 10 Than chì 3 máy lớn - zin | 9x8 | Tác giả: Nông Duy Tân |
 | 06 11 Hợp kim 3 lò | 9x7 | Tác giả: Nông Duy Tân |
+| 06 11 Hợp kim 3 lò - zin | 9x7 | Tác giả: Nông Duy Tân |
 | 06 12 Sợi lượng tử 4 máy | 7x5 | Tác giả: Nông Duy Tân |
-| 06 13 Silicon 7 lò lớn | 13x12 | Sưu tầm |
-| 06 14 Silicon 12 lò nhỏ | 10x12 | Sưu tầm |
+| 06 12 Sợi lượng tử 4 máy - zin | 7x5 | Tác giả: Nông Duy Tân |
+| 06 13 Silicon 7 lò lớn | 13x13 | Sưu tầm |
+| 06 13 Silicon 7 lò lớn - zin | 13x11 | Sưu tầm |
+| 06 14 Silicon 12 lò nhỏ | 9x11 | Sưu tầm |
+| 06 14 Silicon 12 lò nhỏ - zin | 8x11 | Sưu tầm |
 | 06 15 Thủy tinh 28 lò | 10x24 | Sưu tầm |
+| 06 15 Thủy tinh 28 lò - zin | 9x24 | Sưu tầm |
 | 06 16 Hợp kim 6 lò | 9x11 | Sưu tầm |
-| 06 17 Hợp kim và sợi lượng tử | 10x8 | Sưu tầm |
+| 06 16 Hợp kim 6 lò - zin | 9x11 | Sưu tầm |
+| 06 17 Hợp kim và sợi lượng tử | 10x9 | Sưu tầm |
+| 06 17 Hợp kim và sợi lượng tử - zin | 9x8 | Sưu tầm |
 | 06 18 Sợi lượng tử 5 máy | 5x8 | Sưu tầm |
+| 06 18 Sợi lượng tử 5 máy - zin | 5x8 | Sưu tầm |
 | 06 19 Silicon 3 máy lớn, có tăng tốc | 8x10 | Sưu tầm |
-| 06 20 Silicon 7 máy lớn dính core | 12x13 | Sưu tầm |
+| 06 19 Silicon 3 máy lớn, có tăng tốc - zin | 7x10 | Sưu tầm |
+| 06 20 Silicon 7 máy lớn dính core | 13x13 | Sưu tầm |
+| 06 20 Silicon 7 máy lớn dính core - zin | 11x13 | Sưu tầm |
 | 06 21 Than chì mini 6x9 | 6x9 | Sưu tầm |
 | 06 22 Nhựa mini 8x6, tự khoan dầu | 8x6 | Sưu tầm |
-| 06 23 Hợp kim 3 lò, sợi lượng tử 3 máy | 9x9 | Sưu tầm |
+| 06 23 Hợp kim 3 lò, sợi lượng tử 3 máy | 9x10 | Sưu tầm |
+| 06 23 Hợp kim 3 lò, sợi lượng tử 3 máy - zin | 8x9 | Sưu tầm |
 | 06 24 Sợi lượng tử 9 máy | 10x9 | Sưu tầm |
+| 06 24 Sợi lượng tử 9 máy - zin | 10x9 | Sưu tầm |
 | 06 25 Chất nổ từ than và bào tử | 9x6 | Tác giả: Nông Duy Tân |
+| 06 25 Chất nổ từ than và bào tử - zin | 9x6 | Tác giả: Nông Duy Tân |
 | 06 26 Chất nổ cỡ lớn 900 mỗi phút | 25x9 | Tác giả: Nông Duy Tân |
+| 06 26 Chất nổ cỡ lớn 900 mỗi phút - zin | 25x9 | Tác giả: Nông Duy Tân |
 | 06 27 Chất nổ tự túc trên cát thường | 13x16 | Sưu tầm |
 | 06 28 Hợp kim 5 lò, có tăng tốc | 11x7 | Sưu tầm |
-| 06 29 Hợp kim 14 lò có vòm | 15x17 | Sưu tầm |
+| 06 28 Hợp kim 5 lò, có tăng tốc - zin | 11x7 | Sưu tầm |
+| 06 29 Hợp kim 14 lò có vòm | 15x16 | Sưu tầm |
+| 06 29 Hợp kim 14 lò có vòm - zin | 15x16 | Sưu tầm |
 | 06 30 Hợp kim 25 lò có vòm | 25x20 | Sưu tầm |
+| 06 30 Hợp kim 25 lò có vòm - zin | 25x20 | Sưu tầm |
 | 06 31 Silicon 5 lò lớn, tự ngừng | 8x15 | Sưu tầm |
-| 06 32 Silicon 18 lò lớn có vòm | 35x13 | Sưu tầm |
-| 06 33 Silicon 3 lò lớn kèm sợi lượng tử | 8x10 | Sưu tầm |
-| 06 34 Sợi lượng tử 18 máy có vòm | 11x18 | Sưu tầm |
-| 06 35 Thủy tinh 14 lò | 8x14 | Sưu tầm |
-| 06 36 Thủy tinh nhỏ gọn 8x7 | 8x7 | Sưu tầm |
-| 06 37 Than chì 5 máy ép lớn | 12x9 | Sưu tầm |
-| 06 38 Than chì 18 máy ép lớn | 16x23 | Sưu tầm |
-| 06 39 Nhiệt thạch 36 máy | 13x21 | Sưu tầm |
+| 06 31 Silicon 5 lò lớn, tự ngừng - zin | 7x15 | Sưu tầm |
+| 06 32 Silicon 18 lò lớn có vòm | 31x13 | Sưu tầm |
+| 06 32 Silicon 18 lò lớn có vòm - zin | 31x13 | Sưu tầm |
+| 06 33 Silicon 3 lò lớn kèm sợi lượng tử | 9x10 | Sưu tầm |
+| 06 33 Silicon 3 lò lớn kèm sợi lượng tử - zin | 8x10 | Sưu tầm |
+| 06 34 Sợi lượng tử 18 máy có vòm | 13x17 | Sưu tầm |
+| 06 34 Sợi lượng tử 18 máy có vòm - zin | 11x17 | Sưu tầm |
+| 06 35 Thủy tinh 14 lò | 9x13 | Sưu tầm |
+| 06 35 Thủy tinh 14 lò - zin | 8x13 | Sưu tầm |
+| 06 36 Thủy tinh nhỏ gọn 7x5 - zin | 7x5 | Sưu tầm |
+| 06 36 Thủy tinh nhỏ gọn 8x5 | 8x5 | Sưu tầm |
+| 06 37 Than chì 5 máy ép lớn | 12x10 | Sưu tầm |
+| 06 37 Than chì 5 máy ép lớn - zin | 12x9 | Sưu tầm |
+| 06 38 Than chì 18 máy ép lớn | 18x22 | Sưu tầm |
+| 06 38 Than chì 18 máy ép lớn - zin | 16x22 | Sưu tầm |
+| 06 39 Nhiệt thạch 36 máy | 15x20 | Sưu tầm |
+| 06 39 Nhiệt thạch 36 máy - zin | 13x20 | Sưu tầm |
 | 06 40 Chất nổ 16 máy, tự trồng bào tử, đặt giữa core | 29x20 | Cải tiến: Nông Duy Tân |
-| 06 40B Chất nổ 8 máy, bản nhỏ bằng nửa | 15x20 | Cải tiến: Nông Duy Tân |
+| 06 40 Chất nổ 16 máy, tự trồng bào tử, đặt giữa core - zin | 29x20 | Cải tiến: Nông Duy Tân |
+| 06 40B Chất nổ 8 máy, bản nhỏ bằng nửa | 16x20 | Cải tiến: Nông Duy Tân |
+| 06 40B Chất nổ 8 máy, bản nhỏ bằng nửa - zin | 14x20 | Cải tiến: Nông Duy Tân |
 | 06 40C Chất nổ cỡ nhỏ nhất 14x14 | 14x14 | Cải tiến: Nông Duy Tân |
+| 06 40C Chất nổ cỡ nhỏ nhất 14x14 - zin | 14x14 | Cải tiến: Nông Duy Tân |
 | 06 41 Cát từ phế liệu 19 máy | 8x10 | Sưu tầm |
-| 06 42 3 trong 1: hợp kim, thủy tinh, sợi | 12x9 | Sưu tầm |
+| 06 41 Cát từ phế liệu 19 máy - zin | 8x10 | Sưu tầm |
+| 06 42 3 trong 1: hợp kim, thủy tinh, sợi | 11x10 | Sưu tầm |
+| 06 42 3 trong 1: hợp kim, thủy tinh, sợi - zin | 11x9 | Sưu tầm |
 | 06 43 Silicon 7 lò nhỏ, ít điện | 8x9 | Sưu tầm |
-| 06 44 Silicon lớn trên cát đen | 13x24 | Sưu tầm |
+| 06 43 Silicon 7 lò nhỏ, ít điện - zin | 8x9 | Sưu tầm |
+| 06 44 Silicon lớn trên cát đen | 13x22 | Sưu tầm |
+| 06 44 Silicon lớn trên cát đen - zin | 13x22 | Sưu tầm |
 | 06 45 Silicon cực lớn trên cát đen, 4 cụm quanh core | 49x49 | Sưu tầm |
+| 06 45 Silicon cực lớn trên cát đen, 4 cụm quanh core - zin | 49x49 | Sưu tầm |
 | 06 46 Silicon 8 lò lớn, tự làm nhiệt thạch | 21x9 | Tác giả: Nông Duy Tân |
+| 06 46 Silicon 8 lò lớn, tự làm nhiệt thạch - zin | 21x9 | Tác giả: Nông Duy Tân |
 | 06 47 Silicon 6 lò nhỏ trên cát đen, không cần core cấp | 12x12 | Sưu tầm |
 | 06 48 Than 11 máy trên cát đen | 13x11 | Sưu tầm |
 | 06 49 Than 8 máy trên cát đen, gọn 10x9 | 10x10 | Sưu tầm |
 | 06 50 Than chì trên cát đen | 18x12 | Sưu tầm |
 | 06 51 Thủy tinh tự đào cát, 6 lò | 12x17 | Sưu tầm |
-| 06 52 Nhựa nhỏ gọn trên cát đen | 13x12 | Sưu tầm |
-| 06 53 Nhựa có vòm, tự ép dầu | 19x20 | Sưu tầm |
+| 06 51 Thủy tinh tự đào cát, 6 lò - zin | 12x17 | Sưu tầm |
+| 06 52 Nhựa nhỏ gọn trên cát đen | 12x12 | Sưu tầm |
+| 06 52 Nhựa nhỏ gọn trên cát đen - zin | 12x10 | Sưu tầm |
+| 06 53 Nhựa có vòm, tự ép dầu | 21x19 | Sưu tầm |
+| 06 53 Nhựa có vòm, tự ép dầu - zin | 19x19 | Sưu tầm |
 | 06 54 Nhựa cực lớn trên cát đen | 29x35 | Sưu tầm |
+| 06 54 Nhựa cực lớn trên cát đen - zin | 29x35 | Sưu tầm |
 | 06 55 Silicon 3 lò lớn, siêu gọn 7x10 | 7x10 | Sưu tầm |
-| 06 56 Silicon 13 lò nhỏ, ít điện | 11x12 | Sưu tầm |
-| 06 57 Than chì 9 máy ép lớn, 4.400 mỗi phút | 15x12 | Sưu tầm |
+| 06 55 Silicon 3 lò lớn, siêu gọn 7x10 - zin | 7x10 | Sưu tầm |
+| 06 56 Silicon 13 lò nhỏ, ít điện | 11x11 | Sưu tầm |
+| 06 56 Silicon 13 lò nhỏ, ít điện - zin | 11x10 | Sưu tầm |
+| 06 57 Than chì 9 máy ép lớn, 4.400 mỗi phút | 14x14 | Sưu tầm |
+| 06 57 Than chì 9 máy ép lớn, 4.400 mỗi phút - zin | 14x12 | Sưu tầm |
 | 06 58 Thủy tinh 10 lò, tự đào cát | 10x13 | Sưu tầm |
-| 06 59 Thủy tinh 38 lò, cực lớn | 17x20 | Sưu tầm |
+| 06 58 Thủy tinh 10 lò, tự đào cát - zin | 10x13 | Sưu tầm |
+| 06 59 Thủy tinh 38 lò, cực lớn | 19x19 | Sưu tầm |
+| 06 59 Thủy tinh 38 lò, cực lớn - zin | 17x19 | Sưu tầm |
 | 06 60 Sợi lượng tử 9 máy, tự đào cát | 14x13 | Sưu tầm |
+| 06 60 Sợi lượng tử 9 máy, tự đào cát - zin | 14x13 | Sưu tầm |
 | 06 61 Sợi lượng tử 4 máy, siêu gọn 7x5 | 7x5 | Sưu tầm |
+| 06 61 Sợi lượng tử 4 máy, siêu gọn 7x5 - zin | 7x5 | Sưu tầm |
 | 06 62 Hợp kim, tự nấu silicon trên cát đen | 11x13 | Sưu tầm |
-| 06 63 Hợp kim gọn 7x12 | 7x12 | Sưu tầm |
-| 06 64 Nhiệt thạch 9 máy, gọn 8x8 | 8x8 | Sưu tầm |
+| 06 62 Hợp kim, tự nấu silicon trên cát đen - zin | 11x13 | Sưu tầm |
+| 06 63 Hợp kim gọn 7x11 - zin | 7x11 | Sưu tầm |
+| 06 63 Hợp kim gọn 8x11 | 8x11 | Sưu tầm |
+| 06 64 Nhiệt thạch 9 máy, gọn 7x8 - zin | 7x8 | Sưu tầm |
+| 06 64 Nhiệt thạch 9 máy, gọn 7x9 | 7x9 | Sưu tầm |
 | 06 65 Nhiệt thạch có tăng tốc, 1.300 mỗi phút | 13x8 | Sưu tầm |
+| 06 65 Nhiệt thạch có tăng tốc, 1.300 mỗi phút - zin | 13x8 | Sưu tầm |
 | 06 66 Than cực lớn trên cát đen, 4.000 mỗi phút | 20x17 | Sưu tầm |
 | 06 67 Nhựa 6 máy trên cát đen | 16x9 | Sưu tầm |
+| 06 67 Nhựa 6 máy trên cát đen - zin | 16x9 | Sưu tầm |
 | 06 68 Phân rã phế liệu ra titan, thori | 10x19 | Sưu tầm |
+| 06 68 Phân rã phế liệu ra titan, thori - zin | 9x19 | Sưu tầm |
 | 06 69 Khoan cát 15 máy có vòm | 19x18 | Sưu tầm |
 | 06 70 Khoan cát 2.300 mỗi phút, 9x10 | 9x10 | Sưu tầm |
 | 06 71 Silicon lớn trên cát thường, dễ ghép | 23x14 | Sưu tầm |
@@ -194,33 +260,54 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 
 | Sơ đồ | Cỡ | Ghi chú |
 |---|---|---|
-| 07 01 T5 từ đầu đến cuối | 25x19 | Sưu tầm |
-| 07 02 T3 liên tục | 17x18 | Sưu tầm |
-| 07 03 Làm Poly | 8x8 | Sưu tầm |
-| 07 04 T5 lấy hàng từ core | 18x27 | Sưu tầm |
-| 07 05 T4 lấy hàng từ core | 11x19 | Sưu tầm |
-| 07 06 Làm Mega | 10x10 | Sưu tầm |
+| 07 01 T5 từ đầu đến cuối | 25x20 | Sưu tầm |
+| 07 01 T5 từ đầu đến cuối - zin | 25x18 | Sưu tầm |
+| 07 02 T3 liên tục | 19x17 | Sưu tầm |
+| 07 02 T3 liên tục - zin | 17x17 | Sưu tầm |
+| 07 03 Làm Poly | 8x9 | Sưu tầm |
+| 07 03 Làm Poly - zin | 7x8 | Sưu tầm |
+| 07 04 T5 lấy hàng từ core | 20x26 | Sưu tầm |
+| 07 04 T5 lấy hàng từ core - zin | 18x26 | Sưu tầm |
+| 07 05 T4 lấy hàng từ core | 13x18 | Sưu tầm |
+| 07 05 T4 lấy hàng từ core - zin | 11x18 | Sưu tầm |
+| 07 06 Làm Mega | 11x9 | Sưu tầm |
+| 07 06 Làm Mega - zin | 10x9 | Sưu tầm |
 | 07 07 Làm Zenith | 9x13 | Sưu tầm |
-| 07 08 Dagger số lượng lớn | 8x28 | Sưu tầm |
-| 07 09 Atrax kèm silicon | 13x18 | Sưu tầm |
-| 07 10 Poly và Mono loại nhỏ | 8x14 | Sưu tầm |
+| 07 07 Làm Zenith - zin | 8x13 | Sưu tầm |
+| 07 08 Dagger số lượng lớn | 9x27 | Sưu tầm |
+| 07 08 Dagger số lượng lớn - zin | 8x27 | Sưu tầm |
+| 07 09 Atrax kèm silicon | 12x18 | Sưu tầm |
+| 07 09 Atrax kèm silicon - zin | 12x18 | Sưu tầm |
+| 07 10 Poly và Mono loại nhỏ | 8x10 | Sưu tầm |
+| 07 10 Poly và Mono loại nhỏ - zin | 7x10 | Sưu tầm |
 | 07 11 Zenith và Mega, đặt xa core | 10x11 | Sưu tầm |
 | 07 12 Flare, Horizon, Mono, Poly, đặt xa core | 8x9 | Sưu tầm |
 | 07 13 Flare và Mono, đặt xa core | 7x6 | Sưu tầm |
 | 07 14 Mega, đặt xa core, ít điện | 6x11 | Sưu tầm |
 | 07 15 Zenith cực nhanh, 6 dây chuyền | 27x25 | Sưu tầm |
+| 07 15 Zenith cực nhanh, 6 dây chuyền - zin | 27x25 | Sưu tầm |
 | 07 16 Zenith nhanh, 3 dây chuyền | 19x18 | Sưu tầm |
-| 07 17 Dagger trên cát đen, 6 xưởng | 14x13 | Sưu tầm |
+| 07 16 Zenith nhanh, 3 dây chuyền - zin | 19x18 | Sưu tầm |
+| 07 17 Dagger trên cát đen, 6 xưởng | 10x14 | Sưu tầm |
+| 07 17 Dagger trên cát đen, 6 xưởng - zin | 10x13 | Sưu tầm |
 | 07 18 Horizon trên cát đen, không cần core cấp | 9x12 | Sưu tầm |
 | 07 19 Flare trên cát đen, 9 xưởng | 16x20 | Sưu tầm |
-| 07 20 Crawler trên cát đen, 6 xưởng | 18x9 | Sưu tầm |
+| 07 20 Crawler trên cát đen, 6 xưởng | 18x10 | Sưu tầm |
+| 07 20 Crawler trên cát đen, 6 xưởng - zin | 18x9 | Sưu tầm |
 | 07 21 Mono, 7 xưởng | 7x14 | Sưu tầm |
-| 07 22 Poly nhanh, gọn 6x9 | 6x9 | Sưu tầm |
-| 07 23 Quasar | 16x9 | Sưu tầm |
+| 07 21 Mono, 7 xưởng - zin | 6x14 | Sưu tầm |
+| 07 22 Poly nhanh, gọn 6x9 - zin | 6x9 | Sưu tầm |
+| 07 22 Poly nhanh, gọn 7x9 | 7x9 | Sưu tầm |
+| 07 23 Quasar | 13x10 | Sưu tầm |
+| 07 23 Quasar - zin | 13x9 | Sưu tầm |
+| 07 24 Fortress, gọn 5x15 - zin | 5x15 | Sưu tầm |
 | 07 24 Fortress, gọn 6x15 | 6x15 | Sưu tầm |
-| 07 25 Zenith mini 10x9 | 10x9 | Sưu tầm |
-| 07 26 Poly mini 12x6 | 12x6 | Sưu tầm |
-| 07 27 Atrax mini 10x9 | 10x9 | Sưu tầm |
+| 07 25 Zenith mini 7x9 - zin | 7x9 | Sưu tầm |
+| 07 25 Zenith mini 8x9 | 8x9 | Sưu tầm |
+| 07 26 Poly mini 9x6 - zin | 9x6 | Sưu tầm |
+| 07 26 Poly mini 9x7 | 9x7 | Sưu tầm |
+| 07 27 Atrax mini 7x9 - zin | 7x9 | Sưu tầm |
+| 07 27 Atrax mini 8x9 | 8x9 | Sưu tầm |
 
 ### 08 Điện dính core và điện tự túc
 
