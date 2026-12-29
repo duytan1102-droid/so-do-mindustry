@@ -1,6 +1,6 @@
-# Trọn bộ sơ đồ Mindustry
+# SodocuaNongDuyTan
 
-207 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.13.
+207 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.14.
 
 ## Cài và cập nhật
 
