@@ -1,6 +1,6 @@
 # NDT
 
-296 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.24.
+297 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.25.
 
 ## Cài và cập nhật
 
@@ -242,6 +242,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 06 69 Khoan cát 15 máy có vòm | 19x18 | Sưu tầm |
 | 06 70 Khoan cát 2.300 mỗi phút, 9x10 | 9x10 | Sưu tầm |
 | 06 71 Silicon lớn trên cát thường, dễ ghép | 23x14 | Sưu tầm |
+| 06 71B Silicon lớn trên cát thường, đặt rời, xếp chồng | 23x13 | Sưu tầm |
 | 06 72 Nhiệt thạch tự túc trên cát thường | 11x11 | Sưu tầm |
 | 06 73 Chất nổ mini, dải mỏng 15x4 | 15x4 | Sưu tầm |
 | 06 74 Silicon mini 7x7 | 7x7 | Sưu tầm |
