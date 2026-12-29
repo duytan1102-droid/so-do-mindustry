@@ -1,6 +1,6 @@
 # Trọn bộ sơ đồ Mindustry
 
-209 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.2.
+209 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.3.
 
 ## Cài và cập nhật
 
