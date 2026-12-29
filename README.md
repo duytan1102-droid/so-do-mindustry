@@ -1,6 +1,6 @@
 # SodocuaNongDuyTan
 
-208 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.18.
+208 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.19.
 
 ## Cài và cập nhật
 
