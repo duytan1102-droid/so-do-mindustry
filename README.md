@@ -1,6 +1,6 @@
 # SodocuaNongDuyTan
 
-210 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.21.
+210 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.22.
 
 ## Cài và cập nhật
 
@@ -38,7 +38,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 01 Phóng 10 - 16 bệ dùng dầu sẵn | 21x24 | Tác giả: Nông Duy Tân |
 | 01 Phóng 11 - 4 bệ dùng dầu sẵn | 13x12 | Tác giả: Nông Duy Tân |
 | 01 Phóng 12 - Trạm gửi dính core cho 16 bệ xa core | 11x7 | Tác giả: Nông Duy Tân |
-| 01 Phóng 13 - 16 bệ có vòm, đặt xa core | 29x26 | Tác giả: Nông Duy Tân |
+| 01 Phóng 13 - 16 bệ có vòm, đặt xa core | 29x29 | Tác giả: Nông Duy Tân |
 
 ### 02 Bãi đáp
 
