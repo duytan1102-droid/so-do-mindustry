@@ -1,6 +1,6 @@
 # SodocuaNongDuyTan
 
-208 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.19.
+208 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.20.
 
 ## Cài và cập nhật
 
@@ -147,7 +147,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 06 43 Silicon 7 lò nhỏ, ít điện | 8x9 | Sưu tầm |
 | 06 44 Silicon lớn trên cát đen | 13x22 | Sưu tầm |
 | 06 45 Silicon cực lớn trên cát đen, 4 cụm quanh core | 49x49 | Sưu tầm |
-| 06 46 Silicon 16 lò lớn, gọn 15x17 | 15x17 | Sưu tầm |
+| 06 46 Silicon 8 lò lớn, tự làm nhiệt thạch | 21x9 | Tác giả: Nông Duy Tân |
 | 06 47 Silicon 6 lò nhỏ trên cát đen, không cần core cấp | 12x12 | Sưu tầm |
 | 06 48 Than 11 máy trên cát đen | 13x11 | Sưu tầm |
 | 06 49 Than 8 máy trên cát đen, gọn 10x9 | 10x10 | Sưu tầm |
