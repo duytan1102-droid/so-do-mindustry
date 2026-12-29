@@ -1,6 +1,6 @@
 # Trọn bộ sơ đồ Mindustry
 
-214 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.8.
+206 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.9.
 
 ## Cài và cập nhật
 
@@ -60,15 +60,7 @@ Sơ đồ có tên tác giả là của cộng đồng; hướng dẫn đã vi�
 | 03 Điện 3 - 1 lò động lực gọn | 9x10 |  |  |
 | 03 Điện 4 - 1 lò động lực, 2 bãi đáp (có tường) | 12x16 |  |  |
 | 03 Điện 5 - Chống nổ lò thori | 3x2 |  |  |
-| 03 Điện 9 - 1 lò động lực, quân chở hàng (có tường) | 12x13 |  |  |
-| 03 Điện 10 - 3 lò động lực, quân chở hàng (có tường) | 14x18 |  |  |
 | 03 Điện 11 - 8 máy phát vi sai, quân chở hàng (có tường) | 15x18 |  |  |
-| 03 Điện 12 - 10 lò động lực, quân chở hàng (có tường) | 37x18 |  |  |
-| 03 Điện 13 - 15 lò động lực, quân chở hàng (có tường) | 36x24 |  |  |
-| 03 Điện 14 - 15 lò có vòm tăng tốc, quân chở hàng | 36x28 |  |  |
-| 03 Điện 15 - 1 lò có vòm tăng tốc, quân chở hàng | 15x13 |  |  |
-| 03 Điện 16 - 3 lò có vòm tăng tốc, quân chở hàng | 15x20 |  |  |
-| 03 Điện 17 - 10 lò có vòm tăng tốc, quân chở hàng | 37x22 |  |  |
 | 03 Điện 18 - 2 máy vi sai gọn, ghép bãi Đáp 4 | 10x7 |  |  |
 | 03 Điện 19 - Ắc quy vi sai, không hòa lưới | 12x11 |  |  |
 | 03 Điện 20 - Ắc quy vi sai, quân chở hàng, đặt xa core | 12x12 |  |  |
