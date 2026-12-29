@@ -1,6 +1,6 @@
 # Trọn bộ sơ đồ Mindustry
 
-206 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.9.
+206 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.10.
 
 ## Cài và cập nhật
 
@@ -56,9 +56,6 @@ Sơ đồ có tên tác giả là của cộng đồng; hướng dẫn đã vi�
 | Sơ đồ | Cỡ | Tác giả | Nguồn |
 |---|---|---|---|
 | 03 Điện 1 - 8 máy phát vi sai dính core | 12x21 |  |  |
-| 03 Điện 2 - 3 lò động lực | 12x21 |  |  |
-| 03 Điện 3 - 1 lò động lực gọn | 9x10 |  |  |
-| 03 Điện 4 - 1 lò động lực, 2 bãi đáp (có tường) | 12x16 |  |  |
 | 03 Điện 5 - Chống nổ lò thori | 3x2 |  |  |
 | 03 Điện 11 - 8 máy phát vi sai, quân chở hàng (có tường) | 15x18 |  |  |
 | 03 Điện 18 - 2 máy vi sai gọn, ghép bãi Đáp 4 | 10x7 |  |  |
@@ -73,6 +70,9 @@ Sơ đồ có tên tác giả là của cộng đồng; hướng dẫn đã vi�
 | 03 Điện 27 - 10 lò có vòm, bản gọn, có hòa lưới | 26x24 |  |  |
 | 03 Điện 28 - 3 lò có vòm, bản gọn, có hòa lưới | 18x15 |  |  |
 | 03 Điện 29 - 1 lò có vòm, bản gọn, có hòa lưới | 14x11 |  |  |
+| 03 Điện 30 - 3 lò có vòm, dính core, có hòa lưới | 17x25 |  |  |
+| 03 Điện 31 - 1 lò có vòm, dính core, có hòa lưới | 14x16 |  |  |
+| 03 Điện 32 - 1 lò có vòm, 1 bãi đáp, có hòa lưới | 17x17 |  |  |
 
 ### 04 Lính cấp 5
 
