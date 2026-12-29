@@ -1,6 +1,6 @@
 # SodocuaNongDuyTan
 
-207 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.15.
+208 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.16.
 
 ## Cài và cập nhật
 
@@ -20,7 +20,7 @@ Mod chỉ chứa sơ đồ, không đổi luật chơi. Đã thử trong lõi ga
 
 ## Danh sách
 
-Sơ đồ có ghi nguồn là của cộng đồng; hướng dẫn đã viết lại bằng tiếng Việt, một số có chỉnh sửa.
+Bảng này ghi tác giả gốc và nguồn gốc của từng sơ đồ. Sơ đồ có ghi nguồn là của cộng đồng; hướng dẫn đã viết lại bằng tiếng Việt, một số có chỉnh sửa.
 
 ### 01 Bệ phóng
 
@@ -141,6 +141,7 @@ Sơ đồ có ghi nguồn là của cộng đồng; hướng dẫn đã viết l
 | 06 39 Nhiệt thạch 36 máy | 13x20 | Username, SBytes | https://mindustry-tool.com/en/schematics/019a6302-b1ed-71a3-84b2-daae5b660e3a |
 | 06 40 Chất nổ 16 máy, tự trồng bào tử, đặt giữa core | 29x20 | anh, cải tiến: Nông Duy Tân | github.com/Topyrit/Telegram-scheme-pack |
 | 06 40B Chất nổ 8 máy, bản nhỏ bằng nửa | 14x20 | anh, cải tiến: Nông Duy Tân | github.com/Topyrit/Telegram-scheme-pack |
+| 06 40C Chất nổ cỡ nhỏ nhất 14x14 | 14x14 | anh, cải tiến: Nông Duy Tân | github.com/Topyrit/Telegram-scheme-pack |
 | 06 41 Cát từ phế liệu 19 máy | 8x10 | Aaron | https://mindustry-tool.com/en/schematics/019b8276-366c-76f9-beb7-139ccdfc426a |
 | 06 42 3 trong 1: hợp kim, thủy tinh, sợi | 11x9 | không ghi tên | github.com/Topyrit/Telegram-scheme-pack |
 | 06 43 Silicon 7 lò nhỏ, ít điện | 8x9 | JohnTing | https://mindustry-tool.com/en/schematics/019a6301-8173-7a92-ba99-77bb5ebda443 |
