@@ -1,6 +1,6 @@
 # SodocuaNongDuyTan
 
-208 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.17.
+208 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.18.
 
 ## Cài và cập nhật
 
@@ -48,7 +48,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 02 Đáp 4 - 4 bãi chung 1 ô lọc, kho nhô ra | 9x12 | Tác giả: Nông Duy Tân |
 | 02 Đáp 5 - 2 bãi dính core | 8x7 | Tác giả: Nông Duy Tân |
 | 02 Đáp 6 - 1 bãi dính core | 5x6 | Tác giả: Nông Duy Tân |
-| 02 Đáp 7 - 15 bãi đi chiến dịch, tự chiết nước | 28x19 | Tác giả: Nông Duy Tân |
+| 02 Đáp 7 - 15 bãi đi chiến dịch, tự chiết nước | 28x19 | Cải tiến: Nông Duy Tân |
 | 02 Đáp 8 - 4 bãi kèm điện vi sai và nước | 19x12 | Tác giả: Nông Duy Tân |
 
 ### 03 Điện
