@@ -1,0 +1,32 @@
+# Mod NDT, bản 2.26
+
+297 sơ đồ Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản này gộp mọi thay đổi từ 2.21 đến 2.26.
+
+## Mới
+- **Bệ phóng đặt xa core.** Phóng 13 là dàn 16 bệ có vòm, đặt đâu cũng được, cách trạm gửi tối đa 55 ô, khoảng 7.000 hàng/phút khi kho đã đầy.
+- **Bốn trạm gửi cho Phóng 13**, chọn theo chỗ trống quanh core:
+  - Phóng 12: core còn góc trống, kho 3x3 chạm 1 ô là đủ.
+  - Phóng 12B: core đã kín kho 3x3, đặt trùng lên 2 kho có sẵn.
+  - Phóng 12C: còn khe 2 ô, khoảng 2.000 đến 2.600 hàng/phút.
+  - Phóng 12D: còn khe 1 ô, khoảng 1.000 hàng/phút.
+- **Kiểm tra core khi gửi hàng.** Loại nào core còn dưới 25% thì ngừng xuất riêng loại đó, các loại khác vẫn gửi.
+- **Bảo vệ tài nguyên cho 83 sơ đồ.** Nguyên liệu xây dựng còn dưới 30% sức chứa core thì dàn sản xuất tự ngừng. Phần lớn dàn làm quân ngừng ở mức 10%. Có hàng lại thì tự chạy.
+- **83 bản zin** không có bộ bảo vệ, tên có đuôi "- zin", lọc bằng thẻ Bản zin.
+- **Sản xuất 71B:** silicon trên cát thường, đặt rời, xếp chồng nhiều tầng được.
+
+## Tốt hơn
+- Silicon 71 và 71B: khoảng 2.800/phút khi có sợi lượng tử, trước là 1.900. Hết sợi vẫn chạy 1.900.
+- Tên mod hiển thị là NDT.
+
+## Đã sửa
+- Bộ bảo vệ không còn chắn mặt áp core, ghép như bản zin.
+- Phóng 13 không còn thiếu điện ở máy nhận bào tử (lỗi của bản 2.21).
+
+## Cách cập nhật
+Mod → nhập từ GitHub → gõ `duytan1102-droid/so-do-mindustry` → cho game khởi động lại.
+
+## Lưu ý
+- Đã xây Phóng 13 bản 2.21 thì xây lại. Dùng Phóng 12C hoặc 12D thì cần Phóng 13 từ bản 2.24 trở lên.
+- Số liệu đo trong lõi game v160.9, chưa thử hết trên điện thoại.
+
+Tác giả: Nông Duy Tân. Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển chọn và Việt hóa.

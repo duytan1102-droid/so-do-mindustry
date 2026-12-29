@@ -2,6 +2,15 @@
 
 297 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.26.
 
+## Có gì mới trong bản 2.26
+
+- Dàn 16 bệ phóng đặt xa core (Phóng 13), khoảng 7.000 hàng/phút, kèm 4 kiểu trạm gửi: Phóng 12, 12B, 12C, 12D.
+- Core còn ít loại hàng nào thì trạm ngừng xuất riêng loại đó.
+- 83 sơ đồ tự ngừng khi core sắp cạn. Bản không có bộ bảo vệ có đuôi "zin".
+- Silicon trên cát thường đặt rời, xếp chồng được (71B). Số 71 và 71B lên khoảng 2.800/phút khi có sợi lượng tử.
+
+Đã xây Phóng 13 bản 2.21 thì xây lại, vì bản đó thiếu điện. Xem đầy đủ ở [CAP-NHAT.md](CAP-NHAT.md).
+
 ## Cài và cập nhật
 
 1. Ở màn hình chính, mở mục Mod, chọn nhập mod, rồi nhập từ GitHub.
