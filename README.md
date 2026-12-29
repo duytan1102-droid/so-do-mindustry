@@ -1,6 +1,6 @@
 # Trọn bộ sơ đồ Mindustry
 
-209 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.3.
+210 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.4.
 
 ## Cài và cập nhật
 
@@ -76,6 +76,7 @@ Sơ đồ có tên tác giả là của cộng đồng; hướng dẫn đã vi�
 | 03 Điện 22 - Ắc quy vi sai 3.000 điện, quân chở hàng | 16x12 |  |  |
 | 03 Điện 23 - 2 máy phát vi sai, đặt xa core | 8x6 | không ghi tên | https://mindustry-tool.com/en/schematics/019a6303-bdb9-7403-8d3d-6934e87a15c0 |
 | 03 Điện 24 - Bộ hòa lưới 3 nguồn, có công tắc | 7x16 |  |  |
+| 03 Điện 25 - Bộ hòa lưới 1 dàn, có công tắc | 7x8 |  |  |
 
 ### 04 Lính cấp 5
 
