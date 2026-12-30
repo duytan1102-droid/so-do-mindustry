@@ -1,9 +1,11 @@
 # NDT
 
-298 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.32.
+316 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.33.
 
-## Có gì mới trong bản 2.32
+## Có gì mới trong bản 2.33
 
+- 18 sơ đồ có hai bản: cầu lượng tử và cầu thường (không cần sợi lượng tử cho đường hàng). Lọc bằng thẻ "Cầu thường", "Cầu lượng tử".
+- Sửa dây điện cho nhiều sơ đồ: nối một dây là cả sơ đồ có điện.
 - Điện 1, Phóng 2, Đáp 1 và Silicon 44 nhỏ lại 8 đến 17% nhờ đi hàng bằng cầu hoặc xếp lại, sản lượng giữ nguyên.
 - Thủ 1, 2, 3, 4, 9, 12, 13, 15 bắn nhanh hơn một nửa nhờ máy tăng tốc. Thủ 15 hết hợp kim vẫn có đạn.
 - Thủ 11B: máy gửi đạn thori từ core sang Thủ 11, không cần Flare nữa.
@@ -45,15 +47,21 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 |---|---|---|
 | 01 Phóng 1 - 4 bệ có vòm, kho nhô cạnh dưới | 13x14 | Tác giả: Nông Duy Tân |
 | 01 Phóng 2 - 4 bệ có vòm, kho ở góc | 13x13 | Tác giả: Nông Duy Tân |
+| 01 Phóng 2 - 4 bệ có vòm, kho ở góc - cầu thường | 13x15 | Tác giả: Nông Duy Tân |
 | 01 Phóng 3 - 4 bệ không vòm | 13x11 | Tác giả: Nông Duy Tân |
+| 01 Phóng 3 - 4 bệ không vòm - cầu thường | 13x13 | Tác giả: Nông Duy Tân |
 | 01 Phóng 4 - 2 bệ dính core | 10x7 | Tác giả: Nông Duy Tân |
 | 01 Phóng 5 - 1 bệ dính core | 6x7 | Tác giả: Nông Duy Tân |
 | 01 Phóng 6 - Trạm trung chuyển 6 bệ | 16x9 | Sưu tầm |
 | 01 Phóng 7 - 8 bệ có vòm, 1 kho chạm core | 27x12 | Tác giả: Nông Duy Tân |
+| 01 Phóng 7 - 8 bệ có vòm, 1 kho chạm core - cầu thường | 27x12 | Tác giả: Nông Duy Tân |
 | 01 Phóng 8 - 16 bệ có vòm, 1 kho chạm core | 29x23 | Tác giả: Nông Duy Tân |
+| 01 Phóng 8 - 16 bệ có vòm, 1 kho chạm core - cầu thường | 29x23 | Tác giả: Nông Duy Tân |
 | 01 Phóng 9 - 8 bệ dùng dầu sẵn | 21x12 | Tác giả: Nông Duy Tân |
+| 01 Phóng 9 - 8 bệ dùng dầu sẵn - cầu thường | 23x12 | Tác giả: Nông Duy Tân |
 | 01 Phóng 10 - 16 bệ dùng dầu sẵn | 21x24 | Tác giả: Nông Duy Tân |
 | 01 Phóng 11 - 4 bệ dùng dầu sẵn | 13x12 | Tác giả: Nông Duy Tân |
+| 01 Phóng 11 - 4 bệ dùng dầu sẵn - cầu thường | 14x12 | Tác giả: Nông Duy Tân |
 | 01 Phóng 12 - Trạm gửi cho 16 bệ xa core, kho ở góc | 10x10 | Tác giả: Nông Duy Tân |
 | 01 Phóng 12B - Trạm gửi ghép góc core đã kín kho | 11x10 | Tác giả: Nông Duy Tân |
 | 01 Phóng 12C - Trạm gửi cổ hẹp, khe 2 ô | 10x6 | Tác giả: Nông Duy Tân |
@@ -65,7 +73,9 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | Sơ đồ | Cỡ | Ghi chú |
 |---|---|---|
 | 02 Đáp 1 - 4 bãi tự gọi hàng, kho ở góc | 10x13 | Tác giả: Nông Duy Tân |
+| 02 Đáp 1 - 4 bãi tự gọi hàng, kho ở góc - cầu thường | 11x13 | Tác giả: Nông Duy Tân |
 | 02 Đáp 2 - 4 bãi tự gọi hàng, kho nhô ra | 10x13 | Tác giả: Nông Duy Tân |
+| 02 Đáp 2 - 4 bãi tự gọi hàng, kho nhô ra - cầu thường | 11x14 | Tác giả: Nông Duy Tân |
 | 02 Đáp 3 - 4 bãi chung 1 ô lọc | 11x9 | Tác giả: Nông Duy Tân |
 | 02 Đáp 4 - 4 bãi chung 1 ô lọc, kho nhô ra | 9x12 | Tác giả: Nông Duy Tân |
 | 02 Đáp 5 - 2 bãi dính core | 8x7 | Tác giả: Nông Duy Tân |
@@ -78,8 +88,10 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | Sơ đồ | Cỡ | Ghi chú |
 |---|---|---|
 | 03 Điện 1 - 8 máy phát vi sai dính core | 11x19 | Tác giả: Nông Duy Tân |
+| 03 Điện 1 - 8 máy phát vi sai dính core - cầu thường | 12x21 | Tác giả: Nông Duy Tân |
 | 03 Điện 5 - Chống nổ lò thori | 3x2 | Tác giả: Nông Duy Tân |
 | 03 Điện 11 - 8 máy phát vi sai, quân chở hàng (có tường) | 15x18 | Tác giả: Nông Duy Tân |
+| 03 Điện 11 - 8 máy phát vi sai, quân chở hàng (có tường) - cầu thường | 15x18 | Tác giả: Nông Duy Tân |
 | 03 Điện 18 - 2 máy vi sai gọn, ghép bãi Đáp 4 | 10x9 | Tác giả: Nông Duy Tân |
 | 03 Điện 19 - Ắc quy vi sai, không hòa lưới | 12x11 | Tác giả: Nông Duy Tân |
 | 03 Điện 20 - Ắc quy vi sai, quân chở hàng, đặt xa core | 12x12 | Tác giả: Nông Duy Tân |
@@ -101,7 +113,9 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | Sơ đồ | Cỡ | Ghi chú |
 |---|---|---|
 | 04 Lính 1 - T5 bộ binh trọn bộ | 27x22 | Tác giả: Nông Duy Tân |
+| 04 Lính 1 - T5 bộ binh trọn bộ - cầu thường | 27x22 | Tác giả: Nông Duy Tân |
 | 04 Lính 2 - T5 máy bay trọn bộ | 27x22 | Tác giả: Nông Duy Tân |
+| 04 Lính 2 - T5 máy bay trọn bộ - cầu thường | 27x22 | Tác giả: Nông Duy Tân |
 
 ### 05 Phụ trợ
 
@@ -110,7 +124,9 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 05 Phụ 1 - Trại bào tử 16 mỗi giây | 25x9 | Tác giả: Nông Duy Tân |
 | 05 Phụ 2 - Ép dầu 36 mỗi giây | 5x3 | Tác giả: Nông Duy Tân |
 | 05 Phụ 3 - Ép dầu 144 mỗi giây | 9x9 | Tác giả: Nông Duy Tân |
+| 05 Phụ 3 - Ép dầu 144 mỗi giây - cầu thường | 11x9 | Tác giả: Nông Duy Tân |
 | 05 Phụ 4 - Chất làm lạnh 250 mỗi giây | 9x18 | Tác giả: Nông Duy Tân |
+| 05 Phụ 4 - Chất làm lạnh 250 mỗi giây - cầu thường | 9x18 | Tác giả: Nông Duy Tân |
 | 05 Phụ 5 - Vòm tăng tốc dính core | 3x6 | Tác giả: Nông Duy Tân |
 | 05 Phụ 6 - Kho lớn, đơn vị bay chở hàng | 6x4 | Tác giả: Nông Duy Tân |
 | 05 Phụ 7 - Quân đào titan, than, chì | 11x3 | Tác giả: Nông Duy Tân |
@@ -167,6 +183,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 06 23 Hợp kim 3 lò, sợi lượng tử 3 máy | 9x10 | Sưu tầm |
 | 06 23 Hợp kim 3 lò, sợi lượng tử 3 máy - zin | 8x9 | Sưu tầm |
 | 06 24 Sợi lượng tử 9 máy | 10x11 | Sưu tầm |
+| 06 24 Sợi lượng tử 9 máy - cầu thường | 11x11 | Sưu tầm |
 | 06 24 Sợi lượng tử 9 máy - zin | 10x9 | Sưu tầm |
 | 06 25 Chất nổ từ than và bào tử | 9x6 | Tác giả: Nông Duy Tân |
 | 06 25 Chất nổ từ than và bào tử - zin | 9x6 | Tác giả: Nông Duy Tân |
@@ -210,6 +227,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 06 43 Silicon 7 lò nhỏ, ít điện | 8x9 | Sưu tầm |
 | 06 43 Silicon 7 lò nhỏ, ít điện - zin | 8x9 | Sưu tầm |
 | 06 44 Silicon lớn trên cát đen | 12x22 | Sưu tầm |
+| 06 44 Silicon lớn trên cát đen - cầu thường | 13x22 | Sưu tầm |
 | 06 44 Silicon lớn trên cát đen - zin | 13x22 | Sưu tầm |
 | 06 45 Silicon cực lớn trên cát đen, 4 cụm quanh core | 49x49 | Sưu tầm |
 | 06 45 Silicon cực lớn trên cát đen, 4 cụm quanh core - zin | 49x49 | Sưu tầm |
@@ -293,6 +311,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 07 08 Dagger số lượng lớn | 9x27 | Sưu tầm |
 | 07 08 Dagger số lượng lớn - zin | 8x27 | Sưu tầm |
 | 07 09 Atrax kèm silicon | 12x18 | Sưu tầm |
+| 07 09 Atrax kèm silicon - cầu thường | 13x18 | Sưu tầm |
 | 07 09 Atrax kèm silicon - zin | 12x18 | Sưu tầm |
 | 07 10 Poly và Mono loại nhỏ | 10x10 | Sưu tầm |
 | 07 10 Poly và Mono loại nhỏ - zin | 7x10 | Sưu tầm |
@@ -386,6 +405,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 11 05 Nucleus: Quasar, dư 15.000 điện | 15x15 | Sưu tầm |
 | 11 06 Nucleus: Quad (T4) | 15x15 | Sưu tầm |
 | 11 07 Nucleus: Poly, Mega, 3 Swarmer có khiên | 15x15 | Sưu tầm |
+| 11 07 Nucleus: Poly, Mega, 3 Swarmer có khiên - cầu thường | 16x16 | Sưu tầm |
 | 11 08 Nucleus: chốt thủ 4 Spectre, 3 Foreshadow | 15x15 | Sưu tầm |
 | 11 09 Foundation 14x14: đủ quân cấp 1, 2 | 14x14 | Sưu tầm |
 | 11 10 Foundation 7x11: Mono và Poly | 7x11 | Sưu tầm |
