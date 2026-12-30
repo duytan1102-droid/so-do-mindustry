@@ -1,9 +1,11 @@
 # NDT
 
-327 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.39.
+327 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.40.
 
-## Có gì mới trong bản 2.39
+## Có gì mới trong bản 2.40
 
+- Ghép góc: 62 sơ đồ sản xuất và quân (thẻ "Ghép góc") chỉ cần 1 đến 4 ô ở góc chạm core là chạy đủ sức, có ghi rõ ô nào trong từng sơ đồ.
+- Đo ở 120, 60, 30 và 15 FPS; sơ đồ nào yếu khi máy giật có ghi chú MÁY YẾU.
 - Thêm Phóng 17B, 9B, 11B: dàn phóng lấy thẳng từ core, chân 3 đến 5 ô nằm ở góc sơ đồ.
 - Làm lại các trạm bắn hàng Phóng 12, 12C, 12D, 12E: phần chạm core nằm ở góc sơ đồ, dễ ghép hơn.
 - Thêm Phóng 12F (rộng 3 ô, cho khe dọc) và Phóng 12G (chân 3 ô, dễ ghép nhất). Phóng 16 cũng đưa chân ra góc.

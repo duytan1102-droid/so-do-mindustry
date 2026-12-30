@@ -1,6 +1,6 @@
-# Mod NDT, bản 2.39
+# Mod NDT, bản 2.40
 
-297 sơ đồ Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản này gộp mọi thay đổi từ 2.21 đến 2.39.
+297 sơ đồ Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản này gộp mọi thay đổi từ 2.21 đến 2.40.
 
 ## Mới
 - **Bệ phóng đặt xa core.** Phóng 13 là dàn 16 bệ có vòm, đặt đâu cũng được, cách trạm gửi tối đa 55 ô, khoảng 7.000 hàng/phút khi kho đã đầy.
@@ -15,6 +15,8 @@
 - **Sản xuất 71B:** silicon trên cát thường, đặt rời, xếp chồng nhiều tầng được.
 
 ## Tốt hơn
+- Ghép góc: 62 sơ đồ sản xuất và quân (lọc thẻ "Ghép góc") chỉ cần 1 đến 4 ô ở góc chạm core là chạy đủ sức, không tốn thêm khối nào.
+- Đo ở 4 mức FPS (120, 60, 30, 15), sơ đồ yếu khi máy giật có ghi chú MÁY YẾU.
 - Thêm Phóng 17B, 9B, 11B: chân chạm core nằm ở góc sơ đồ.
 - Trạm bắn hàng Phóng 12, 12C, 12D, 12E đưa phần chạm core ra góc; thêm 12F và 12G cho chỗ chật.
 - Sửa điện 44 sơ đồ. Nếu vẫn có máy mất điện: xóa các nút điện rồi đặt lại sơ đồ đè lên.
