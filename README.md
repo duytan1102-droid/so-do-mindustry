@@ -1,9 +1,10 @@
 # NDT
 
-298 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.31.
+298 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.32.
 
-## Có gì mới trong bản 2.31
+## Có gì mới trong bản 2.32
 
+- Điện 1, Phóng 2, Đáp 1 và Silicon 44 nhỏ lại 8 đến 17% nhờ đi hàng bằng cầu hoặc xếp lại, sản lượng giữ nguyên.
 - Thủ 1, 2, 3, 4, 9, 12, 13, 15 bắn nhanh hơn một nửa nhờ máy tăng tốc. Thủ 15 hết hợp kim vẫn có đạn.
 - Thủ 11B: máy gửi đạn thori từ core sang Thủ 11, không cần Flare nữa.
 - Điện 1, 11, 12, 13, 18 phát nhiều hơn 37 đến 50%, chỉ gắn thêm máy tăng tốc.
@@ -43,7 +44,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | Sơ đồ | Cỡ | Ghi chú |
 |---|---|---|
 | 01 Phóng 1 - 4 bệ có vòm, kho nhô cạnh dưới | 13x14 | Tác giả: Nông Duy Tân |
-| 01 Phóng 2 - 4 bệ có vòm, kho ở góc | 13x15 | Tác giả: Nông Duy Tân |
+| 01 Phóng 2 - 4 bệ có vòm, kho ở góc | 13x13 | Tác giả: Nông Duy Tân |
 | 01 Phóng 3 - 4 bệ không vòm | 13x11 | Tác giả: Nông Duy Tân |
 | 01 Phóng 4 - 2 bệ dính core | 10x7 | Tác giả: Nông Duy Tân |
 | 01 Phóng 5 - 1 bệ dính core | 6x7 | Tác giả: Nông Duy Tân |
@@ -63,7 +64,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 
 | Sơ đồ | Cỡ | Ghi chú |
 |---|---|---|
-| 02 Đáp 1 - 4 bãi tự gọi hàng, kho ở góc | 11x13 | Tác giả: Nông Duy Tân |
+| 02 Đáp 1 - 4 bãi tự gọi hàng, kho ở góc | 10x13 | Tác giả: Nông Duy Tân |
 | 02 Đáp 2 - 4 bãi tự gọi hàng, kho nhô ra | 10x13 | Tác giả: Nông Duy Tân |
 | 02 Đáp 3 - 4 bãi chung 1 ô lọc | 11x9 | Tác giả: Nông Duy Tân |
 | 02 Đáp 4 - 4 bãi chung 1 ô lọc, kho nhô ra | 9x12 | Tác giả: Nông Duy Tân |
@@ -76,7 +77,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 
 | Sơ đồ | Cỡ | Ghi chú |
 |---|---|---|
-| 03 Điện 1 - 8 máy phát vi sai dính core | 12x21 | Tác giả: Nông Duy Tân |
+| 03 Điện 1 - 8 máy phát vi sai dính core | 11x19 | Tác giả: Nông Duy Tân |
 | 03 Điện 5 - Chống nổ lò thori | 3x2 | Tác giả: Nông Duy Tân |
 | 03 Điện 11 - 8 máy phát vi sai, quân chở hàng (có tường) | 15x18 | Tác giả: Nông Duy Tân |
 | 03 Điện 18 - 2 máy vi sai gọn, ghép bãi Đáp 4 | 10x9 | Tác giả: Nông Duy Tân |
@@ -208,7 +209,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 06 42 3 trong 1: hợp kim, thủy tinh, sợi - zin | 11x9 | Sưu tầm |
 | 06 43 Silicon 7 lò nhỏ, ít điện | 8x9 | Sưu tầm |
 | 06 43 Silicon 7 lò nhỏ, ít điện - zin | 8x9 | Sưu tầm |
-| 06 44 Silicon lớn trên cát đen | 13x22 | Sưu tầm |
+| 06 44 Silicon lớn trên cát đen | 12x22 | Sưu tầm |
 | 06 44 Silicon lớn trên cát đen - zin | 13x22 | Sưu tầm |
 | 06 45 Silicon cực lớn trên cát đen, 4 cụm quanh core | 49x49 | Sưu tầm |
 | 06 45 Silicon cực lớn trên cát đen, 4 cụm quanh core - zin | 49x49 | Sưu tầm |
