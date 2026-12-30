@@ -1,9 +1,10 @@
 # NDT
 
-297 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.28.
+297 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.29.
 
-## Có gì mới trong bản 2.28
+## Có gì mới trong bản 2.29
 
+- Điện 1, 11, 12, 13, 18 phát nhiều hơn 37 đến 50%, chỉ gắn thêm máy tăng tốc.
 - Sợi lượng tử 12, 18, 24 nhanh hơn gấp đôi. Than chì, hợp kim, thủy tinh, nhiệt thạch và nhiều dàn làm quân nhanh hơn 20 đến 80%.
 - Silicon nhanh hơn: số 09, 13, 14, 43, 75 tăng khoảng 50%. Số 32 không còn bắt buộc có Flare.
 - Dàn 16 bệ phóng đặt xa core (Phóng 13), khoảng 7.000 hàng/phút, kèm 4 kiểu trạm gửi: Phóng 12, 12B, 12C, 12D.
@@ -76,7 +77,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 03 Điện 1 - 8 máy phát vi sai dính core | 12x21 | Tác giả: Nông Duy Tân |
 | 03 Điện 5 - Chống nổ lò thori | 3x2 | Tác giả: Nông Duy Tân |
 | 03 Điện 11 - 8 máy phát vi sai, quân chở hàng (có tường) | 15x18 | Tác giả: Nông Duy Tân |
-| 03 Điện 18 - 2 máy vi sai gọn, ghép bãi Đáp 4 | 10x7 | Tác giả: Nông Duy Tân |
+| 03 Điện 18 - 2 máy vi sai gọn, ghép bãi Đáp 4 | 10x9 | Tác giả: Nông Duy Tân |
 | 03 Điện 19 - Ắc quy vi sai, không hòa lưới | 12x11 | Tác giả: Nông Duy Tân |
 | 03 Điện 20 - Ắc quy vi sai, quân chở hàng, đặt xa core | 12x12 | Tác giả: Nông Duy Tân |
 | 03 Điện 21 - Ắc quy vi sai nhỏ 1.000 điện, quân chở hàng | 11x8 | Tác giả: Nông Duy Tân |
@@ -331,8 +332,8 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 08 Điện 9 - 20 máy phát vi sai có vòm | 27x16 | Sưu tầm |
 | 08 Điện 10 - 6 lò động lực dính core | 19x26 | Sưu tầm |
 | 08 Điện 11 - 6 máy phát vi sai dính core | 15x12 | Sưu tầm |
-| 08 Điện 12 - 2 máy phát vi sai, siêu gọn 6x7 | 6x7 | Sưu tầm |
-| 08 Điện 13 - 12 máy phát vi sai dính core | 21x15 | Sưu tầm |
+| 08 Điện 12 - 2 máy phát vi sai, siêu gọn 6x9 | 6x9 | Sưu tầm |
+| 08 Điện 13 - 12 máy phát vi sai dính core | 23x15 | Sưu tầm |
 | 08 Điện 14 - 10 máy hơi nước tự túc | 12x12 | Sưu tầm |
 | 08 Điện 15 - 40 máy hơi nước tự túc | 25x24 | Sưu tầm |
 | 08 Đáp 7 - 15 bãi đáp dính core | 19x18 | Sưu tầm |
