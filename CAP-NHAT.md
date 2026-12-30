@@ -1,6 +1,6 @@
-# Mod NDT, bản 2.27
+# Mod NDT, bản 2.28
 
-297 sơ đồ Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản này gộp mọi thay đổi từ 2.21 đến 2.27.
+297 sơ đồ Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản này gộp mọi thay đổi từ 2.21 đến 2.28.
 
 ## Mới
 - **Bệ phóng đặt xa core.** Phóng 13 là dàn 16 bệ có vòm, đặt đâu cũng được, cách trạm gửi tối đa 55 ô, khoảng 7.000 hàng/phút khi kho đã đầy.
@@ -15,6 +15,9 @@
 - **Sản xuất 71B:** silicon trên cát thường, đặt rời, xếp chồng nhiều tầng được.
 
 ## Tốt hơn
+- Sợi lượng tử 12, 18 và 24 nhanh hơn gấp đôi: 230, 330 và 590/phút.
+- Than chì 10, hợp kim 11, chất nổ 25, thủy tinh 35 và 59, nhiệt thạch 39 và 64 nhanh hơn khoảng 20 đến 50%.
+- Làm quân nhanh hơn: Poly 03, 10 và 26, Dagger 08, Mega 14, Mono 21, Fortress 24. T3 liên tục 02 tăng nhẹ.
 - Silicon 09, 13, 14, 43 và 75 tăng khoảng 50% nhờ gắn thêm một máy tăng tốc ở mặt xa core. Bản zin giữ nguyên gốc, riêng số 75 không có bản zin.
 - Silicon 32: không có Flare vẫn chạy 5.700/phút, trước chỉ 320. Có Flare vẫn 14.000/phút.
 - Silicon 71 và 71B: khoảng 2.800/phút khi có sợi lượng tử, trước là 1.900. Hết sợi vẫn chạy 1.900.
