@@ -1,9 +1,11 @@
 # NDT
 
-370 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.44.
+372 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.45.
 
-## Có gì mới trong bản 2.44
+## Có gì mới trong bản 2.45
 
+- 32B: silicon 18 lò lớn cho core 4x4, hai kho gần nhau hơn nên core 4x4 chạm đủ cả hai, khoảng 13.600/phút.
+- 8 sơ đồ cần Core Nucleus 5x5 mới chạm đủ kho (15, 29, 32, 34, 39, 54, 59, 68) nay ghi rõ và có thẻ "Core 5x5".
 - Zenith nhanh kho ở góc: 16B (cả dàn 3 dây chuyền) và 15B (nửa dàn, đặt 2 cái ở 2 góc core).
 - T5 từ đầu đến cuối (số 01): chỉ 1 ô kho ở góc chạm core là chạy đủ.
 - Bãi đáp đặt xa core: Đáp 9 (2 bãi), Đáp 10 (4 bãi), hàng bắn về Đáp 11 là trạm nhận nhỏ 6x4 ở góc core.
@@ -252,6 +254,8 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 06 31 Silicon 5 lò lớn, tự ngừng - zin | 7x15 | Sưu tầm |
 | 06 32 Silicon 18 lò lớn có vòm | 31x15 | Sưu tầm |
 | 06 32 Silicon 18 lò lớn có vòm - zin | 31x13 | Sưu tầm |
+| 06 32B Silicon 18 lò lớn cho core 4x4 | 31x15 | Sưu tầm |
+| 06 32B Silicon 18 lò lớn cho core 4x4 - zin | 31x13 | Sưu tầm |
 | 06 33 Silicon 3 lò lớn kèm sợi lượng tử | 9x10 | Sưu tầm |
 | 06 33 Silicon 3 lò lớn kèm sợi lượng tử - zin | 8x10 | Sưu tầm |
 | 06 34 Sợi lượng tử 18 máy có vòm | 13x17 | Sưu tầm |

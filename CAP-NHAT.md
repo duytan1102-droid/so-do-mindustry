@@ -1,6 +1,6 @@
-# Mod NDT, bản 2.44
+# Mod NDT, bản 2.45
 
-370 sơ đồ Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản này gộp mọi thay đổi từ 2.21 đến 2.44.
+372 sơ đồ Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản này gộp mọi thay đổi từ 2.21 đến 2.45.
 
 ## Mới
 - **Bệ phóng đặt xa core.** Phóng 13 là dàn 16 bệ có vòm, đặt đâu cũng được, cách trạm gửi tối đa 55 ô, khoảng 7.000 hàng/phút khi kho đã đầy.
@@ -15,6 +15,8 @@
 - **Sản xuất 71B:** silicon trên cát thường, đặt rời, xếp chồng nhiều tầng được.
 
 ## Tốt hơn
+- Thêm 32B (và bản zin): silicon 18 lò lớn cho core 4x4. Bản 32 cũ có hai kho cách nhau 3 ô, chỉ core 5x5 mới chạm đủ; 32B thu còn 2 ô, khoảng 13.600/phút khi có Flare rảnh.
+- Sửa hướng dẫn 8 sơ đồ cần Core Nucleus 5x5 (15, 29, 32, 34, 39, 54, 59, 68): ghi rõ cỡ core, core 4x4 thì ra sao và nên dùng số nào thay, thêm thẻ "Core 5x5".
 - Zenith nhanh kho ở góc, mỗi loại có bản zin: 16B (21x18, 3 dây chuyền, ra quân bằng số 16) và 15B (16x25, nửa dàn số 15, khoảng 40 Zenith trong 130 giây; đặt 2 cái ở 2 góc core để gần bằng cả dàn).
 - T5 từ đầu đến cuối (số 01): đo lại 10 phút, chỉ 1 ô kho ở góc chạm core vẫn ra đủ 4 Reign.
 - Thêm bãi đáp đặt xa core: Đáp 9 (2 bãi, 8x7, khoảng 2.000 hàng/phút), Đáp 10 (4 bãi, 8x11, khoảng 2.160 hàng/phút) và Đáp 11 (trạm nhận 6x4 ở góc core). Bấm máy phóng của dàn rồi bấm máy phóng của trạm nhận để nối, xa tối đa 55 ô.
