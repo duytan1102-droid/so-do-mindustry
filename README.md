@@ -1,9 +1,11 @@
 # NDT
 
-322 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.36.
+322 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.37.
 
-## Có gì mới trong bản 2.36
+## Có gì mới trong bản 2.37
 
+- Sửa điện 44 sơ đồ: xây dở vì thiếu nguyên liệu thì ít bị rơi máy khỏi lưới hơn.
+- Mẹo chữa mọi sơ đồ khi có máy mất điện: xóa các nút điện rồi đặt lại sơ đồ đè lên, game chỉ xây lại nút và nối đủ dây.
 - Phóng 16 (4 bệ), Phóng 17 (8 bệ), Phóng 12E (trạm bắn hàng): chỉ chạm core 3 đến 5 ô, chừa 7 đến 8 hàng ô trống cạnh core cho băng chuyền và máy sản xuất.
 - Phóng 8, Phóng 13: thêm nút điện lớn, đỡ rơi máy khỏi lưới khi xây thiếu nguyên liệu.
 - Phóng 14 và Phóng 15: dàn 8 bệ và 4 bệ đặt xa core, cho map không xây được 16 bệ.
@@ -57,7 +59,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 01 Phóng 3 - 4 bệ không vòm - cầu thường | 13x13 | Tác giả: Nông Duy Tân |
 | 01 Phóng 4 - 2 bệ dính core | 10x7 | Tác giả: Nông Duy Tân |
 | 01 Phóng 5 - 1 bệ dính core | 6x7 | Tác giả: Nông Duy Tân |
-| 01 Phóng 6 - Trạm trung chuyển 6 bệ | 16x9 | Sưu tầm |
+| 01 Phóng 6 - Trạm trung chuyển 6 bệ | 16x10 | Sưu tầm |
 | 01 Phóng 7 - 8 bệ có vòm, 1 kho chạm core | 27x12 | Tác giả: Nông Duy Tân |
 | 01 Phóng 7 - 8 bệ có vòm, 1 kho chạm core - cầu thường | 27x12 | Tác giả: Nông Duy Tân |
 | 01 Phóng 8 - 16 bệ có vòm, 1 kho chạm core | 29x23 | Tác giả: Nông Duy Tân |
