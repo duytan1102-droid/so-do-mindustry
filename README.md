@@ -1,9 +1,12 @@
 # NDT
 
-327 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.41.
+347 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.42.
 
-## Có gì mới trong bản 2.41
+## Có gì mới trong bản 2.42
 
+- Thêm 10 sơ đồ sản xuất nhỏ gọn (số có chữ B) kho nằm hẳn ở góc, có than chì 37B, 10B, 01B.
+- Thẻ "Ghép góc" giờ chỉ còn ở sơ đồ có kho hoặc ô dỡ nằm đúng góc.
+- Ghi chú chừa 1 ô trống cho các dàn dễ lẫn hàng khi đặt sát nhau.
 - Ghép góc cho 10 sơ đồ điện lấy hàng từ core: chỉ cần 1 ô chạm core là phát đủ điện, kể cả lúc máy giật 15 FPS.
 - Ghép góc: 62 sơ đồ sản xuất và quân (thẻ "Ghép góc") chỉ cần 1 đến 4 ô ở góc chạm core là chạy đủ sức, có ghi rõ ô nào trong từng sơ đồ.
 - Đo ở 120, 60, 30 và 15 FPS; sơ đồ nào yếu khi máy giật có ghi chú MÁY YẾU.
@@ -164,14 +167,24 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 |---|---|---|
 | 06 01 Than chì, không cần điện | 7x5 | Tác giả: Nông Duy Tân |
 | 06 01 Than chì, không cần điện - zin | 7x5 | Tác giả: Nông Duy Tân |
+| 06 01B Than chì 3 máy nhỏ, không điện, kho ở góc | 6x6 | Tác giả: Nông Duy Tân |
+| 06 01B Than chì 3 máy nhỏ, không điện, kho ở góc - zin | 6x6 | Tác giả: Nông Duy Tân |
 | 06 02 Silicon nhỏ | 7x5 | Tác giả: Nông Duy Tân |
 | 06 02 Silicon nhỏ - zin | 7x5 | Tác giả: Nông Duy Tân |
+| 06 02B Silicon 3 lò nhỏ, kho ở góc | 6x6 | Tác giả: Nông Duy Tân |
+| 06 02B Silicon 3 lò nhỏ, kho ở góc - zin | 6x6 | Tác giả: Nông Duy Tân |
 | 06 03 Thủy tinh nhỏ | 7x5 | Tác giả: Nông Duy Tân |
 | 06 03 Thủy tinh nhỏ - zin | 7x5 | Tác giả: Nông Duy Tân |
+| 06 03B Thủy tinh 3 lò, kho ở góc | 6x6 | Tác giả: Nông Duy Tân |
+| 06 03B Thủy tinh 3 lò, kho ở góc - zin | 6x6 | Tác giả: Nông Duy Tân |
 | 06 04 Nhiệt thạch | 7x5 | Tác giả: Nông Duy Tân |
 | 06 04 Nhiệt thạch - zin | 7x5 | Tác giả: Nông Duy Tân |
+| 06 04B Nhiệt thạch 3 máy, kho ở góc | 6x6 | Tác giả: Nông Duy Tân |
+| 06 04B Nhiệt thạch 3 máy, kho ở góc - zin | 6x6 | Tác giả: Nông Duy Tân |
 | 06 05 Chất nổ | 7x5 | Tác giả: Nông Duy Tân |
 | 06 05 Chất nổ - zin | 7x5 | Tác giả: Nông Duy Tân |
+| 06 05B Chất nổ 3 máy, kho ở góc | 7x6 | Tác giả: Nông Duy Tân |
+| 06 05B Chất nổ 3 máy, kho ở góc - zin | 7x6 | Tác giả: Nông Duy Tân |
 | 06 06 Nhựa | 7x5 | Tác giả: Nông Duy Tân |
 | 06 06 Nhựa - zin | 7x5 | Tác giả: Nông Duy Tân |
 | 06 07 Than từ bào tử | 7x5 | Tác giả: Nông Duy Tân |
@@ -180,12 +193,20 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 06 08 Cát từ phế liệu - zin | 5x5 | Tác giả: Nông Duy Tân |
 | 06 09 Silicon 3 máy lớn | 9x7 | Tác giả: Nông Duy Tân |
 | 06 09 Silicon 3 máy lớn - zin | 9x7 | Tác giả: Nông Duy Tân |
+| 06 09B Silicon 2 máy lớn, kho ở góc | 6x7 | Tác giả: Nông Duy Tân |
+| 06 09B Silicon 2 máy lớn, kho ở góc - zin | 6x7 | Tác giả: Nông Duy Tân |
 | 06 10 Than chì 3 máy lớn | 9x8 | Tác giả: Nông Duy Tân |
 | 06 10 Than chì 3 máy lớn - zin | 9x8 | Tác giả: Nông Duy Tân |
+| 06 10B Than chì 1 máy ép lớn, nhỏ gọn, kho ở góc | 6x6 | Tác giả: Nông Duy Tân |
+| 06 10B Than chì 1 máy ép lớn, nhỏ gọn, kho ở góc - zin | 6x6 | Tác giả: Nông Duy Tân |
 | 06 11 Hợp kim 3 lò | 9x7 | Tác giả: Nông Duy Tân |
 | 06 11 Hợp kim 3 lò - zin | 9x7 | Tác giả: Nông Duy Tân |
+| 06 11B Hợp kim 2 lò, kho ở góc | 6x7 | Tác giả: Nông Duy Tân |
+| 06 11B Hợp kim 2 lò, kho ở góc - zin | 6x7 | Tác giả: Nông Duy Tân |
 | 06 12 Sợi lượng tử 4 máy | 7x7 | Tác giả: Nông Duy Tân |
 | 06 12 Sợi lượng tử 4 máy - zin | 7x5 | Tác giả: Nông Duy Tân |
+| 06 12B Sợi lượng tử 3 máy, kho ở góc | 8x6 | Tác giả: Nông Duy Tân |
+| 06 12B Sợi lượng tử 3 máy, kho ở góc - zin | 8x6 | Tác giả: Nông Duy Tân |
 | 06 13 Silicon 7 lò lớn | 13x13 | Sưu tầm |
 | 06 13 Silicon 7 lò lớn - zin | 13x11 | Sưu tầm |
 | 06 14 Silicon 12 lò nhỏ | 10x11 | Sưu tầm |
@@ -234,6 +255,8 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 06 36 Thủy tinh nhỏ gọn 8x5 | 8x5 | Sưu tầm |
 | 06 37 Than chì 5 máy ép lớn | 12x10 | Sưu tầm |
 | 06 37 Than chì 5 máy ép lớn - zin | 12x9 | Sưu tầm |
+| 06 37B Than chì 2 máy ép lớn có tăng tốc, kho ở góc | 6x9 | Tác giả: Nông Duy Tân |
+| 06 37B Than chì 2 máy ép lớn có tăng tốc, kho ở góc - zin | 6x9 | Tác giả: Nông Duy Tân |
 | 06 38 Than chì 18 máy ép lớn | 18x22 | Sưu tầm |
 | 06 38 Than chì 18 máy ép lớn - zin | 16x22 | Sưu tầm |
 | 06 39 Nhiệt thạch 36 máy | 15x20 | Sưu tầm |
