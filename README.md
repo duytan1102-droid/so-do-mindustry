@@ -1,9 +1,10 @@
 # NDT
 
-297 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.29.
+298 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.30.
 
-## Có gì mới trong bản 2.29
+## Có gì mới trong bản 2.30
 
+- Thủ 11B: máy gửi đạn thori từ core sang Thủ 11, không cần Flare nữa.
 - Điện 1, 11, 12, 13, 18 phát nhiều hơn 37 đến 50%, chỉ gắn thêm máy tăng tốc.
 - Sợi lượng tử 12, 18, 24 nhanh hơn gấp đôi. Than chì, hợp kim, thủy tinh, nhiệt thạch và nhiều dàn làm quân nhanh hơn 20 đến 80%.
 - Silicon nhanh hơn: số 09, 13, 14, 43, 75 tăng khoảng 50%. Số 32 không còn bắt buộc có Flare.
@@ -353,6 +354,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 09 Thủ 9 - 4 Foreshadow, 16 Swarmer | 24x10 | Sưu tầm |
 | 09 Thủ 10 - Chốt hỗn hợp 23 pháo | 31x13 | Sưu tầm |
 | 09 Thủ 11 - 4 pháo Spectre có khiên | 16x16 | Sưu tầm |
+| 09 Thủ 11B - Máy gửi đạn thori cho Thủ 11 | 4x4 | Tác giả: Nông Duy Tân |
 | 09 Thủ 12 - 3 Cyclone, quân nào cũng tiếp đạn được | 7x7 | Sưu tầm |
 | 09 Thủ 13 - 2 Cyclone gọn 7x6 | 7x6 | Sưu tầm |
 | 09 Thủ 14 - Pháo đài quanh Core Nucleus | 32x32 | Sưu tầm |
