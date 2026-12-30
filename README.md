@@ -1,9 +1,11 @@
 # NDT
 
-347 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.42.
+366 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.43.
 
-## Có gì mới trong bản 2.42
+## Có gì mới trong bản 2.43
 
+- Bãi đáp đặt xa core: Đáp 9 (2 bãi), Đáp 10 (4 bãi), hàng bắn về Đáp 11 là trạm nhận nhỏ 6x4 ở góc core.
+- 8 sơ đồ quân có kho 3x3 thò ra góc (số có chữ B: 10B, 17B, 20B, 22B, 23B, 25B, 26B, 27B). 10 sơ đồ quân có sẵn kho ở góc: 1 ô kho chạm core là chạy đủ.
 - Thêm 10 sơ đồ sản xuất nhỏ gọn (số có chữ B) kho nằm hẳn ở góc, có than chì 37B, 10B, 01B.
 - Thẻ "Ghép góc" giờ chỉ còn ở sơ đồ có kho hoặc ô dỡ nằm đúng góc.
 - Ghi chú chừa 1 ô trống cho các dàn dễ lẫn hàng khi đặt sát nhau.
@@ -109,6 +111,9 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 02 Đáp 6 - 1 bãi dính core | 5x6 | Tác giả: Nông Duy Tân |
 | 02 Đáp 7 - 15 bãi đi chiến dịch, tự chiết nước | 28x19 | Cải tiến: Nông Duy Tân |
 | 02 Đáp 8 - 4 bãi kèm điện vi sai và nước | 19x12 | Tác giả: Nông Duy Tân |
+| 02 Đáp 9 - 2 bãi đặt xa core, bắn hàng về core | 8x7 | Tác giả: Nông Duy Tân |
+| 02 Đáp 10 - 4 bãi đặt xa core, bắn hàng về core | 8x11 | Tác giả: Nông Duy Tân |
+| 02 Đáp 11 - Trạm nhận ở core, kho ở góc | 6x4 | Tác giả: Nông Duy Tân |
 
 ### 03 Điện
 
@@ -362,6 +367,8 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 07 09 Atrax kèm silicon - zin | 12x18 | Sưu tầm |
 | 07 10 Poly và Mono loại nhỏ | 10x10 | Sưu tầm |
 | 07 10 Poly và Mono loại nhỏ - zin | 7x10 | Sưu tầm |
+| 07 10B Poly và Mono loại nhỏ, kho ở góc | 12x12 | Sưu tầm |
+| 07 10B Poly và Mono loại nhỏ, kho ở góc - zin | 9x12 | Sưu tầm |
 | 07 11 Zenith và Mega, đặt xa core | 10x11 | Sưu tầm |
 | 07 12 Flare, Horizon, Mono, Poly, đặt xa core | 8x9 | Sưu tầm |
 | 07 13 Flare và Mono, đặt xa core | 7x6 | Sưu tầm |
@@ -372,24 +379,38 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 07 16 Zenith nhanh, 3 dây chuyền - zin | 19x18 | Sưu tầm |
 | 07 17 Dagger trên cát đen, 6 xưởng | 10x14 | Sưu tầm |
 | 07 17 Dagger trên cát đen, 6 xưởng - zin | 10x13 | Sưu tầm |
+| 07 17B Dagger trên cát đen, 6 xưởng, kho ở góc | 13x14 | Sưu tầm |
+| 07 17B Dagger trên cát đen, 6 xưởng, kho ở góc - zin | 13x13 | Sưu tầm |
 | 07 18 Horizon trên cát đen, không cần core cấp | 9x12 | Sưu tầm |
 | 07 19 Flare trên cát đen, 9 xưởng | 16x20 | Sưu tầm |
 | 07 20 Crawler trên cát đen, 6 xưởng | 18x10 | Sưu tầm |
 | 07 20 Crawler trên cát đen, 6 xưởng - zin | 18x9 | Sưu tầm |
+| 07 20B Crawler trên cát đen, 6 xưởng, kho ở góc | 21x10 | Sưu tầm |
+| 07 20B Crawler trên cát đen, 6 xưởng, kho ở góc - zin | 21x9 | Sưu tầm |
 | 07 21 Mono, 7 xưởng | 9x14 | Sưu tầm |
 | 07 21 Mono, 7 xưởng - zin | 6x14 | Sưu tầm |
 | 07 22 Poly nhanh, gọn 6x9 - zin | 6x9 | Sưu tầm |
 | 07 22 Poly nhanh, gọn 7x9 | 7x9 | Sưu tầm |
+| 07 22B Poly nhanh, gọn, kho ở góc | 8x11 | Sưu tầm |
+| 07 22B Poly nhanh, gọn, kho ở góc - zin | 7x11 | Sưu tầm |
 | 07 23 Quasar | 13x10 | Sưu tầm |
 | 07 23 Quasar - zin | 13x9 | Sưu tầm |
+| 07 23B Quasar, kho ở góc | 15x12 | Sưu tầm |
+| 07 23B Quasar, kho ở góc - zin | 15x11 | Sưu tầm |
 | 07 24 Fortress, gọn 5x15 - zin | 5x15 | Sưu tầm |
 | 07 24 Fortress, gọn 8x15 | 8x15 | Sưu tầm |
 | 07 25 Zenith mini 7x9 - zin | 7x9 | Sưu tầm |
 | 07 25 Zenith mini 8x9 | 8x9 | Sưu tầm |
+| 07 25B Zenith mini, kho ở góc | 10x11 | Sưu tầm |
+| 07 25B Zenith mini, kho ở góc - zin | 9x11 | Sưu tầm |
 | 07 26 Poly mini 9x6 - zin | 9x6 | Sưu tầm |
 | 07 26 Poly mini 9x7 | 9x7 | Sưu tầm |
+| 07 26B Poly mini, kho ở góc | 9x10 | Sưu tầm |
+| 07 26B Poly mini, kho ở góc - zin | 9x9 | Sưu tầm |
 | 07 27 Atrax mini 7x9 - zin | 7x9 | Sưu tầm |
 | 07 27 Atrax mini 8x9 | 8x9 | Sưu tầm |
+| 07 27B Atrax mini, kho ở góc | 10x10 | Sưu tầm |
+| 07 27B Atrax mini, kho ở góc - zin | 9x10 | Sưu tầm |
 
 ### 08 Điện dính core và điện tự túc
 
