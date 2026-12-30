@@ -1,9 +1,11 @@
 # NDT
 
-317 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.34.
+319 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.35.
 
-## Có gì mới trong bản 2.34
+## Có gì mới trong bản 2.35
 
+- Phóng 14 và Phóng 15: dàn 8 bệ và 4 bệ đặt xa core, cho map không xây được 16 bệ.
+- Sửa Phóng 12, 12B: chọn 1 loại ở ô lọc thì chỉ gửi đúng loại đó.
 - Tiện ích 7: vòm tăng tốc đặt xa core, quân tự tiếp hàng, tự chọn quân.
 - 18 sơ đồ có hai bản: cầu lượng tử và cầu thường (không cần sợi lượng tử cho đường hàng). Lọc bằng thẻ "Cầu thường", "Cầu lượng tử".
 - Sửa dây điện cho nhiều sơ đồ: nối một dây là cả sơ đồ có điện.
@@ -68,6 +70,8 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 01 Phóng 12C - Trạm gửi cổ hẹp, khe 2 ô | 10x6 | Tác giả: Nông Duy Tân |
 | 01 Phóng 12D - Trạm gửi cổ hẹp, khe 1 ô | 10x8 | Tác giả: Nông Duy Tân |
 | 01 Phóng 13 - 16 bệ có vòm, đặt xa core | 29x29 | Tác giả: Nông Duy Tân |
+| 01 Phóng 14 - 8 bệ có vòm, đặt xa core | 27x15 | Tác giả: Nông Duy Tân |
+| 01 Phóng 15 - 4 bệ có vòm, đặt xa core | 11x12 | Tác giả: Nông Duy Tân |
 
 ### 02 Bãi đáp
 
