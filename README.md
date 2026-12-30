@@ -1,9 +1,11 @@
 # NDT
 
-319 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.35.
+322 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.36.
 
-## Có gì mới trong bản 2.35
+## Có gì mới trong bản 2.36
 
+- Phóng 16 (4 bệ), Phóng 17 (8 bệ), Phóng 12E (trạm bắn hàng): chỉ chạm core 3 đến 5 ô, chừa 7 đến 8 hàng ô trống cạnh core cho băng chuyền và máy sản xuất.
+- Phóng 8, Phóng 13: thêm nút điện lớn, đỡ rơi máy khỏi lưới khi xây thiếu nguyên liệu.
 - Phóng 14 và Phóng 15: dàn 8 bệ và 4 bệ đặt xa core, cho map không xây được 16 bệ.
 - Sửa Phóng 12, 12B: chọn 1 loại ở ô lọc thì chỉ gửi đúng loại đó.
 - Tiện ích 7: vòm tăng tốc đặt xa core, quân tự tiếp hàng, tự chọn quân.
@@ -69,9 +71,12 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 01 Phóng 12B - Trạm gửi ghép góc core đã kín kho | 11x10 | Tác giả: Nông Duy Tân |
 | 01 Phóng 12C - Trạm gửi cổ hẹp, khe 2 ô | 10x6 | Tác giả: Nông Duy Tân |
 | 01 Phóng 12D - Trạm gửi cổ hẹp, khe 1 ô | 10x8 | Tác giả: Nông Duy Tân |
+| 01 Phóng 12E - Trạm gửi, chỉ chạm core 5 ô | 8x15 | Tác giả: Nông Duy Tân |
 | 01 Phóng 13 - 16 bệ có vòm, đặt xa core | 29x29 | Tác giả: Nông Duy Tân |
 | 01 Phóng 14 - 8 bệ có vòm, đặt xa core | 27x15 | Tác giả: Nông Duy Tân |
 | 01 Phóng 15 - 4 bệ có vòm, đặt xa core | 11x12 | Tác giả: Nông Duy Tân |
+| 01 Phóng 16 - 4 bệ có vòm, chỉ chạm core 3 ô | 11x20 | Tác giả: Nông Duy Tân |
+| 01 Phóng 17 - 8 bệ có vòm, chỉ chạm core 5 ô | 27x22 | Tác giả: Nông Duy Tân |
 
 ### 02 Bãi đáp
 
