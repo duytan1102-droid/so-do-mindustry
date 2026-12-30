@@ -1,9 +1,10 @@
 # NDT
 
-316 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.33.
+317 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.34.
 
-## Có gì mới trong bản 2.33
+## Có gì mới trong bản 2.34
 
+- Tiện ích 7: vòm tăng tốc đặt xa core, quân tự tiếp hàng, tự chọn quân.
 - 18 sơ đồ có hai bản: cầu lượng tử và cầu thường (không cần sợi lượng tử cho đường hàng). Lọc bằng thẻ "Cầu thường", "Cầu lượng tử".
 - Sửa dây điện cho nhiều sơ đồ: nối một dây là cả sơ đồ có điện.
 - Điện 1, Phóng 2, Đáp 1 và Silicon 44 nhỏ lại 8 đến 17% nhờ đi hàng bằng cầu hoặc xếp lại, sản lượng giữ nguyên.
@@ -393,6 +394,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 10 Tiện ích 4 - Một bộ xử lý nuôi cả cụm máy | 3x2 | Sưu tầm |
 | 10 Tiện ích 5 - Gỡ khóa và đếm quân chở hàng | 2x2 | Tác giả: Nông Duy Tân |
 | 10 Tiện ích 6 - Bảng điện của lưới | 6x7 | Sưu tầm |
+| 10 Tiện ích 7 - Vòm quân tự tiếp hàng, tự chọn quân | 4x3 | Sưu tầm |
 
 ### 11 Core lúc phóng
 
