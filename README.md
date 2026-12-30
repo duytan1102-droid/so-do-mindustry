@@ -1,9 +1,11 @@
 # NDT
 
-366 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.43.
+370 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.44.
 
-## Có gì mới trong bản 2.43
+## Có gì mới trong bản 2.44
 
+- Zenith nhanh kho ở góc: 16B (cả dàn 3 dây chuyền) và 15B (nửa dàn, đặt 2 cái ở 2 góc core).
+- T5 từ đầu đến cuối (số 01): chỉ 1 ô kho ở góc chạm core là chạy đủ.
 - Bãi đáp đặt xa core: Đáp 9 (2 bãi), Đáp 10 (4 bãi), hàng bắn về Đáp 11 là trạm nhận nhỏ 6x4 ở góc core.
 - 8 sơ đồ quân có kho 3x3 thò ra góc (số có chữ B: 10B, 17B, 20B, 22B, 23B, 25B, 26B, 27B). 10 sơ đồ quân có sẵn kho ở góc: 1 ô kho chạm core là chạy đủ.
 - Thêm 10 sơ đồ sản xuất nhỏ gọn (số có chữ B) kho nằm hẳn ở góc, có than chì 37B, 10B, 01B.
@@ -375,8 +377,12 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 07 14 Mega, đặt xa core, ít điện | 8x11 | Sưu tầm |
 | 07 15 Zenith cực nhanh, 6 dây chuyền | 27x25 | Sưu tầm |
 | 07 15 Zenith cực nhanh, 6 dây chuyền - zin | 27x25 | Sưu tầm |
+| 07 15B Zenith cực nhanh, nửa dàn, kho ở góc | 16x25 | Sưu tầm |
+| 07 15B Zenith cực nhanh, nửa dàn, kho ở góc - zin | 16x25 | Sưu tầm |
 | 07 16 Zenith nhanh, 3 dây chuyền | 19x18 | Sưu tầm |
 | 07 16 Zenith nhanh, 3 dây chuyền - zin | 19x18 | Sưu tầm |
+| 07 16B Zenith nhanh, 3 dây chuyền, kho ở góc | 21x18 | Sưu tầm |
+| 07 16B Zenith nhanh, 3 dây chuyền, kho ở góc - zin | 21x18 | Sưu tầm |
 | 07 17 Dagger trên cát đen, 6 xưởng | 10x14 | Sưu tầm |
 | 07 17 Dagger trên cát đen, 6 xưởng - zin | 10x13 | Sưu tầm |
 | 07 17B Dagger trên cát đen, 6 xưởng, kho ở góc | 13x14 | Sưu tầm |
