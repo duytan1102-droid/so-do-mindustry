@@ -1,9 +1,12 @@
 # NDT
 
-322 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.37.
+324 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.38.
 
-## Có gì mới trong bản 2.37
+## Có gì mới trong bản 2.38
 
+- Làm lại các trạm bắn hàng Phóng 12, 12C, 12D, 12E: phần chạm core nằm ở góc sơ đồ, dễ ghép hơn.
+- Thêm Phóng 12F (rộng 3 ô, cho khe dọc) và Phóng 12G (chân 3 ô, dễ ghép nhất). Phóng 16 cũng đưa chân ra góc.
+- Sửa Phóng 12C không lấy được hàng khi chỉ chạm kho dính core.
 - Sửa điện 44 sơ đồ: xây dở vì thiếu nguyên liệu thì ít bị rơi máy khỏi lưới hơn.
 - Mẹo chữa mọi sơ đồ khi có máy mất điện: xóa các nút điện rồi đặt lại sơ đồ đè lên, game chỉ xây lại nút và nối đủ dây.
 - Phóng 16 (4 bệ), Phóng 17 (8 bệ), Phóng 12E (trạm bắn hàng): chỉ chạm core 3 đến 5 ô, chừa 7 đến 8 hàng ô trống cạnh core cho băng chuyền và máy sản xuất.
@@ -69,11 +72,13 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 01 Phóng 10 - 16 bệ dùng dầu sẵn | 21x24 | Tác giả: Nông Duy Tân |
 | 01 Phóng 11 - 4 bệ dùng dầu sẵn | 13x12 | Tác giả: Nông Duy Tân |
 | 01 Phóng 11 - 4 bệ dùng dầu sẵn - cầu thường | 14x12 | Tác giả: Nông Duy Tân |
-| 01 Phóng 12 - Trạm gửi cho 16 bệ xa core, kho ở góc | 10x10 | Tác giả: Nông Duy Tân |
+| 01 Phóng 12 - Trạm gửi lớn, kho ở góc | 7x10 | Tác giả: Nông Duy Tân |
 | 01 Phóng 12B - Trạm gửi ghép góc core đã kín kho | 11x10 | Tác giả: Nông Duy Tân |
-| 01 Phóng 12C - Trạm gửi cổ hẹp, khe 2 ô | 10x6 | Tác giả: Nông Duy Tân |
-| 01 Phóng 12D - Trạm gửi cổ hẹp, khe 1 ô | 10x8 | Tác giả: Nông Duy Tân |
-| 01 Phóng 12E - Trạm gửi, chỉ chạm core 5 ô | 8x15 | Tác giả: Nông Duy Tân |
+| 01 Phóng 12C - Trạm gửi chân 2 ô ở góc | 7x8 | Tác giả: Nông Duy Tân |
+| 01 Phóng 12D - Trạm gửi chân 1 ô ở góc | 7x10 | Tác giả: Nông Duy Tân |
+| 01 Phóng 12E - Trạm gửi chân 5 ô ở góc, đứng cách core | 8x14 | Tác giả: Nông Duy Tân |
+| 01 Phóng 12F - Trạm gửi dọc, rộng 3 ô | 3x11 | Tác giả: Nông Duy Tân |
+| 01 Phóng 12G - Trạm gửi chân 3 ô ở góc, đứng cách core | 5x14 | Tác giả: Nông Duy Tân |
 | 01 Phóng 13 - 16 bệ có vòm, đặt xa core | 29x29 | Tác giả: Nông Duy Tân |
 | 01 Phóng 14 - 8 bệ có vòm, đặt xa core | 27x15 | Tác giả: Nông Duy Tân |
 | 01 Phóng 15 - 4 bệ có vòm, đặt xa core | 11x12 | Tác giả: Nông Duy Tân |
