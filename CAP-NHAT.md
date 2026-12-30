@@ -1,6 +1,6 @@
-# Mod NDT, bản 2.30
+# Mod NDT, bản 2.31
 
-297 sơ đồ Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản này gộp mọi thay đổi từ 2.21 đến 2.30.
+297 sơ đồ Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản này gộp mọi thay đổi từ 2.21 đến 2.31.
 
 ## Mới
 - **Bệ phóng đặt xa core.** Phóng 13 là dàn 16 bệ có vòm, đặt đâu cũng được, cách trạm gửi tối đa 55 ô, khoảng 7.000 hàng/phút khi kho đã đầy.
@@ -15,6 +15,8 @@
 - **Sản xuất 71B:** silicon trên cát thường, đặt rời, xếp chồng nhiều tầng được.
 
 ## Tốt hơn
+- Phòng thủ: Thủ 1, 2, 3, 4, 9, 12, 13, 15 gắn thêm máy tăng tốc, pháo bắn nhanh hơn một nửa khi có điện.
+- Thủ 15: trước đây core hết hợp kim là pháo không có đạn, nay tự chuyển sang chất nổ.
 - Thủ 11 có thêm máy gửi đạn Thủ 11B: đặt sát core, bấm nối sang máy phóng trong Thủ 11 là pháo tự đầy đạn, không cần Flare.
 - Điện vi sai phát nhiều hơn 37 đến 50%: Điện 1 lên 12.960/giây, Điện 11 lên 12.030, Điện 12 lên 2.970, Điện 13 lên 19.440, Điện 18 lên 3.250.
 - Sợi lượng tử 12, 18 và 24 nhanh hơn gấp đôi: 230, 330 và 590/phút.

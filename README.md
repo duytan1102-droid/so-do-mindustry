@@ -1,9 +1,10 @@
 # NDT
 
-298 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.30.
+298 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.31.
 
-## Có gì mới trong bản 2.30
+## Có gì mới trong bản 2.31
 
+- Thủ 1, 2, 3, 4, 9, 12, 13, 15 bắn nhanh hơn một nửa nhờ máy tăng tốc. Thủ 15 hết hợp kim vẫn có đạn.
 - Thủ 11B: máy gửi đạn thori từ core sang Thủ 11, không cần Flare nữa.
 - Điện 1, 11, 12, 13, 18 phát nhiều hơn 37 đến 50%, chỉ gắn thêm máy tăng tốc.
 - Sợi lượng tử 12, 18, 24 nhanh hơn gấp đôi. Than chì, hợp kim, thủy tinh, nhiệt thạch và nhiều dàn làm quân nhanh hơn 20 đến 80%.
@@ -344,21 +345,21 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | Sơ đồ | Cỡ | Ghi chú |
 |---|---|---|
 | 09 Thủ 1 - Pháo dính core, hợp kim và sợi lượng tử | 12x10 | Tác giả: Nông Duy Tân |
-| 09 Thủ 2 - 4 pháo Ripple | 6x7 | Sưu tầm |
-| 09 Thủ 3 - 4 pháo Cyclone | 6x8 | Sưu tầm |
-| 09 Thủ 4 - 4 pháo Salvo | 5x5 | Sưu tầm |
+| 09 Thủ 2 - 4 pháo Ripple | 8x7 | Sưu tầm |
+| 09 Thủ 3 - 4 pháo Cyclone | 6x9 | Sưu tầm |
+| 09 Thủ 4 - 4 pháo Salvo | 6x5 | Sưu tầm |
 | 09 Thủ 5 - 3 pháo Spectre | 8x9 | Sưu tầm |
 | 09 Thủ 6 - 1 pháo Foreshadow | 4x8 | Sưu tầm |
 | 09 Thủ 7 - 2 Cyclone, 1 Tsunami | 10x5 | Sưu tầm |
 | 09 Thủ 8 - 8 pháo Foreshadow dính core | 11x29 | Sưu tầm |
-| 09 Thủ 9 - 4 Foreshadow, 16 Swarmer | 24x10 | Sưu tầm |
+| 09 Thủ 9 - 4 Foreshadow, 16 Swarmer | 24x12 | Sưu tầm |
 | 09 Thủ 10 - Chốt hỗn hợp 23 pháo | 31x13 | Sưu tầm |
 | 09 Thủ 11 - 4 pháo Spectre có khiên | 16x16 | Sưu tầm |
 | 09 Thủ 11B - Máy gửi đạn thori cho Thủ 11 | 4x4 | Tác giả: Nông Duy Tân |
-| 09 Thủ 12 - 3 Cyclone, quân nào cũng tiếp đạn được | 7x7 | Sưu tầm |
-| 09 Thủ 13 - 2 Cyclone gọn 7x6 | 7x6 | Sưu tầm |
+| 09 Thủ 12 - 3 Cyclone, quân nào cũng tiếp đạn được | 9x7 | Sưu tầm |
+| 09 Thủ 13 - 2 Cyclone gọn 9x6 | 9x6 | Sưu tầm |
 | 09 Thủ 14 - Pháo đài quanh Core Nucleus | 32x32 | Sưu tầm |
-| 09 Thủ 15 - 4 Swarmer gọn, đặt đâu cũng được | 6x5 | Sưu tầm |
+| 09 Thủ 15 - 4 Swarmer gọn, đặt đâu cũng được | 6x6 | Sưu tầm |
 | 09 Thủ 16 - Meltdown tự lo điện nước | 10x15 | Sưu tầm |
 | 09 Thủ 17 - 5 Hail, chống bộ binh lúc đầu | 4x3 | Sưu tầm |
 
