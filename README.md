@@ -1,9 +1,10 @@
 # NDT
 
-324 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.38.
+327 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.39.
 
-## Có gì mới trong bản 2.38
+## Có gì mới trong bản 2.39
 
+- Thêm Phóng 17B, 9B, 11B: dàn phóng lấy thẳng từ core, chân 3 đến 5 ô nằm ở góc sơ đồ.
 - Làm lại các trạm bắn hàng Phóng 12, 12C, 12D, 12E: phần chạm core nằm ở góc sơ đồ, dễ ghép hơn.
 - Thêm Phóng 12F (rộng 3 ô, cho khe dọc) và Phóng 12G (chân 3 ô, dễ ghép nhất). Phóng 16 cũng đưa chân ra góc.
 - Sửa Phóng 12C không lấy được hàng khi chỉ chạm kho dính core.
@@ -69,9 +70,11 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 01 Phóng 8 - 16 bệ có vòm, 1 kho chạm core - cầu thường | 29x23 | Tác giả: Nông Duy Tân |
 | 01 Phóng 9 - 8 bệ dùng dầu sẵn | 21x12 | Tác giả: Nông Duy Tân |
 | 01 Phóng 9 - 8 bệ dùng dầu sẵn - cầu thường | 23x12 | Tác giả: Nông Duy Tân |
+| 01 Phóng 9B - 8 bệ dùng dầu sẵn, chân 5 ô ở góc | 21x21 | Tác giả: Nông Duy Tân |
 | 01 Phóng 10 - 16 bệ dùng dầu sẵn | 21x24 | Tác giả: Nông Duy Tân |
 | 01 Phóng 11 - 4 bệ dùng dầu sẵn | 13x12 | Tác giả: Nông Duy Tân |
 | 01 Phóng 11 - 4 bệ dùng dầu sẵn - cầu thường | 14x12 | Tác giả: Nông Duy Tân |
+| 01 Phóng 11B - 4 bệ dùng dầu sẵn, chân 3 ô ở góc | 13x22 | Tác giả: Nông Duy Tân |
 | 01 Phóng 12 - Trạm gửi lớn, kho ở góc | 7x10 | Tác giả: Nông Duy Tân |
 | 01 Phóng 12B - Trạm gửi ghép góc core đã kín kho | 11x10 | Tác giả: Nông Duy Tân |
 | 01 Phóng 12C - Trạm gửi chân 2 ô ở góc | 7x8 | Tác giả: Nông Duy Tân |
@@ -84,6 +87,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 01 Phóng 15 - 4 bệ có vòm, đặt xa core | 11x12 | Tác giả: Nông Duy Tân |
 | 01 Phóng 16 - 4 bệ có vòm, chỉ chạm core 3 ô | 11x20 | Tác giả: Nông Duy Tân |
 | 01 Phóng 17 - 8 bệ có vòm, chỉ chạm core 5 ô | 27x22 | Tác giả: Nông Duy Tân |
+| 01 Phóng 17B - 8 bệ có vòm, chân 5 ô ở góc | 27x22 | Tác giả: Nông Duy Tân |
 
 ### 02 Bãi đáp
 
