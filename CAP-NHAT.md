@@ -1,6 +1,6 @@
-# Mod NDT, bản 2.48
+# Mod NDT, bản 2.49
 
-404 sơ đồ Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản này gộp mọi thay đổi từ 2.21 đến 2.48.
+404 sơ đồ Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản này gộp mọi thay đổi từ 2.21 đến 2.49.
 
 ## Mới
 - **Bệ phóng đặt xa core.** Phóng 13 là dàn 16 bệ có vòm, đặt đâu cũng được, cách trạm gửi tối đa 55 ô, khoảng 7.000 hàng/phút khi kho đã đầy.
@@ -15,6 +15,10 @@
 - **Sản xuất 71B:** silicon trên cát thường, đặt rời, xếp chồng nhiều tầng được.
 
 ## Tốt hơn
+- Rà lại cả 404 sơ đồ theo 3 tiêu chí: gọn, ít tốn tài nguyên, chạy ổn từ 120 xuống 15 FPS. Thẻ "Nên dùng" cho 34 sơ đồ tốt nhất mỗi loại; 15 sơ đồ đã có bản tốt hơn được ghi rõ số thay thế.
+- Làm lại 16 nhà máy wireless: dùng bộ xử lý nhỏ 1 ô, rẻ hơn tới 18%, ghi rõ mức FPS thấp.
+- Phụ 7 (quân đào quặng) từ 11x3 còn 7x2, rẻ hơn 60%, sức đào như cũ. Phóng 12 và 12D rẻ hơn 320 nguyên liệu.
+- Sửa Quân 11 (Zenith và Mega, đặt xa core): dàn này cần Poly, bản trước ghi nhầm là Flare. Đổi loại quân bằng ô lọc, cách làm ghi trong mô tả.
 - Thêm 16 nhà máy wireless, số có chữ W từ 85W đến 100W: quân bay tự chở nguyên liệu từ core tới và chở hàng về trong cùng chuyến. Không cần máy phóng, băng chuyền hay trạm nhận, xây xong nối điện là chạy. Cần 2 đến 10 Poly tùy nhà máy, Mega, Mono, Flare cũng được.
 - Sửa số 93 (thủy tinh nhỡ) bị nối sai dây điện ở bản 2.47: xóa các nút điện rồi đặt lại sơ đồ đè lên.
 - Thêm 11 nhà máy đặt xa core trên nền cát, có sẵn máy phóng bắn hàng về Đáp 11:
