@@ -1,9 +1,11 @@
 # NDT
 
-388 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.47.
+404 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.48.
 
-## Có gì mới trong bản 2.47
+## Có gì mới trong bản 2.48
 
+- 16 nhà máy wireless (85W đến 100W): quân bay tự chở nguyên liệu đi và chở hàng về core, không cần máy phóng hay trạm nhận. Thẻ "Wireless".
+- Sửa số 93 (thủy tinh nhỡ) bị nối sai dây điện. Đã xây bản 2.47 thì xóa các nút điện rồi đặt lại sơ đồ đè lên.
 - Thêm 11 nhà máy đặt xa core trên nền cát: 8 cỡ nhỡ (90 đến 97: than chì, silicon, than, thủy tinh, nhựa, nhiệt thạch, chất nổ, hợp kim) và 3 cỡ lớn (98 cát, 99 nhiệt thạch, 100 chất nổ). Thẻ "Cỡ nhỡ", "Cỡ lớn".
 - 5 nhà máy cỡ lớn đặt xa core trên nền cát (85 than chì, 86 thủy tinh, 87 nhựa, 88 silicon, 89 sợi lượng tử), có sẵn máy phóng bắn hàng về Đáp 11 ở core. Lọc thẻ "Xa core".
 - 32B: silicon 18 lò lớn cho core 4x4, hai kho gần nhau hơn nên core 4x4 chạm đủ cả hai, khoảng 13.600/phút.
@@ -350,21 +352,37 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 06 83 Nhiệt thạch mini 7x7 | 7x7 | Sưu tầm |
 | 06 84 Cát từ phế liệu, dải mỏng 2x10 | 2x10 | Sưu tầm |
 | 06 85 Than chì lớn trên cát, xa core | 18x27 | Sưu tầm |
+| 06 85W Than chì lớn trên cát, wireless | 18x27 | Sưu tầm |
 | 06 86 Thủy tinh lớn trên cát, xa core | 15x16 | Sưu tầm |
+| 06 86W Thủy tinh lớn trên cát, wireless | 10x15 | Sưu tầm |
 | 06 87 Nhựa lớn trên cát, xa core | 29x13 | Sưu tầm |
+| 06 87W Nhựa lớn trên cát, wireless | 29x13 | Sưu tầm |
 | 06 88 Silicon lớn trên cát, xa core | 26x16 | Sưu tầm |
+| 06 88W Silicon lớn trên cát, wireless | 26x17 | Sưu tầm |
 | 06 89 Sợi lượng tử trên cát, xa core | 19x16 | Sưu tầm |
+| 06 89W Sợi lượng tử lớn trên cát, wireless | 16x13 | Sưu tầm |
 | 06 90 Than chì nhỡ trên cát, xa core | 18x15 | Sưu tầm |
+| 06 90W Than chì nhỡ trên cát, wireless | 18x15 | Sưu tầm |
 | 06 91 Silicon nhỡ trên cát, xa core | 12x15 | Sưu tầm |
+| 06 91W Silicon nhỡ trên cát, wireless | 12x15 | Sưu tầm |
 | 06 92 Than nhỡ trên cát, xa core | 13x14 | Sưu tầm |
+| 06 92W Than nhỡ trên cát, wireless | 13x14 | Sưu tầm |
 | 06 93 Thủy tinh nhỡ trên cát, xa core | 13x20 | Sưu tầm |
+| 06 93W Thủy tinh nhỡ trên cát, wireless | 12x17 | Sưu tầm |
 | 06 94 Nhựa nhỡ trên cát, xa core | 12x16 | Sưu tầm |
+| 06 94W Nhựa nhỡ trên cát, wireless | 12x13 | Sưu tầm |
 | 06 95 Nhiệt thạch nhỡ trên cát, xa core | 11x13 | Sưu tầm |
+| 06 95W Nhiệt thạch nhỡ trên cát, wireless | 11x13 | Sưu tầm |
 | 06 96 Chất nổ nhỡ trên cát, xa core | 16x16 | Sưu tầm |
+| 06 96W Chất nổ nhỡ trên cát, wireless | 15x16 | Sưu tầm |
 | 06 97 Hợp kim nhỡ trên cát, xa core | 18x16 | Sưu tầm |
+| 06 97W Hợp kim nhỡ trên cát, wireless | 11x15 | Sưu tầm |
 | 06 98 Cát lớn, xa core | 9x13 | Sưu tầm |
+| 06 98W Cát lớn, wireless | 9x13 | Sưu tầm |
 | 06 99 Nhiệt thạch lớn trên cát, xa core | 11x23 | Sưu tầm |
+| 06 99W Nhiệt thạch lớn trên cát, wireless | 11x23 | Sưu tầm |
 | 06 100 Chất nổ lớn trên cát, xa core | 29x16 | Sưu tầm |
+| 06 100W Chất nổ lớn trên cát, wireless | 27x16 | Sưu tầm |
 
 ### 07 Quân
 
