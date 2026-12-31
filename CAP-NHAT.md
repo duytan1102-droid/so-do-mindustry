@@ -1,6 +1,6 @@
-# Mod NDT, bản 2.46
+# Mod NDT, bản 2.47
 
-377 sơ đồ Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản này gộp mọi thay đổi từ 2.21 đến 2.46.
+388 sơ đồ Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản này gộp mọi thay đổi từ 2.21 đến 2.47.
 
 ## Mới
 - **Bệ phóng đặt xa core.** Phóng 13 là dàn 16 bệ có vòm, đặt đâu cũng được, cách trạm gửi tối đa 55 ô, khoảng 7.000 hàng/phút khi kho đã đầy.
@@ -15,6 +15,10 @@
 - **Sản xuất 71B:** silicon trên cát thường, đặt rời, xếp chồng nhiều tầng được.
 
 ## Tốt hơn
+- Thêm 11 nhà máy đặt xa core trên nền cát, có sẵn máy phóng bắn hàng về Đáp 11:
+  - Cỡ nhỡ: 90 than chì, 91 silicon, 92 than (ba loại này không cần core cấp gì), 93 thủy tinh, 94 nhựa, 95 nhiệt thạch, 96 chất nổ, 97 hợp kim.
+  - Cỡ lớn: 98 cát 2.160/phút, 99 nhiệt thạch 800/phút, 100 chất nổ 540/phút.
+  - Thẻ mới "Cỡ nhỡ" và "Cỡ lớn".
 - Thêm 5 nhà máy cỡ lớn đặt xa core trên nền cát, tự đào cát, tự chiết nước, máy phóng khối bắn hàng về Đáp 11 (thẻ "Xa core"):
   - 85 Than chì 18x27: 2.160/phút trên cát đen, 1.260/phút trên cát thường, không cần core cấp gì.
   - 86 Thủy tinh 15x16: 1.800/phút, cần chì.

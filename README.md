@@ -1,9 +1,10 @@
 # NDT
 
-377 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.46.
+388 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.47.
 
-## Có gì mới trong bản 2.46
+## Có gì mới trong bản 2.47
 
+- Thêm 11 nhà máy đặt xa core trên nền cát: 8 cỡ nhỡ (90 đến 97: than chì, silicon, than, thủy tinh, nhựa, nhiệt thạch, chất nổ, hợp kim) và 3 cỡ lớn (98 cát, 99 nhiệt thạch, 100 chất nổ). Thẻ "Cỡ nhỡ", "Cỡ lớn".
 - 5 nhà máy cỡ lớn đặt xa core trên nền cát (85 than chì, 86 thủy tinh, 87 nhựa, 88 silicon, 89 sợi lượng tử), có sẵn máy phóng bắn hàng về Đáp 11 ở core. Lọc thẻ "Xa core".
 - 32B: silicon 18 lò lớn cho core 4x4, hai kho gần nhau hơn nên core 4x4 chạm đủ cả hai, khoảng 13.600/phút.
 - 8 sơ đồ cần Core Nucleus 5x5 mới chạm đủ kho (15, 29, 32, 34, 39, 54, 59, 68) nay ghi rõ và có thẻ "Core 5x5".
@@ -353,6 +354,17 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 06 87 Nhựa lớn trên cát, xa core | 29x13 | Sưu tầm |
 | 06 88 Silicon lớn trên cát, xa core | 26x16 | Sưu tầm |
 | 06 89 Sợi lượng tử trên cát, xa core | 19x16 | Sưu tầm |
+| 06 90 Than chì nhỡ trên cát, xa core | 18x15 | Sưu tầm |
+| 06 91 Silicon nhỡ trên cát, xa core | 12x15 | Sưu tầm |
+| 06 92 Than nhỡ trên cát, xa core | 13x14 | Sưu tầm |
+| 06 93 Thủy tinh nhỡ trên cát, xa core | 13x20 | Sưu tầm |
+| 06 94 Nhựa nhỡ trên cát, xa core | 12x16 | Sưu tầm |
+| 06 95 Nhiệt thạch nhỡ trên cát, xa core | 11x13 | Sưu tầm |
+| 06 96 Chất nổ nhỡ trên cát, xa core | 16x16 | Sưu tầm |
+| 06 97 Hợp kim nhỡ trên cát, xa core | 18x16 | Sưu tầm |
+| 06 98 Cát lớn, xa core | 9x13 | Sưu tầm |
+| 06 99 Nhiệt thạch lớn trên cát, xa core | 11x23 | Sưu tầm |
+| 06 100 Chất nổ lớn trên cát, xa core | 29x16 | Sưu tầm |
 
 ### 07 Quân
 
