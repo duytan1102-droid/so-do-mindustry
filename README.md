@@ -1,11 +1,12 @@
 # NDT
 
-448 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.55.
+453 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.56.
 
-## Có gì mới trong bản 2.55
+## Có gì mới trong bản 2.56
 
 - **Không kho (101 đến 130):** quanh core kín kho vẫn ghép được, áp thẳng vào kho đang dính core. Hợp kim, silicon, thủy tinh, nhựa, sợi lượng tử, nhiệt thạch, chất nổ, than chì.
 - **Ruộng bào tử trên hồ tím (131 đến 142):** 5 cỡ áp vào kho, tới 6.400 bào tử mỗi phút; bản đặt xa core chở về bằng băng chuyền hoặc quân bay.
+- **Ruộng bào tử phát điện (Điện 33 đến 37):** đặt trên hồ tím là tự chạy, không cần core, không cần điện mồi, dư từ 1.800 đến 10.300 điện mỗi giây.
 - **Lá chắn tự bật khi có địch:** Tiện ích 8, và Tiện ích 9 cho lá chắn đã xây.
 - **Nhà máy đặt xa core trên nền cát (85 đến 100):** có bản máy phóng và bản wireless do quân bay chở hàng.
 - **Thẻ "Nên dùng":** sơ đồ tốt nhất mỗi loại.
@@ -114,6 +115,11 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 03 Điện 30 - 3 lò có vòm, dính core, có hòa lưới | 17x25 | Tác giả: Nông Duy Tân |
 | 03 Điện 31 - 1 lò có vòm, dính core, có hòa lưới | 14x16 | Tác giả: Nông Duy Tân |
 | 03 Điện 32 - 1 lò có vòm, 1 bãi đáp, có hòa lưới | 17x17 | Tác giả: Nông Duy Tân |
+| 03 Điện 33 - Ruộng bào tử phát điện, rất nhỏ | 5x13 | Sưu tầm |
+| 03 Điện 34 - Ruộng bào tử phát điện, dải hẹp | 6x22 | Sưu tầm |
+| 03 Điện 35 - Ruộng bào tử phát điện, vừa | 10x13 | Sưu tầm |
+| 03 Điện 36 - Ruộng bào tử phát điện, lớn | 12x23 | Sưu tầm |
+| 03 Điện 37 - Ruộng bào tử phát điện, siêu lớn | 20x13 | Sưu tầm |
 
 ### 04 Lính cấp 5
 

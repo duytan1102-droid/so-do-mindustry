@@ -1,6 +1,6 @@
-# Mod NDT, bản 2.55
+# Mod NDT, bản 2.56
 
-448 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ.
+453 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ.
 
 ## Nổi bật
 
@@ -30,6 +30,19 @@ Xây thẳng lên mặt nước nông, máy bơm hút nước tại chỗ.
 | Xa core, quân bay chở về | 138, 139, 140, 141 | 1.980, 2.950, 4.320, 5.000 |
 
 Bản băng chuyền chỉ cần điện, không cần core cấp gì. Bản quân bay cần 8, 12, 18 và 28 Poly, số đo ở cách core 40 ô.
+
+### Ruộng bào tử phát điện
+Đặt trên hồ tím là tự chạy: không cần core, không cần hàng, không cần điện mồi.
+
+| Số | Cỡ | Điện dư mỗi giây |
+|---|---|---|
+| Điện 33 | 5x13 | 1.800 |
+| Điện 34 | 6x22 | 3.200 |
+| Điện 35 | 10x13 | 5.100 |
+| Điện 36 | 12x23 | 6.800 |
+| Điện 37 | 20x13 | 10.300 |
+
+Việt hóa, cải tiến: Nông Duy Tân. Nguồn: bản đồ Serpulo Schematics Collection V1.8. Cải tiến so với bản gốc: tự khởi động bằng pin mặt trời và thêm máy hơi nước nên phát được nhiều điện hơn.
 
 ### Lá chắn tự bật khi có địch
 - **Tiện ích 8:** máy chiếu trường lực cỡ 4x3, lúc yên không ăn điện, địch vào tầm khoảng 1,2 giây là mở.
