@@ -1,9 +1,10 @@
 # NDT
 
-372 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.45.
+377 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.46.
 
-## Có gì mới trong bản 2.45
+## Có gì mới trong bản 2.46
 
+- 5 nhà máy cỡ lớn đặt xa core trên nền cát (85 than chì, 86 thủy tinh, 87 nhựa, 88 silicon, 89 sợi lượng tử), có sẵn máy phóng bắn hàng về Đáp 11 ở core. Lọc thẻ "Xa core".
 - 32B: silicon 18 lò lớn cho core 4x4, hai kho gần nhau hơn nên core 4x4 chạm đủ cả hai, khoảng 13.600/phút.
 - 8 sơ đồ cần Core Nucleus 5x5 mới chạm đủ kho (15, 29, 32, 34, 39, 54, 59, 68) nay ghi rõ và có thẻ "Core 5x5".
 - Zenith nhanh kho ở góc: 16B (cả dàn 3 dây chuyền) và 15B (nửa dàn, đặt 2 cái ở 2 góc core).
@@ -347,6 +348,11 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 06 82 Sợi lượng tử 8x7, có tăng tốc | 8x7 | Sưu tầm |
 | 06 83 Nhiệt thạch mini 7x7 | 7x7 | Sưu tầm |
 | 06 84 Cát từ phế liệu, dải mỏng 2x10 | 2x10 | Sưu tầm |
+| 06 85 Than chì lớn trên cát, xa core | 18x27 | Sưu tầm |
+| 06 86 Thủy tinh lớn trên cát, xa core | 15x16 | Sưu tầm |
+| 06 87 Nhựa lớn trên cát, xa core | 29x13 | Sưu tầm |
+| 06 88 Silicon lớn trên cát, xa core | 26x16 | Sưu tầm |
+| 06 89 Sợi lượng tử trên cát, xa core | 19x16 | Sưu tầm |
 
 ### 07 Quân
 

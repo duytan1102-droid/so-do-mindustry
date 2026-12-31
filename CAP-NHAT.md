@@ -1,6 +1,6 @@
-# Mod NDT, bản 2.45
+# Mod NDT, bản 2.46
 
-372 sơ đồ Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản này gộp mọi thay đổi từ 2.21 đến 2.45.
+377 sơ đồ Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản này gộp mọi thay đổi từ 2.21 đến 2.46.
 
 ## Mới
 - **Bệ phóng đặt xa core.** Phóng 13 là dàn 16 bệ có vòm, đặt đâu cũng được, cách trạm gửi tối đa 55 ô, khoảng 7.000 hàng/phút khi kho đã đầy.
@@ -15,6 +15,12 @@
 - **Sản xuất 71B:** silicon trên cát thường, đặt rời, xếp chồng nhiều tầng được.
 
 ## Tốt hơn
+- Thêm 5 nhà máy cỡ lớn đặt xa core trên nền cát, tự đào cát, tự chiết nước, máy phóng khối bắn hàng về Đáp 11 (thẻ "Xa core"):
+  - 85 Than chì 18x27: 2.160/phút trên cát đen, 1.260/phút trên cát thường, không cần core cấp gì.
+  - 86 Thủy tinh 15x16: 1.800/phút, cần chì.
+  - 87 Nhựa 29x13: 960/phút trên cát đen, 480/phút trên cát thường, cần titan.
+  - 88 Silicon 26x16: 1.950/phút, cần chì.
+  - 89 Sợi lượng tử 19x16: 480/phút, cần thori.
 - Thêm 32B (và bản zin): silicon 18 lò lớn cho core 4x4. Bản 32 cũ có hai kho cách nhau 3 ô, chỉ core 5x5 mới chạm đủ; 32B thu còn 2 ô, khoảng 13.600/phút khi có Flare rảnh.
 - Sửa hướng dẫn 8 sơ đồ cần Core Nucleus 5x5 (15, 29, 32, 34, 39, 54, 59, 68): ghi rõ cỡ core, core 4x4 thì ra sao và nên dùng số nào thay, thêm thẻ "Core 5x5".
 - Zenith nhanh kho ở góc, mỗi loại có bản zin: 16B (21x18, 3 dây chuyền, ra quân bằng số 16) và 15B (16x25, nửa dàn số 15, khoảng 40 Zenith trong 130 giây; đặt 2 cái ở 2 góc core để gần bằng cả dàn).
