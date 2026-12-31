@@ -1,6 +1,6 @@
-# Mod NDT, bản 2.53
+# Mod NDT, bản 2.54
 
-439 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ.
+447 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ.
 
 ## Nổi bật
 
@@ -21,7 +21,15 @@
 Số 121, 129, 130 cần core 5x5.
 
 ### Ruộng bào tử trên hồ tím
-Số 131, 132, 133: 900, 2.000 và 2.990 bào tử mỗi phút. Xây thẳng lên mặt nước nông, máy bơm hút nước tại chỗ, băng chuyền chạy thẳng vào kho.
+Xây thẳng lên mặt nước nông, máy bơm hút nước tại chỗ.
+
+| Kiểu | Số | Ra mỗi phút |
+|---|---|---|
+| Áp vào kho dính core | 131, 132, 133, 134, 135 | 900, 2.000, 2.990, 4.850, 6.400 |
+| Xa core, băng chuyền nhựa chở về | 136, 137 | 1.140, 2.280 |
+| Xa core, quân bay chở về | 138, 139, 140, 141 | 1.980, 2.950, 4.320, 5.000 |
+
+Bản băng chuyền chỉ cần điện, không cần core cấp gì. Bản quân bay cần 8, 12, 18 và 28 Poly, số đo ở cách core 40 ô.
 
 ### Lá chắn tự bật khi có địch
 - **Tiện ích 8:** máy chiếu trường lực cỡ 4x3, lúc yên không ăn điện, địch vào tầm khoảng 1,2 giây là mở.

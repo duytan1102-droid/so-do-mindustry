@@ -1,11 +1,11 @@
 # NDT
 
-439 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.53.
+447 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.54.
 
-## Có gì mới trong bản 2.53
+## Có gì mới trong bản 2.54
 
 - **Không kho (101 đến 130):** quanh core kín kho vẫn ghép được, áp thẳng vào kho đang dính core. Hợp kim, silicon, thủy tinh, nhựa, sợi lượng tử, nhiệt thạch, chất nổ, than chì.
-- **Ruộng bào tử trên hồ tím (131 đến 133):** tới 2.990 bào tử mỗi phút.
+- **Ruộng bào tử trên hồ tím (131 đến 141):** 5 cỡ áp vào kho, tới 6.400 bào tử mỗi phút; bản đặt xa core chở về bằng băng chuyền hoặc quân bay.
 - **Lá chắn tự bật khi có địch:** Tiện ích 8, và Tiện ích 9 cho lá chắn đã xây.
 - **Nhà máy đặt xa core trên nền cát (85 đến 100):** có bản máy phóng và bản wireless do quân bay chở hàng.
 - **Thẻ "Nên dùng":** sơ đồ tốt nhất mỗi loại.
@@ -383,6 +383,14 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 06 131 Ruộng bào tử trên hồ tím, cỡ nhỏ | 5x14 | Tác giả: Nông Duy Tân |
 | 06 132 Ruộng bào tử trên hồ tím, cỡ vừa | 10x15 | Tác giả: Nông Duy Tân |
 | 06 133 Ruộng bào tử trên hồ tím, cỡ lớn | 10x20 | Tác giả: Nông Duy Tân |
+| 06 134 Ruộng bào tử trên hồ tím, cỡ rất lớn | 15x23 | Tác giả: Nông Duy Tân |
+| 06 135 Ruộng bào tử trên hồ tím, cỡ siêu lớn | 20x23 | Tác giả: Nông Duy Tân |
+| 06 136 Ruộng bào tử xa core, 1 đường băng chuyền | 10x17 | Tác giả: Nông Duy Tân |
+| 06 137 Ruộng bào tử xa core, 2 đường băng chuyền | 20x17 | Tác giả: Nông Duy Tân |
+| 06 138 Ruộng bào tử xa core, wireless, cỡ vừa | 10x18 | Tác giả: Nông Duy Tân |
+| 06 139 Ruộng bào tử xa core, wireless, cỡ lớn | 10x23 | Tác giả: Nông Duy Tân |
+| 06 140 Ruộng bào tử xa core, wireless, cỡ rất lớn | 15x26 | Tác giả: Nông Duy Tân |
+| 06 141 Ruộng bào tử xa core, wireless, cỡ siêu lớn | 20x26 | Tác giả: Nông Duy Tân |
 
 ### 07 Quân
 
