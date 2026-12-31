@@ -1,9 +1,10 @@
 # NDT
 
-434 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.51.
+436 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.52.
 
-## Có gì mới trong bản 2.51
+## Có gì mới trong bản 2.52
 
+- Tiện ích 8: máy chiếu trường lực tự bật khi có địch, lúc yên không ăn điện, cỡ 4x3. Tiện ích 9: bộ canh 2x2 nối vào các lá chắn đã xây để chúng cũng tự bật, tự tắt.
 - 12 sơ đồ KHÔNG KHO cỡ lớn, số 119 đến 130: dàn ăn sâu ra ngoài nên chỉ cần 5 đến 9 ô mặt tường kho. Hợp kim 640, silicon 3.340, thủy tinh 1.950, nhựa 1.070, sợi lượng tử 395, nhiệt thạch 800, chất nổ 800, than chì 840 mỗi phút.
 - 18 sơ đồ KHÔNG KHO, số 101 đến 118: trong sơ đồ không có kho, chỉ có ô dỡ, áp thẳng mặt phẳng vào kho đang dính core. Dùng khi quanh core đã kín kho. Có hợp kim, silicon, thủy tinh, sợi lượng tử, nhiệt thạch, chất nổ, than chì, nhựa. Cỡ 3x6 đến 4x11, thẻ "Không kho".
 - Rà lại cả 404 sơ đồ theo 3 tiêu chí: gọn, rẻ, chạy ổn ở FPS thấp. 34 sơ đồ tốt nhất mỗi loại có thẻ "Nên dùng"; 15 sơ đồ đã có bản tốt hơn được ghi rõ số thay thế.
@@ -544,6 +545,8 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 10 Tiện ích 5 - Gỡ khóa và đếm quân chở hàng | 2x2 | Tác giả: Nông Duy Tân |
 | 10 Tiện ích 6 - Bảng điện của lưới | 6x7 | Sưu tầm |
 | 10 Tiện ích 7 - Vòm quân tự tiếp hàng, tự chọn quân | 4x3 | Sưu tầm |
+| 10 Tiện ích 8 - Lá chắn tự bật khi có địch | 4x3 | Tác giả: Nông Duy Tân |
+| 10 Tiện ích 9 - Bộ canh cho lá chắn có sẵn | 2x2 | Tác giả: Nông Duy Tân |
 
 ### 11 Core lúc phóng
 
