@@ -1,11 +1,11 @@
 # NDT
 
-447 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.54.
+448 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.55.
 
-## Có gì mới trong bản 2.54
+## Có gì mới trong bản 2.55
 
 - **Không kho (101 đến 130):** quanh core kín kho vẫn ghép được, áp thẳng vào kho đang dính core. Hợp kim, silicon, thủy tinh, nhựa, sợi lượng tử, nhiệt thạch, chất nổ, than chì.
-- **Ruộng bào tử trên hồ tím (131 đến 141):** 5 cỡ áp vào kho, tới 6.400 bào tử mỗi phút; bản đặt xa core chở về bằng băng chuyền hoặc quân bay.
+- **Ruộng bào tử trên hồ tím (131 đến 142):** 5 cỡ áp vào kho, tới 6.400 bào tử mỗi phút; bản đặt xa core chở về bằng băng chuyền hoặc quân bay.
 - **Lá chắn tự bật khi có địch:** Tiện ích 8, và Tiện ích 9 cho lá chắn đã xây.
 - **Nhà máy đặt xa core trên nền cát (85 đến 100):** có bản máy phóng và bản wireless do quân bay chở hàng.
 - **Thẻ "Nên dùng":** sơ đồ tốt nhất mỗi loại.
@@ -391,6 +391,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 06 139 Ruộng bào tử xa core, wireless, cỡ lớn | 10x23 | Tác giả: Nông Duy Tân |
 | 06 140 Ruộng bào tử xa core, wireless, cỡ rất lớn | 15x26 | Tác giả: Nông Duy Tân |
 | 06 141 Ruộng bào tử xa core, wireless, cỡ siêu lớn | 20x26 | Tác giả: Nông Duy Tân |
+| 06 142 Ruộng bào tử xa core, 4 đường, siêu lớn | 40x19 | Tác giả: Nông Duy Tân |
 
 ### 07 Quân
 

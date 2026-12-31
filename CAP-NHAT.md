@@ -1,6 +1,6 @@
-# Mod NDT, bản 2.54
+# Mod NDT, bản 2.55
 
-447 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ.
+448 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ.
 
 ## Nổi bật
 
@@ -26,7 +26,7 @@ Xây thẳng lên mặt nước nông, máy bơm hút nước tại chỗ.
 | Kiểu | Số | Ra mỗi phút |
 |---|---|---|
 | Áp vào kho dính core | 131, 132, 133, 134, 135 | 900, 2.000, 2.990, 4.850, 6.400 |
-| Xa core, băng chuyền nhựa chở về | 136, 137 | 1.140, 2.280 |
+| Xa core, băng chuyền nhựa chở về | 136, 137, 142 | 1.140, 2.280, 4.600 |
 | Xa core, quân bay chở về | 138, 139, 140, 141 | 1.980, 2.950, 4.320, 5.000 |
 
 Bản băng chuyền chỉ cần điện, không cần core cấp gì. Bản quân bay cần 8, 12, 18 và 28 Poly, số đo ở cách core 40 ô.
