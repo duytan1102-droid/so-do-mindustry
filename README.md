@@ -4,55 +4,14 @@
 
 ## Có gì mới trong bản 2.53
 
-- 3 ruộng bào tử xây thẳng trên hồ tím, số 131 đến 133: 900, 2.000 và 2.990 bào tử mỗi phút. Máy bơm hút nước tại chỗ, băng chuyền chạy thẳng vào kho dính core, trong sơ đồ không có kho.
-- Tiện ích 8: máy chiếu trường lực tự bật khi có địch, lúc yên không ăn điện, cỡ 4x3. Tiện ích 9: bộ canh 2x2 nối vào các lá chắn đã xây để chúng cũng tự bật, tự tắt.
-- 12 sơ đồ KHÔNG KHO cỡ lớn, số 119 đến 130: dàn ăn sâu ra ngoài nên chỉ cần 5 đến 9 ô mặt tường kho. Hợp kim 640, silicon 3.340, thủy tinh 1.950, nhựa 1.070, sợi lượng tử 395, nhiệt thạch 800, chất nổ 800, than chì 840 mỗi phút.
-- 18 sơ đồ KHÔNG KHO, số 101 đến 118: trong sơ đồ không có kho, chỉ có ô dỡ, áp thẳng mặt phẳng vào kho đang dính core. Dùng khi quanh core đã kín kho. Có hợp kim, silicon, thủy tinh, sợi lượng tử, nhiệt thạch, chất nổ, than chì, nhựa. Cỡ 3x6 đến 4x11, thẻ "Không kho".
-- Rà lại cả 404 sơ đồ theo 3 tiêu chí: gọn, rẻ, chạy ổn ở FPS thấp. 34 sơ đồ tốt nhất mỗi loại có thẻ "Nên dùng"; 15 sơ đồ đã có bản tốt hơn được ghi rõ số thay thế.
-- 16 nhà máy wireless làm lại: bộ xử lý nhỏ 1 ô thay loại lớn 4 ô, rẻ hơn tới 18%.
-- Phụ 7 (quân đào quặng) từ 11x3 còn 7x2, rẻ hơn 60%, sức đào như cũ. Phóng 12 và 12D rẻ hơn 320 nguyên liệu.
-- Sửa Quân 11 (Zenith và Mega, xa core): dàn này cần POLY, bản trước ghi nhầm là Flare nên có thể đứng im.
-- 16 nhà máy wireless (85W đến 100W): quân bay tự chở nguyên liệu đi và chở hàng về core, không cần máy phóng hay trạm nhận. Thẻ "Wireless".
-- Sửa số 93 (thủy tinh nhỡ) bị nối sai dây điện. Đã xây bản 2.47 thì xóa các nút điện rồi đặt lại sơ đồ đè lên.
-- Thêm 11 nhà máy đặt xa core trên nền cát: 8 cỡ nhỡ (90 đến 97: than chì, silicon, than, thủy tinh, nhựa, nhiệt thạch, chất nổ, hợp kim) và 3 cỡ lớn (98 cát, 99 nhiệt thạch, 100 chất nổ). Thẻ "Cỡ nhỡ", "Cỡ lớn".
-- 5 nhà máy cỡ lớn đặt xa core trên nền cát (85 than chì, 86 thủy tinh, 87 nhựa, 88 silicon, 89 sợi lượng tử), có sẵn máy phóng bắn hàng về Đáp 11 ở core. Lọc thẻ "Xa core".
-- 32B: silicon 18 lò lớn cho core 4x4, hai kho gần nhau hơn nên core 4x4 chạm đủ cả hai, khoảng 13.600/phút.
-- 8 sơ đồ cần Core Nucleus 5x5 mới chạm đủ kho (15, 29, 32, 34, 39, 54, 59, 68) nay ghi rõ và có thẻ "Core 5x5".
-- Zenith nhanh kho ở góc: 16B (cả dàn 3 dây chuyền) và 15B (nửa dàn, đặt 2 cái ở 2 góc core).
-- T5 từ đầu đến cuối (số 01): chỉ 1 ô kho ở góc chạm core là chạy đủ.
-- Bãi đáp đặt xa core: Đáp 9 (2 bãi), Đáp 10 (4 bãi), hàng bắn về Đáp 11 là trạm nhận nhỏ 6x4 ở góc core.
-- 8 sơ đồ quân có kho 3x3 thò ra góc (số có chữ B: 10B, 17B, 20B, 22B, 23B, 25B, 26B, 27B). 10 sơ đồ quân có sẵn kho ở góc: 1 ô kho chạm core là chạy đủ.
-- Thêm 10 sơ đồ sản xuất nhỏ gọn (số có chữ B) kho nằm hẳn ở góc, có than chì 37B, 10B, 01B.
-- Thẻ "Ghép góc" giờ chỉ còn ở sơ đồ có kho hoặc ô dỡ nằm đúng góc.
-- Ghi chú chừa 1 ô trống cho các dàn dễ lẫn hàng khi đặt sát nhau.
-- Ghép góc cho 10 sơ đồ điện lấy hàng từ core: chỉ cần 1 ô chạm core là phát đủ điện, kể cả lúc máy giật 15 FPS.
-- Ghép góc: 62 sơ đồ sản xuất và quân (thẻ "Ghép góc") chỉ cần 1 đến 4 ô ở góc chạm core là chạy đủ sức, có ghi rõ ô nào trong từng sơ đồ.
-- Đo ở 120, 60, 30 và 15 FPS; sơ đồ nào yếu khi máy giật có ghi chú MÁY YẾU.
-- Thêm Phóng 17B, 9B, 11B: dàn phóng lấy thẳng từ core, chân 3 đến 5 ô nằm ở góc sơ đồ.
-- Làm lại các trạm bắn hàng Phóng 12, 12C, 12D, 12E: phần chạm core nằm ở góc sơ đồ, dễ ghép hơn.
-- Thêm Phóng 12F (rộng 3 ô, cho khe dọc) và Phóng 12G (chân 3 ô, dễ ghép nhất). Phóng 16 cũng đưa chân ra góc.
-- Sửa Phóng 12C không lấy được hàng khi chỉ chạm kho dính core.
-- Sửa điện 44 sơ đồ: xây dở vì thiếu nguyên liệu thì ít bị rơi máy khỏi lưới hơn.
-- Mẹo chữa mọi sơ đồ khi có máy mất điện: xóa các nút điện rồi đặt lại sơ đồ đè lên, game chỉ xây lại nút và nối đủ dây.
-- Phóng 16 (4 bệ), Phóng 17 (8 bệ), Phóng 12E (trạm bắn hàng): chỉ chạm core 3 đến 5 ô, chừa 7 đến 8 hàng ô trống cạnh core cho băng chuyền và máy sản xuất.
-- Phóng 8, Phóng 13: thêm nút điện lớn, đỡ rơi máy khỏi lưới khi xây thiếu nguyên liệu.
-- Phóng 14 và Phóng 15: dàn 8 bệ và 4 bệ đặt xa core, cho map không xây được 16 bệ.
-- Sửa Phóng 12, 12B: chọn 1 loại ở ô lọc thì chỉ gửi đúng loại đó.
-- Tiện ích 7: vòm tăng tốc đặt xa core, quân tự tiếp hàng, tự chọn quân.
-- 18 sơ đồ có hai bản: cầu lượng tử và cầu thường (không cần sợi lượng tử cho đường hàng). Lọc bằng thẻ "Cầu thường", "Cầu lượng tử".
-- Sửa dây điện cho nhiều sơ đồ: nối một dây là cả sơ đồ có điện.
-- Điện 1, Phóng 2, Đáp 1 và Silicon 44 nhỏ lại 8 đến 17% nhờ đi hàng bằng cầu hoặc xếp lại, sản lượng giữ nguyên.
-- Thủ 1, 2, 3, 4, 9, 12, 13, 15 bắn nhanh hơn một nửa nhờ máy tăng tốc. Thủ 15 hết hợp kim vẫn có đạn.
-- Thủ 11B: máy gửi đạn thori từ core sang Thủ 11, không cần Flare nữa.
-- Điện 1, 11, 12, 13, 18 phát nhiều hơn 37 đến 50%, chỉ gắn thêm máy tăng tốc.
-- Sợi lượng tử 12, 18, 24 nhanh hơn gấp đôi. Than chì, hợp kim, thủy tinh, nhiệt thạch và nhiều dàn làm quân nhanh hơn 20 đến 80%.
-- Silicon nhanh hơn: số 09, 13, 14, 43, 75 tăng khoảng 50%. Số 32 không còn bắt buộc có Flare.
-- Dàn 16 bệ phóng đặt xa core (Phóng 13), khoảng 7.000 hàng/phút, kèm 4 kiểu trạm gửi: Phóng 12, 12B, 12C, 12D.
-- Core còn ít loại hàng nào thì trạm ngừng xuất riêng loại đó.
-- 83 sơ đồ tự ngừng khi core sắp cạn. Bản không có bộ bảo vệ có đuôi "zin".
-- Silicon trên cát thường đặt rời, xếp chồng được (71B). Số 71 và 71B lên khoảng 2.800/phút khi có sợi lượng tử.
+- **Không kho (101 đến 130):** quanh core kín kho vẫn ghép được, áp thẳng vào kho đang dính core. Hợp kim, silicon, thủy tinh, nhựa, sợi lượng tử, nhiệt thạch, chất nổ, than chì.
+- **Ruộng bào tử trên hồ tím (131 đến 133):** tới 2.990 bào tử mỗi phút.
+- **Lá chắn tự bật khi có địch:** Tiện ích 8, và Tiện ích 9 cho lá chắn đã xây.
+- **Nhà máy đặt xa core trên nền cát (85 đến 100):** có bản máy phóng và bản wireless do quân bay chở hàng.
+- **Thẻ "Nên dùng":** sơ đồ tốt nhất mỗi loại.
+- **Sửa Quân 11:** dàn này cần Poly, bản trước ghi nhầm là Flare.
 
-Đã xây Phóng 13 bản 2.21 thì xây lại, vì bản đó thiếu điện. Xem đầy đủ ở [CAP-NHAT.md](CAP-NHAT.md).
+Xem đầy đủ ở [CAP-NHAT.md](CAP-NHAT.md).
 
 ## Cài và cập nhật
 
