@@ -1,6 +1,6 @@
-# Mod NDT, bản 2.52
+# Mod NDT, bản 2.53
 
-436 sơ đồ Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản này gộp mọi thay đổi từ 2.21 đến 2.52.
+439 sơ đồ Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản này gộp mọi thay đổi từ 2.21 đến 2.53.
 
 ## Mới
 - **Bệ phóng đặt xa core.** Phóng 13 là dàn 16 bệ có vòm, đặt đâu cũng được, cách trạm gửi tối đa 55 ô, khoảng 7.000 hàng/phút khi kho đã đầy.
@@ -15,6 +15,7 @@
 - **Sản xuất 71B:** silicon trên cát thường, đặt rời, xếp chồng nhiều tầng được.
 
 ## Tốt hơn
+- 3 ruộng bào tử xây thẳng trên hồ tím, số 131 đến 133: 900, 2.000 và 2.990 bào tử mỗi phút. Máy bơm hút nước tại chỗ, băng chuyền chạy thẳng vào kho dính core, trong sơ đồ không có kho.
 - Tiện ích 8: máy chiếu trường lực tự bật khi có địch, lúc yên không ăn điện, cỡ 4x3. Tiện ích 9: bộ canh 2x2 nối vào các lá chắn đã xây để chúng cũng tự bật, tự tắt.
 - 12 sơ đồ KHÔNG KHO cỡ lớn, số 119 đến 130: dàn ăn sâu ra ngoài nên chỉ cần 5 đến 9 ô mặt tường kho. Hợp kim 640, silicon 3.340, thủy tinh 1.950, nhựa 1.070, sợi lượng tử 395, nhiệt thạch 800, chất nổ 800, than chì 840 mỗi phút.
 - 18 sơ đồ KHÔNG KHO, số 101 đến 118: trong sơ đồ không có kho, chỉ có ô dỡ, áp thẳng mặt phẳng vào kho đang dính core. Dùng khi quanh core đã kín kho. Có hợp kim, silicon, thủy tinh, sợi lượng tử, nhiệt thạch, chất nổ, than chì, nhựa. Cỡ 3x6 đến 4x11, thẻ "Không kho".

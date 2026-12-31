@@ -1,9 +1,10 @@
 # NDT
 
-436 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.52.
+439 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.53.
 
-## Có gì mới trong bản 2.52
+## Có gì mới trong bản 2.53
 
+- 3 ruộng bào tử xây thẳng trên hồ tím, số 131 đến 133: 900, 2.000 và 2.990 bào tử mỗi phút. Máy bơm hút nước tại chỗ, băng chuyền chạy thẳng vào kho dính core, trong sơ đồ không có kho.
 - Tiện ích 8: máy chiếu trường lực tự bật khi có địch, lúc yên không ăn điện, cỡ 4x3. Tiện ích 9: bộ canh 2x2 nối vào các lá chắn đã xây để chúng cũng tự bật, tự tắt.
 - 12 sơ đồ KHÔNG KHO cỡ lớn, số 119 đến 130: dàn ăn sâu ra ngoài nên chỉ cần 5 đến 9 ô mặt tường kho. Hợp kim 640, silicon 3.340, thủy tinh 1.950, nhựa 1.070, sợi lượng tử 395, nhiệt thạch 800, chất nổ 800, than chì 840 mỗi phút.
 - 18 sơ đồ KHÔNG KHO, số 101 đến 118: trong sơ đồ không có kho, chỉ có ô dỡ, áp thẳng mặt phẳng vào kho đang dính core. Dùng khi quanh core đã kín kho. Có hợp kim, silicon, thủy tinh, sợi lượng tử, nhiệt thạch, chất nổ, than chì, nhựa. Cỡ 3x6 đến 4x11, thẻ "Không kho".
@@ -420,6 +421,9 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 06 128 Than chì 10 máy ép, không kho | 15x7 | Tác giả: Nông Duy Tân |
 | 06 129 Nhựa 8 máy, tự ép dầu, không kho | 12x11 | Tác giả: Nông Duy Tân |
 | 06 130 Nhựa 4 máy, tự ép dầu, không kho | 6x11 | Tác giả: Nông Duy Tân |
+| 06 131 Ruộng bào tử trên hồ tím, cỡ nhỏ | 5x14 | Tác giả: Nông Duy Tân |
+| 06 132 Ruộng bào tử trên hồ tím, cỡ vừa | 10x15 | Tác giả: Nông Duy Tân |
+| 06 133 Ruộng bào tử trên hồ tím, cỡ lớn | 10x20 | Tác giả: Nông Duy Tân |
 
 ### 07 Quân
 
