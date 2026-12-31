@@ -1,9 +1,14 @@
 # NDT
 
-453 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.56.
+463 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.57.
 
-## Có gì mới trong bản 2.56
+## Có gì mới trong bản 2.57
 
+- **Đầu game (143 đến 146):** silicon, than chì, thủy tinh giá rẻ, core 3x3 vẫn dùng được.
+- **Hải quân, lần đầu có (Quân 28, 29):** tàu T2 Minke 12 chiếc và tàu T3 Bryde 15 chiếc trong 4 phút.
+- **Chốt pháo xa core, quân bay tiếp đạn (Thủ 18, 19, 20):** 4 Cyclone, 5 Swarmer, 11 Swarmer.
+- **Trạm sửa quân:** Tiện ích 10.
+- **Rẻ hơn:** số 22, 40C, 53 bỏ máy thừa không bao giờ chạy, sản lượng như cũ.
 - **Không kho (101 đến 130):** quanh core kín kho vẫn ghép được, áp thẳng vào kho đang dính core. Hợp kim, silicon, thủy tinh, nhựa, sợi lượng tử, nhiệt thạch, chất nổ, than chì.
 - **Ruộng bào tử trên hồ tím (131 đến 142):** 5 cỡ áp vào kho, tới 6.400 bào tử mỗi phút; bản đặt xa core chở về bằng băng chuyền hoặc quân bay.
 - **Ruộng bào tử phát điện (Điện 33 đến 37):** đặt trên hồ tím là tự chạy, không cần core, không cần điện mồi, dư từ 1.800 đến 10.300 điện mỗi giây.
@@ -398,6 +403,10 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 06 140 Ruộng bào tử xa core, wireless, cỡ rất lớn | 15x26 | Tác giả: Nông Duy Tân |
 | 06 141 Ruộng bào tử xa core, wireless, cỡ siêu lớn | 20x26 | Tác giả: Nông Duy Tân |
 | 06 142 Ruộng bào tử xa core, 4 đường, siêu lớn | 40x19 | Tác giả: Nông Duy Tân |
+| 06 143 Đầu game: Silicon 6 lò nhỏ, 540 mỗi phút | 7x10 | Sưu tầm |
+| 06 144 Đầu game: Silicon 8 lò nhỏ, 660 mỗi phút | 7x11 | Sưu tầm |
+| 06 145 Đầu game: Than chì 4 máy, 160 mỗi phút | 5x5 | Sưu tầm |
+| 06 146 Đầu game: Thủy tinh 5 lò, 600 mỗi phút | 5x8 | Sưu tầm |
 
 ### 07 Quân
 
@@ -472,6 +481,8 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 07 27 Atrax mini 8x9 | 8x9 | Sưu tầm |
 | 07 27B Atrax mini, kho ở góc | 10x10 | Sưu tầm |
 | 07 27B Atrax mini, kho ở góc - zin | 9x10 | Sưu tầm |
+| 07 28 Tàu T2 Minke, đặt trên nước | 10x7 | Sưu tầm |
+| 07 29 Tàu T3 Bryde có vòm, đặt trên nước | 9x11 | Sưu tầm |
 
 ### 08 Điện dính core và điện tự túc
 
@@ -511,6 +522,9 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 09 Thủ 15 - 4 Swarmer gọn, đặt đâu cũng được | 6x6 | Sưu tầm |
 | 09 Thủ 16 - Meltdown tự lo điện nước | 10x15 | Sưu tầm |
 | 09 Thủ 17 - 5 Hail, chống bộ binh lúc đầu | 4x3 | Sưu tầm |
+| 09 Thủ 18 - 4 Cyclone có vòm, quân bay tiếp đạn | 7x9 | Sưu tầm |
+| 09 Thủ 19 - 5 Swarmer, 1 Tsunami, quân bay tiếp đạn | 7x10 | Sưu tầm |
+| 09 Thủ 20 - 11 Swarmer, 2 Tsunami, quân bay tiếp đạn | 8x15 | Sưu tầm |
 
 ### 10 Tiện ích
 
@@ -525,6 +539,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 10 Tiện ích 7 - Vòm quân tự tiếp hàng, tự chọn quân | 4x3 | Sưu tầm |
 | 10 Tiện ích 8 - Lá chắn tự bật khi có địch | 4x3 | Tác giả: Nông Duy Tân |
 | 10 Tiện ích 9 - Bộ canh cho lá chắn có sẵn | 2x2 | Tác giả: Nông Duy Tân |
+| 10 Tiện ích 10 - Trạm sửa quân 4 pháo sửa | 5x5 | Sưu tầm |
 
 ### 11 Core lúc phóng
 

@@ -1,8 +1,28 @@
-# Mod NDT, bản 2.56
+# Mod NDT, bản 2.57
 
-453 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ.
+463 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ.
 
 ## Nổi bật
+
+### Mới trong bản 2.57
+| Số | Sơ đồ | Cỡ | Đo được |
+|---|---|---|---|
+| 143 | Silicon 6 lò nhỏ, đầu game | 7x10 | 540/phút |
+| 144 | Silicon 8 lò nhỏ, đầu game | 7x11 | 660/phút |
+| 145 | Than chì 4 máy, không cần điện | 5x5 | 160/phút |
+| 146 | Thủy tinh 5 lò, đầu game | 5x8 | 600/phút |
+| Quân 28 | Tàu T2 Minke | 10x7 | 12 tàu trong 4 phút |
+| Quân 29 | Tàu T3 Bryde có vòm | 9x11 | 15 tàu trong 4 phút |
+| Thủ 18 | 4 Cyclone có vòm, quân bay tiếp đạn | 7x9 | nạp đủ 4 pháo |
+| Thủ 19 | 5 Swarmer, 1 Tsunami, quân bay tiếp đạn | 7x10 | nạp đủ 6 pháo |
+| Thủ 20 | 11 Swarmer, 2 Tsunami, quân bay tiếp đạn | 8x15 | nạp đủ 13 pháo |
+| Tiện ích 10 | Trạm sửa quân 4 pháo sửa | 5x5 | 720 máu/giây theo thông số game |
+
+Nhóm đầu game lấy hàng từ băng tải, không lấy từ core. Dùng băng tải titan mới đủ hàng.
+
+Xưởng tàu phải đặt trên nước nông.
+
+**Bỏ máy thừa:** số 22 rẻ hơn 14% (2.409 còn 2.074), số 40C và số 53 rẻ hơn 2 đến 3%, cả bản zin. Sản lượng đo trước và sau như nhau ở 60 và 15 FPS. Số 22 chỉ dùng trên cát, bản trước ghi cả đá phiến là sai.
 
 ### Sơ đồ không kho: quanh core kín kho vẫn ghép được
 30 sơ đồ sản xuất, số 101 đến 130. Trong sơ đồ không có kho nào, chỉ có máy và ô dỡ, áp mặt phẳng vào kho đang dính core là chạy. Lọc thẻ **Không kho**.
