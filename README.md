@@ -1,9 +1,10 @@
 # NDT
 
-404 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.49.
+422 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.50.
 
-## Có gì mới trong bản 2.49
+## Có gì mới trong bản 2.50
 
+- 18 sơ đồ KHÔNG KHO, số 101 đến 118: trong sơ đồ không có kho, chỉ có ô dỡ, áp thẳng mặt phẳng vào kho đang dính core. Dùng khi quanh core đã kín kho. Có hợp kim, silicon, thủy tinh, sợi lượng tử, nhiệt thạch, chất nổ, than chì, nhựa. Cỡ 3x6 đến 4x11, thẻ "Không kho".
 - Rà lại cả 404 sơ đồ theo 3 tiêu chí: gọn, rẻ, chạy ổn ở FPS thấp. 34 sơ đồ tốt nhất mỗi loại có thẻ "Nên dùng"; 15 sơ đồ đã có bản tốt hơn được ghi rõ số thay thế.
 - 16 nhà máy wireless làm lại: bộ xử lý nhỏ 1 ô thay loại lớn 4 ô, rẻ hơn tới 18%.
 - Phụ 7 (quân đào quặng) từ 11x3 còn 7x2, rẻ hơn 60%, sức đào như cũ. Phóng 12 và 12D rẻ hơn 320 nguyên liệu.
@@ -387,6 +388,24 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 06 99W Nhiệt thạch lớn trên cát, wireless | 11x23 | Sưu tầm |
 | 06 100 Chất nổ lớn trên cát, xa core | 29x16 | Sưu tầm |
 | 06 100W Chất nổ lớn trên cát, wireless | 27x16 | Sưu tầm |
+| 06 101 Hợp kim 3 lò, không kho | 4x11 | Tác giả: Nông Duy Tân |
+| 06 102 Hợp kim 2 lò, không kho | 4x8 | Tác giả: Nông Duy Tân |
+| 06 103 Hợp kim 1 lò, không kho | 4x5 | Tác giả: Nông Duy Tân |
+| 06 104 Silicon 3 lò lớn, không kho | 4x11 | Tác giả: Nông Duy Tân |
+| 06 105 Silicon 2 lò lớn, không kho | 4x8 | Tác giả: Nông Duy Tân |
+| 06 106 Silicon 3 lò nhỏ, không kho | 3x9 | Tác giả: Nông Duy Tân |
+| 06 107 Silicon 2 lò nhỏ, không kho | 3x6 | Tác giả: Nông Duy Tân |
+| 06 108 Thủy tinh 3 lò, không kho | 3x9 | Tác giả: Nông Duy Tân |
+| 06 109 Thủy tinh 2 lò, không kho | 3x6 | Tác giả: Nông Duy Tân |
+| 06 110 Sợi lượng tử 3 máy, không kho | 3x9 | Tác giả: Nông Duy Tân |
+| 06 111 Sợi lượng tử 2 máy, không kho | 3x6 | Tác giả: Nông Duy Tân |
+| 06 112 Nhiệt thạch 3 máy, không kho | 3x9 | Tác giả: Nông Duy Tân |
+| 06 113 Nhiệt thạch 2 máy, không kho | 3x6 | Tác giả: Nông Duy Tân |
+| 06 114 Chất nổ 3 máy, không kho | 3x9 | Tác giả: Nông Duy Tân |
+| 06 115 Chất nổ 2 máy, không kho | 3x6 | Tác giả: Nông Duy Tân |
+| 06 116 Than chì 3 máy ép, không kho | 3x9 | Tác giả: Nông Duy Tân |
+| 06 117 Than chì 2 máy ép, không kho | 3x6 | Tác giả: Nông Duy Tân |
+| 06 118 Nhựa 2 máy, tự ép dầu, không kho | 4x6 | Tác giả: Nông Duy Tân |
 
 ### 07 Quân
 
