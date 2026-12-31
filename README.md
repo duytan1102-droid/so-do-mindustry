@@ -1,9 +1,10 @@
 # NDT
 
-422 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.50.
+434 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.51.
 
-## Có gì mới trong bản 2.50
+## Có gì mới trong bản 2.51
 
+- 12 sơ đồ KHÔNG KHO cỡ lớn, số 119 đến 130: dàn ăn sâu ra ngoài nên chỉ cần 5 đến 9 ô mặt tường kho. Hợp kim 640, silicon 3.340, thủy tinh 1.950, nhựa 1.070, sợi lượng tử 395, nhiệt thạch 800, chất nổ 800, than chì 840 mỗi phút.
 - 18 sơ đồ KHÔNG KHO, số 101 đến 118: trong sơ đồ không có kho, chỉ có ô dỡ, áp thẳng mặt phẳng vào kho đang dính core. Dùng khi quanh core đã kín kho. Có hợp kim, silicon, thủy tinh, sợi lượng tử, nhiệt thạch, chất nổ, than chì, nhựa. Cỡ 3x6 đến 4x11, thẻ "Không kho".
 - Rà lại cả 404 sơ đồ theo 3 tiêu chí: gọn, rẻ, chạy ổn ở FPS thấp. 34 sơ đồ tốt nhất mỗi loại có thẻ "Nên dùng"; 15 sơ đồ đã có bản tốt hơn được ghi rõ số thay thế.
 - 16 nhà máy wireless làm lại: bộ xử lý nhỏ 1 ô thay loại lớn 4 ô, rẻ hơn tới 18%.
@@ -406,6 +407,18 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 06 116 Than chì 3 máy ép, không kho | 3x9 | Tác giả: Nông Duy Tân |
 | 06 117 Than chì 2 máy ép, không kho | 3x6 | Tác giả: Nông Duy Tân |
 | 06 118 Nhựa 2 máy, tự ép dầu, không kho | 4x6 | Tác giả: Nông Duy Tân |
+| 06 119 Hợp kim 6 lò, không kho | 12x9 | Tác giả: Nông Duy Tân |
+| 06 120 Hợp kim 4 lò, không kho | 8x9 | Tác giả: Nông Duy Tân |
+| 06 121 Silicon 6 lò lớn, không kho | 12x11 | Tác giả: Nông Duy Tân |
+| 06 122 Silicon 8 lò nhỏ, không kho | 12x8 | Tác giả: Nông Duy Tân |
+| 06 123 Thủy tinh 8 lò, không kho | 12x8 | Tác giả: Nông Duy Tân |
+| 06 124 Thủy tinh 6 lò, không kho | 9x7 | Tác giả: Nông Duy Tân |
+| 06 125 Sợi lượng tử 6 máy, không kho | 9x7 | Tác giả: Nông Duy Tân |
+| 06 126 Nhiệt thạch 8 máy, không kho | 12x7 | Tác giả: Nông Duy Tân |
+| 06 127 Chất nổ 8 máy, không kho | 12x7 | Tác giả: Nông Duy Tân |
+| 06 128 Than chì 10 máy ép, không kho | 15x7 | Tác giả: Nông Duy Tân |
+| 06 129 Nhựa 8 máy, tự ép dầu, không kho | 12x11 | Tác giả: Nông Duy Tân |
+| 06 130 Nhựa 4 máy, tự ép dầu, không kho | 6x11 | Tác giả: Nông Duy Tân |
 
 ### 07 Quân
 
