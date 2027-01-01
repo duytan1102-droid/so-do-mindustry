@@ -1,8 +1,14 @@
-# Mod NDT, bản 2.65
+# Mod NDT, bản 2.66
 
-473 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ.
+474 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ.
 
 ## Nổi bật
+
+### Mới trong bản 2.66
+
+**Phóng 18E, cửa kho tự đốt hàng dư.** Dùng khi hàng tới thẳng từ mỏ hoặc nhà máy, không lấy từ core. Áp vào kho đặt xa core (ví dụ Phóng 10), 2 băng chuyền nhựa vào; món nào kho đã đầy thì đốt phần dư nên không chặn món khác, không cần đường về core. Đo được 4.100 hàng mỗi phút, 7.400 trong tầm vòm tăng tốc. Điện 30 mỗi giây.
+
+**Sửa 18B và 18D:** lúc mới xây hoặc khi tạm nghỉ, ô dỡ không còn lấy nhầm món.
 
 ### Mới trong bản 2.65
 
@@ -29,7 +35,7 @@
 
 | Nhóm | Thẻ |
 |---|---|
-| Dùng để làm gì | Đi map (58 sơ đồ), Hậu cần (135), Đầu game, Nên dùng |
+| Dùng để làm gì | Đi map (58 sơ đồ), Hậu cần (136), Đầu game, Nên dùng |
 | Loại | Sản xuất, Điện, Quân, Phòng thủ, Phóng, Đáp, Core phóng, Tiện ích |
 | Cách lắp | Mini, Không kho, Ghép góc, Xa core, Wireless, Tự đào |
 | Điều kiện | Hải quân, Cỡ lớn, Core 5x5 |
