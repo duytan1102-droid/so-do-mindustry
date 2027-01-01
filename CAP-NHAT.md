@@ -1,8 +1,13 @@
-# Mod NDT, bản 2.57
+# Mod NDT, bản 2.58
 
 463 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ.
 
 ## Nổi bật
+
+### Mới trong bản 2.58
+20 sơ đồ wireless (85W đến 100W và ruộng bào tử 138 đến 141) báo rõ khi core đầy. Khi core đã có từ 95% sức chứa loại hàng đó, quân ngừng chở và bảng ghi "Core đã đầy..., quân chờ, không phải lỗi". Core vơi bớt thì quân tự chở lại.
+
+Dàn đã xây vẫn chạy bình thường, chỉ thiếu dòng báo này. Muốn có thì phá bộ xử lý và bảng chữ của dàn rồi đặt lại sơ đồ đè lên.
 
 ### Mới trong bản 2.57
 | Số | Sơ đồ | Cỡ | Đo được |

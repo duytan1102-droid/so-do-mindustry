@@ -1,9 +1,10 @@
 # NDT
 
-463 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.57.
+463 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.58.
 
-## Có gì mới trong bản 2.57
+## Có gì mới trong bản 2.58
 
+- **Wireless báo core đầy (85W đến 100W, 138 đến 141):** khi core đã có từ 95% sức chứa, quân ngừng chở và bảng ghi "Core đã đầy..., quân chờ, không phải lỗi".
 - **Đầu game (143 đến 146):** silicon, than chì, thủy tinh giá rẻ, core 3x3 vẫn dùng được.
 - **Hải quân, lần đầu có (Quân 28, 29):** tàu T2 Minke 12 chiếc và tàu T3 Bryde 15 chiếc trong 4 phút.
 - **Chốt pháo xa core, quân bay tiếp đạn (Thủ 18, 19, 20):** 4 Cyclone, 5 Swarmer, 11 Swarmer.
