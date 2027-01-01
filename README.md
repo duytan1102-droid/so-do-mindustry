@@ -1,9 +1,10 @@
 # NDT
 
-463 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.58.
+465 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.59.
 
-## Có gì mới trong bản 2.58
+## Có gì mới trong bản 2.59
 
+- **Chất nổ cỡ lớn trên cát, chỉ cần chì (147, 148):** 1.780 và 890 mỗi phút, áp thẳng vào kho đang dính core, có vòm, tự nghỉ khi core đầy.
 - **Wireless báo core đầy (85W đến 100W, 138 đến 141):** khi core đã có từ 95% sức chứa, quân ngừng chở và bảng ghi "Core đã đầy..., quân chờ, không phải lỗi".
 - **Đầu game (143 đến 146):** silicon, than chì, thủy tinh giá rẻ, core 3x3 vẫn dùng được.
 - **Hải quân, lần đầu có (Quân 28, 29):** tàu T2 Minke 12 chiếc và tàu T3 Bryde 15 chiếc trong 4 phút.
@@ -408,6 +409,8 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 06 144 Đầu game: Silicon 8 lò nhỏ, 660 mỗi phút | 7x11 | Sưu tầm |
 | 06 145 Đầu game: Than chì 4 máy, 160 mỗi phút | 5x5 | Sưu tầm |
 | 06 146 Đầu game: Thủy tinh 5 lò, 600 mỗi phút | 5x8 | Sưu tầm |
+| 06 147 Chất nổ cực lớn trên cát, chỉ cần chì, không kho | 30x32 | Sưu tầm |
+| 06 148 Chất nổ lớn trên cát, chỉ cần chì, không kho | 29x16 | Sưu tầm |
 
 ### 07 Quân
 

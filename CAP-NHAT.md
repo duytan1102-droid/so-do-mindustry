@@ -1,8 +1,18 @@
-# Mod NDT, bản 2.58
+# Mod NDT, bản 2.59
 
-463 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ.
+465 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ.
 
 ## Nổi bật
+
+### Mới trong bản 2.59
+Chất nổ trên nền cát, chỉ cần core cấp chì. Áp giữa cạnh dưới vào mặt kho phẳng đang dính core.
+
+| Số | Cỡ | Phần chạm kho | Chất nổ mỗi phút | Chì mỗi phút | Điện mỗi giây |
+|---|---|---|---|---|---|
+| 147 | 30x32 | 8 ô | 1.780 | 3.570 | 23.800 |
+| 148 | 29x16 | 7 ô | 890 | 1.780 | 12.200 |
+
+Vòm ăn thêm 12 sợi lượng tử và 12 silicon mỗi phút. Thiếu sợi lượng tử vẫn chạy, còn khoảng 60%.
 
 ### Mới trong bản 2.58
 20 sơ đồ wireless (85W đến 100W và ruộng bào tử 138 đến 141) báo rõ khi core đầy. Khi core đã có từ 95% sức chứa loại hàng đó, quân ngừng chở và bảng ghi "Core đã đầy..., quân chờ, không phải lỗi". Core vơi bớt thì quân tự chở lại.
