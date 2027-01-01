@@ -1,8 +1,27 @@
-# Mod NDT, bản 2.59
+# Mod NDT, bản 2.60
 
-465 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ.
+466 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ.
 
 ## Nổi bật
+
+### Mới trong bản 2.60
+
+**Thẻ xếp lại theo nhóm**, từ 91 còn 72 thẻ. Bấm nhiều thẻ cùng lúc để lọc dần.
+
+| Nhóm | Thẻ |
+|---|---|
+| Dùng để làm gì | Đi map (58 sơ đồ), Hậu cần (128), Đầu game, Nên dùng |
+| Loại | Sản xuất, Điện, Quân, Phòng thủ, Phóng, Đáp, Core phóng, Tiện ích |
+| Cách lắp | Mini, Không kho, Ghép góc, Xa core, Wireless, Tự đào |
+| Điều kiện | Hải quân, Cỡ lớn, Core 5x5 |
+| Phiên bản | Bản zin, Cầu thường |
+| Nguồn | Của sếp; Việt hóa, cải tiến; Sưu tầm |
+| Hình | Tài nguyên, máy điện, quân, pháo, core |
+
+- Thẻ tự đứng đúng thứ tự ở lần mở đầu tiên. Thẻ tự tạo được giữ nguyên, xếp cuối. Sau đó tự xếp lại thế nào thì mod giữ thế ấy.
+- Gộp: Dễ dùng và Mini dính core thành Mini; Phụ trợ thành Tiện ích; Quân T5 thành hình máy cấp 5. Bỏ: Cỡ nhỡ, Cầu lượng tử, Băng chuyền.
+
+**Số 149, hợp kim 4 lò wireless:** 6x8, đặt đâu cũng được, 180 mỗi phút với 8 Poly ở cách core 40 ô.
 
 ### Mới trong bản 2.59
 Chất nổ trên nền cát, chỉ cần core cấp chì. Áp giữa cạnh dưới vào mặt kho phẳng đang dính core.

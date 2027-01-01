@@ -1,9 +1,12 @@
 # NDT
 
-465 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.59.
+466 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.60.
 
-## Có gì mới trong bản 2.59
+## Có gì mới trong bản 2.60
 
+- **Xếp lại thẻ:** từ 91 còn 72 thẻ, chia nhóm rõ ràng và tự đứng đúng thứ tự. Thẻ người chơi tự tạo được giữ nguyên.
+- **Hai thẻ mới:** **Đi map** (nhẹ, dựng nhanh ở khu mới) và **Hậu cần** (dựng khu chuyên sản xuất và phóng hàng). Thêm thẻ **Tự đào**.
+- **Hợp kim wireless đặt đâu cũng được (149):** 6x8, 180 mỗi phút với 8 Poly.
 - **Chất nổ cỡ lớn trên cát, chỉ cần chì (147, 148):** 1.780 và 890 mỗi phút, áp thẳng vào kho đang dính core, có vòm, tự nghỉ khi core đầy.
 - **Wireless báo core đầy (85W đến 100W, 138 đến 141):** khi core đã có từ 95% sức chứa, quân ngừng chở và bảng ghi "Core đã đầy..., quân chờ, không phải lỗi".
 - **Đầu game (143 đến 146):** silicon, than chì, thủy tinh giá rẻ, core 3x3 vẫn dùng được.
@@ -31,13 +34,19 @@ Muốn cập nhật thì nhập lại như trên.
 
 ## Tìm sơ đồ
 
-- Mỗi sơ đồ có thẻ là **biểu tượng** của thứ nó làm ra: silicon, chất nổ, nhiệt thạch, hợp kim, Zenith, Poly, lò động lực... Bấm biểu tượng trong hàng thẻ là ra hết sơ đồ của thứ đó.
-- Thẻ **Mini dính core**: sơ đồ nhỏ, đặt sát core, dễ xây.
-- Thẻ **Core phóng**: bộ core để chọn lúc phóng sang khu mới. Game chỉ hiện sơ đồ đúng loại core và đã mở khóa đủ khối.
+Bấm nhiều thẻ cùng lúc để lọc dần, ví dụ **Hậu cần** + **Tự đào** + hình silicon.
 
-- Thẻ **Bản zin**: bản không có bộ bảo vệ tài nguyên. Bản cùng tên không có chữ zin sẽ tự ngừng khi core sắp cạn. Mặt áp core của hai bản giống nhau.
+| Nhóm thẻ | Các thẻ |
+|---|---|
+| Dùng để làm gì | **Đi map**: nhẹ, dựng nhanh ở khu mới. **Hậu cần**: dựng khu chuyên sản xuất và phóng hàng. **Đầu game**, **Nên dùng** |
+| Loại | Sản xuất, Điện, Quân, Phòng thủ, Phóng, Đáp, Core phóng, Tiện ích |
+| Cách lắp | Mini, Không kho, Ghép góc, Xa core, Wireless (quân bay chở hàng), Tự đào (tự khoan nguyên liệu) |
+| Điều kiện | Hải quân, Cỡ lớn, Core 5x5 |
+| Phiên bản | Bản zin (không có bộ bảo vệ tài nguyên), Cầu thường (không dùng cầu lượng tử) |
+| Nguồn | Của sếp; Việt hóa, cải tiến; Sưu tầm |
+| Hình | Thứ sơ đồ làm ra hoặc máy chính: silicon, hợp kim, Poly, Zenith, lò động lực... |
 
-Mod chỉ chứa sơ đồ, không đổi luật chơi. Đã thử trong lõi game v160.9, chưa thử hết trên điện thoại.
+Mod không đổi luật chơi, chỉ chứa sơ đồ và một đoạn nhỏ xếp thứ tự thẻ. Đã thử trong lõi game v160.9, chưa thử hết trên điện thoại.
 
 ## Danh sách
 
@@ -411,6 +420,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 06 146 Đầu game: Thủy tinh 5 lò, 600 mỗi phút | 5x8 | Sưu tầm |
 | 06 147 Chất nổ cực lớn trên cát, chỉ cần chì, không kho | 30x32 | Sưu tầm |
 | 06 148 Chất nổ lớn trên cát, chỉ cần chì, không kho | 29x16 | Sưu tầm |
+| 06 149 Hợp kim 4 lò, wireless, đặt đâu cũng được | 6x8 | Sưu tầm |
 
 ### 07 Quân
 
