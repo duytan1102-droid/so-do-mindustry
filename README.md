@@ -1,7 +1,8 @@
 # NDT
 
-489 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.72.
+489 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.73.
 
+- **Phóng 7, 8 đặt xa core phóng nhanh hơn (2.73):** kho đầu chuyển bào tử cho máy ép sớm hơn, không giữ lại 250.
 - **Sửa bệ phóng đặt xa core hết bào tử là đứng (2.72):** Phóng 1, 2, 3, 4, 5, 15, 16 luôn chừa bào tử trong kho làm dầu, không đem phóng hết. Trạm 18J, 18K, 18L, 18N tự ưu tiên gửi bào tử khi kho nhận còn dưới 200.
 - **Sửa 18M đặt lệch kho làm kẹt băng chuyền (2.72):** chạm kho ở cạnh hay góc nào cũng tự nối. Chưa nối hoặc mất tin thì trạm 18J, 18K, 18L tự dừng và hiện chữ đỏ, không gửi bừa.
 - **Sửa trạm 18J, 18K, 18L ngừng gửi dù kho đã cạn:** trạm từng giữ tin báo cũ khi xây lại 18M. Cần thay cả trạm lẫn 18M bằng bản này.

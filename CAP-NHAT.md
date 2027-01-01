@@ -1,8 +1,13 @@
-# Mod NDT, bản 2.72
+# Mod NDT, bản 2.73
 
 489 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ.
 
 ## Nổi bật
+
+### Mới trong bản 2.73
+
+- **Rà lại 16 bệ phóng khi đặt xa core:** kho đầy mà hết bào tử hoặc hết dầu đều tự chạy lại được.
+- **Phóng 7, 8 đặt xa core** phóng nhanh hơn khoảng 1,5 lần: kho đầu không giữ lại 250 bào tử nữa. Đặt dính core thì như cũ.
 
 ### Mới trong bản 2.72
 
