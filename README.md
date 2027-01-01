@@ -8,7 +8,7 @@
 2. Gõ `duytan1102-droid/so-do-mindustry`.
 3. Cho game khởi động lại.
 
-Muốn cập nhật thì nhập lại như trên. Cách khác: tải file ZIP ở mục [Releases](https://github.com/duytan1102-droid/so-do-mindustry/releases), rồi chọn nhập từ tệp.
+Muốn cập nhật thì nhập lại như trên. Cách khác: tải [file ZIP bản mới nhất](https://github.com/duytan1102-droid/so-do-mindustry/archive/refs/heads/main.zip), rồi chọn nhập từ tệp.
 
 ## Cách đọc số
 
