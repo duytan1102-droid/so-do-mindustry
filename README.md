@@ -1,0 +1,27 @@
+# Bản vẽ từng ô
+
+Mỗi bản vẽ ghi số cột, số hàng, hướng băng chuyền và ống, kèm bảng đếm khối. Tên khối ghi theo mã trong game.
+
+- [10 Phóng dính core](10/README.md)
+- [11 Phóng xa core](11/README.md)
+- [12 Trạm gửi và kho](12/README.md)
+- [13 Bãi đáp](13/README.md)
+- [20 Silicon](20/README.md)
+- [21 Than chì](21/README.md)
+- [22 Thủy tinh](22/README.md)
+- [23 Nhựa](23/README.md)
+- [24 Sợi lượng tử](24/README.md)
+- [25 Hợp kim](25/README.md)
+- [26 Nhiệt thạch](26/README.md)
+- [27 Chất nổ](27/README.md)
+- [28 Khoan, cát, than, phế liệu](28/README.md)
+- [29 Bào tử, dầu, chất lạnh](29/README.md)
+- [30 Điện](30/README.md)
+- [40 Quân bộ](40/README.md)
+- [41 Quân bay](41/README.md)
+- [42 Hải quân](42/README.md)
+- [43 Quân cấp 3 đến 5](43/README.md)
+- [50 Phòng thủ](50/README.md)
+- [60 Tiện ích](60/README.md)
+- [70 Core phóng](70/README.md)
+- [90 Bản không cần sợi lượng tử](90/README.md)
