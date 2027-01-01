@@ -1,10 +1,11 @@
 # NDT
 
-466 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.60.
+466 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.61.
 
-## Có gì mới trong bản 2.60
+## Có gì mới trong bản 2.61
 
-- **Xếp lại thẻ:** từ 91 còn 72 thẻ, chia nhóm rõ ràng và tự đứng đúng thứ tự. Thẻ người chơi tự tạo được giữ nguyên.
+- **Tự xóa hết thẻ cũ:** lần mở game đầu tiên sau khi cập nhật, mod gỡ mọi thẻ ngoài 72 thẻ mới. Không xóa sơ đồ nào.
+- **Xếp lại thẻ:** từ 91 còn 72 thẻ, chia nhóm rõ ràng và tự đứng đúng thứ tự.
 - **Hai thẻ mới:** **Đi map** (nhẹ, dựng nhanh ở khu mới) và **Hậu cần** (dựng khu chuyên sản xuất và phóng hàng). Thêm thẻ **Tự đào**.
 - **Hợp kim wireless đặt đâu cũng được (149):** 6x8, 180 mỗi phút với 8 Poly.
 - **Chất nổ cỡ lớn trên cát, chỉ cần chì (147, 148):** 1.780 và 890 mỗi phút, áp thẳng vào kho đang dính core, có vòm, tự nghỉ khi core đầy.

@@ -1,8 +1,11 @@
-# Mod NDT, bản 2.60
+# Mod NDT, bản 2.61
 
 466 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ.
 
 ## Nổi bật
+
+### Mới trong bản 2.61
+**Tự xóa hết thẻ cũ.** Lần mở game đầu tiên sau khi cập nhật, mod gỡ mọi thẻ ngoài 72 thẻ mới, kể cả thẻ tự tạo và thẻ trên sơ đồ lưu trong máy. Không xóa sơ đồ nào. Việc này chỉ làm một lần, thẻ tạo thêm về sau được giữ.
 
 ### Mới trong bản 2.60
 
@@ -18,7 +21,7 @@
 | Nguồn | Của sếp; Việt hóa, cải tiến; Sưu tầm |
 | Hình | Tài nguyên, máy điện, quân, pháo, core |
 
-- Thẻ tự đứng đúng thứ tự ở lần mở đầu tiên. Thẻ tự tạo được giữ nguyên, xếp cuối. Sau đó tự xếp lại thế nào thì mod giữ thế ấy.
+- Thẻ tự đứng đúng thứ tự ở lần mở đầu tiên. Sau đó tự xếp lại thế nào thì mod giữ thế ấy.
 - Gộp: Dễ dùng và Mini dính core thành Mini; Phụ trợ thành Tiện ích; Quân T5 thành hình máy cấp 5. Bỏ: Cỡ nhỡ, Cầu lượng tử, Băng chuyền.
 
 **Số 149, hợp kim 4 lò wireless:** 6x8, đặt đâu cũng được, 180 mỗi phút với 8 Poly ở cách core 40 ô.
