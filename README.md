@@ -1,7 +1,8 @@
 # NDT
 
-488 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.69.
+488 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.70.
 
+- **Sửa lỗi cầu tự nối nhầm khi xây:** game tự nối hai đầu cầu thẳng hàng làm dàn kẹt hẳn, như Chất nổ số 40. Đã khóa đầu cầu cho 264 sơ đồ, xây lại là hết.
 - **Đầu ra core chỉ chọn món đủ hàng (Phóng 18J, 18K, 18L):** 3, 2 hoặc 1 đường băng chuyền nhựa, chỉ các ô dỡ chạm core, món nào thiếu thì tự bỏ qua.
 - **Ô báo kho xa đầy (Phóng 18M):** đúng 1 ô dán vào kho xa; món nào sắp đầy thì trạm ở core tự ngừng gửi, không kẹt, không đốt bỏ, không cần đường về.
 - **Bảng báo bảo vệ core:** thêm cho 46 sơ đồ. Bệ phóng báo món đang được giữ lại; dàn sản xuất báo lý do tạm nghỉ; pháo và lò điện chỉ báo hàng còn trong core.

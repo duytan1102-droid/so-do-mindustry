@@ -1,8 +1,13 @@
-# Mod NDT, bản 2.69
+# Mod NDT, bản 2.70
 
 488 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ.
 
 ## Nổi bật
+
+### Mới trong bản 2.70
+
+- **Sửa lỗi cầu tự nối nhầm khi xây.** Khi máy bay của người chơi xây, game tự nối hai đầu cầu nằm thẳng hàng, làm hàng không ra được và cả dàn đứng. Gặp ở 58 sơ đồ khi thử, như Chất nổ số 40. Đã khóa đầu cầu cho 264 sơ đồ.
+- **Dàn đã xây bị lỗi:** bấm đầu cầu phát ra đường nối thừa, bấm tiếp đầu cầu kia để bỏ nối. Hoặc phá rồi xây lại bằng bản này.
 
 ### Mới trong bản 2.69
 
