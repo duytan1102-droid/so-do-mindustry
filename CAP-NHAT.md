@@ -1,8 +1,12 @@
-# Mod NDT, bản 2.64
+# Mod NDT, bản 2.65
 
-471 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ.
+473 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ.
 
 ## Nổi bật
+
+### Mới trong bản 2.65
+
+**Phóng 18C và 18D, trạm gửi nhanh và đầu chống kẹt 3 đường.** Đo được 7.700 hàng mỗi phút ở cách core tới 40 ô khi đầu kia có vòm như Phóng 10, khoảng 6.000 nếu đầu kia không có vòm. Trạm 18D (10x6) đặt ở core, có vòm, tự ngừng gửi món nào kho xa đã đầy; 18C (7x4) áp vào kho ở xa. Kéo thẳng 4 cột: 3 băng chuyền nhựa đi ra, 1 băng chuyền titan về core. Điện 600 mỗi giây.
 
 ### Mới trong bản 2.64
 
@@ -25,7 +29,7 @@
 
 | Nhóm | Thẻ |
 |---|---|
-| Dùng để làm gì | Đi map (58 sơ đồ), Hậu cần (133), Đầu game, Nên dùng |
+| Dùng để làm gì | Đi map (58 sơ đồ), Hậu cần (135), Đầu game, Nên dùng |
 | Loại | Sản xuất, Điện, Quân, Phòng thủ, Phóng, Đáp, Core phóng, Tiện ích |
 | Cách lắp | Mini, Không kho, Ghép góc, Xa core, Wireless, Tự đào |
 | Điều kiện | Hải quân, Cỡ lớn, Core 5x5 |

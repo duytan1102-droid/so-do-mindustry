@@ -1,9 +1,10 @@
 # NDT
 
-471 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.64.
+473 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.65.
 
-## Có gì mới trong bản 2.64
+## Có gì mới trong bản 2.65
 
+- **Trạm gửi nhanh bằng băng chuyền (Phóng 18C và 18D):** 7.700 hàng mỗi phút, chống kẹt, đủ nuôi Phóng 10 đặt xa core.
 - **Chống kẹt băng chuyền chở nhiều món (Phóng 18 và 18B):** món nào kho ở xa đã đầy thì tự quay về core, các món khác vẫn vào kho.
 - **Chất nổ xa core, chở bằng băng chuyền (151 và trạm 151B):** 890 mỗi phút ở cách core 15 đến 40 ô, chỉ cần chì, có vòm, tự nghỉ khi core đầy.
 - **Silicon cực lớn trên cát, xa core, băng chuyền (150):** 25x22, 3.800 silicon mỗi phút, chỉ cần đưa chì tới.
@@ -94,6 +95,8 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 01 Phóng 17B - 8 bệ có vòm, chân 5 ô ở góc | 27x22 | Tác giả: Nông Duy Tân |
 | 01 Phóng 18 - Đầu chống kẹt băng chuyền, cho kho xa core | 5x3 | Tác giả: Nông Duy Tân |
 | 01 Phóng 18B - Trạm gửi nhiều món bằng băng chuyền | 7x3 | Tác giả: Nông Duy Tân |
+| 01 Phóng 18C - Đầu chống kẹt 3 đường, cho kho xa core | 7x4 | Tác giả: Nông Duy Tân |
+| 01 Phóng 18D - Trạm gửi nhanh có vòm, 3 băng chuyền | 10x6 | Tác giả: Nông Duy Tân |
 
 ### 02 Bãi đáp
 
