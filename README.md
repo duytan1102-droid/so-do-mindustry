@@ -1,7 +1,11 @@
 # NDT
 
-488 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.70.
+489 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.71.
 
+- **Sửa trạm 18J, 18K, 18L ngừng gửi dù kho đã cạn:** trạm từng giữ tin báo cũ khi xây lại 18M. Cần thay cả trạm lẫn 18M bằng bản này.
+- **18M dùng cho nhiều kho:** chọn kênh bằng ô lọc, tới 17 kho; không bắt buộc đặt sát kho, nối tay cách 8 ô.
+- **Phóng 18N:** trạm 3 đường nối thẳng tới kho trong 22 ô, không cần 18M, không cần quân.
+- **Bảo vệ core cho 46 sơ đồ nữa**, gồm số 101 đến 130 và nhóm mini; 10 dàn pháo, điện, quân có bảng báo hàng trong core.
 - **Sửa lỗi cầu tự nối nhầm khi xây:** game tự nối hai đầu cầu thẳng hàng làm dàn kẹt hẳn, như Chất nổ số 40. Đã khóa đầu cầu cho 264 sơ đồ, xây lại là hết.
 - **Đầu ra core chỉ chọn món đủ hàng (Phóng 18J, 18K, 18L):** 3, 2 hoặc 1 đường băng chuyền nhựa, chỉ các ô dỡ chạm core, món nào thiếu thì tự bỏ qua.
 - **Ô báo kho xa đầy (Phóng 18M):** đúng 1 ô dán vào kho xa; món nào sắp đầy thì trạm ở core tự ngừng gửi, không kẹt, không đốt bỏ, không cần đường về.
@@ -115,10 +119,11 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 01 Phóng 18G - Cửa kho tự đốt hàng dư, 3 đường nhựa | 3x3 | Tác giả: Nông Duy Tân |
 | 01 Phóng 18H - Cửa kho tự đốt hàng dư, 2 đường titan | 3x2 | Tác giả: Nông Duy Tân |
 | 01 Phóng 18I - Trạm gửi 3 đường, không vòm, không điện | 8x6 | Tác giả: Nông Duy Tân |
-| 01 Phóng 18J - Đầu ra core 3 đường, chỉ chọn món đủ hàng | 4x4 | Tác giả: Nông Duy Tân |
-| 01 Phóng 18K - Đầu ra core 2 đường, chỉ chọn món đủ hàng | 3x4 | Tác giả: Nông Duy Tân |
-| 01 Phóng 18L - Đầu ra core 1 đường, chỉ chọn món đủ hàng | 2x4 | Tác giả: Nông Duy Tân |
-| 01 Phóng 18M - Ô báo kho xa đầy, 1 ô | 1x1 | Tác giả: Nông Duy Tân |
+| 01 Phóng 18J - Đầu ra core 3 đường, chỉ chọn món đủ hàng | 4x5 | Tác giả: Nông Duy Tân |
+| 01 Phóng 18K - Đầu ra core 2 đường, chỉ chọn món đủ hàng | 3x5 | Tác giả: Nông Duy Tân |
+| 01 Phóng 18L - Đầu ra core 1 đường, chỉ chọn món đủ hàng | 2x5 | Tác giả: Nông Duy Tân |
+| 01 Phóng 18M - Ô báo kho xa đầy, có chọn kênh | 1x2 | Tác giả: Nông Duy Tân |
+| 01 Phóng 18N - Đầu ra core 3 đường, nối thẳng kho | 5x4 | Tác giả: Nông Duy Tân |
 | 01 Phóng 19 - 4 bệ dùng dầu sẵn, xa core, hàng từ mỏ tới | 13x15 | Tác giả: Nông Duy Tân |
 | 01 Phóng 20 - 8 bệ dùng dầu sẵn, xa core, hàng từ mỏ tới | 21x15 | Tác giả: Nông Duy Tân |
 | 01 Phóng 21 - 16 bệ dùng dầu sẵn, xa core, hàng từ mỏ tới | 21x27 | Tác giả: Nông Duy Tân |
@@ -262,7 +267,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 06 19 Silicon 3 máy lớn, có tăng tốc - zin | 7x10 | Sưu tầm |
 | 06 20 Silicon 7 máy lớn dính core | 13x13 | Sưu tầm |
 | 06 20 Silicon 7 máy lớn dính core - zin | 11x13 | Sưu tầm |
-| 06 21 Than chì mini 6x9 | 6x9 | Sưu tầm |
+| 06 21 Than chì mini 7x9 | 7x9 | Sưu tầm |
 | 06 22 Nhựa mini 8x6, tự khoan dầu | 8x6 | Sưu tầm |
 | 06 23 Hợp kim 3 lò, sợi lượng tử 3 máy | 9x10 | Sưu tầm |
 | 06 23 Hợp kim 3 lò, sợi lượng tử 3 máy - zin | 8x9 | Sưu tầm |
@@ -365,17 +370,17 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 06 71 Silicon lớn trên cát thường, dễ ghép | 23x15 | Sưu tầm |
 | 06 71B Silicon lớn trên cát thường, đặt rời, xếp chồng | 23x13 | Sưu tầm |
 | 06 72 Nhiệt thạch tự túc trên cát thường | 11x11 | Sưu tầm |
-| 06 73 Chất nổ mini, dải mỏng 15x4 | 15x4 | Sưu tầm |
-| 06 74 Silicon mini 7x7 | 7x7 | Sưu tầm |
+| 06 73 Chất nổ mini, dải mỏng 15x5 | 15x5 | Sưu tầm |
+| 06 74 Silicon mini 7x8 | 7x8 | Sưu tầm |
 | 06 75 Silicon mini 13x9, 2.400 mỗi phút | 13x9 | Sưu tầm |
 | 06 76 Thủy tinh mini 3x3 | 3x3 | Sưu tầm |
-| 06 77 Thủy tinh mini 5x5 | 5x5 | Sưu tầm |
-| 06 78 Thủy tinh mini 5x7 | 5x7 | Sưu tầm |
+| 06 77 Thủy tinh mini 6x5 | 6x5 | Sưu tầm |
+| 06 78 Thủy tinh mini 6x7 | 6x7 | Sưu tầm |
 | 06 79 Hợp kim mini 3x4, 1 lò | 3x4 | Sưu tầm |
-| 06 80 Hợp kim mini 7x7 | 7x7 | Sưu tầm |
-| 06 81 Sợi lượng tử mini 6x6 | 6x6 | Sưu tầm |
+| 06 80 Hợp kim mini 7x8 | 7x8 | Sưu tầm |
+| 06 81 Sợi lượng tử mini 7x6 | 7x6 | Sưu tầm |
 | 06 82 Sợi lượng tử 8x7, có tăng tốc | 8x7 | Sưu tầm |
-| 06 83 Nhiệt thạch mini 7x7 | 7x7 | Sưu tầm |
+| 06 83 Nhiệt thạch mini 7x8 | 7x8 | Sưu tầm |
 | 06 84 Cát từ phế liệu, dải mỏng 2x10 | 2x10 | Sưu tầm |
 | 06 85 Than chì lớn trên cát, xa core | 18x27 | Sưu tầm |
 | 06 85W Than chì lớn trên cát, wireless | 18x27 | Sưu tầm |
@@ -543,12 +548,12 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | Sơ đồ | Cỡ | Ghi chú |
 |---|---|---|
 | 08 Điện 6 - 6 lò động lực, 1 bãi đáp | 19x18 | Sưu tầm |
-| 08 Điện 7 - 3 lò động lực lấy hàng từ core | 22x13 | Sưu tầm |
+| 08 Điện 7 - 3 lò động lực lấy hàng từ core | 22x14 | Sưu tầm |
 | 08 Điện 8 - 10 máy phát vi sai dính core | 16x16 | Sưu tầm |
 | 08 Điện 9 - 20 máy phát vi sai có vòm | 27x16 | Sưu tầm |
 | 08 Điện 10 - 6 lò động lực dính core | 19x26 | Sưu tầm |
 | 08 Điện 11 - 6 máy phát vi sai dính core | 15x12 | Sưu tầm |
-| 08 Điện 12 - 2 máy phát vi sai, siêu gọn 6x9 | 6x9 | Sưu tầm |
+| 08 Điện 12 - 2 máy phát vi sai, siêu gọn 7x9 | 7x9 | Sưu tầm |
 | 08 Điện 13 - 12 máy phát vi sai dính core | 23x15 | Sưu tầm |
 | 08 Điện 14 - 10 máy hơi nước tự túc | 12x12 | Sưu tầm |
 | 08 Điện 15 - 40 máy hơi nước tự túc | 25x24 | Sưu tầm |

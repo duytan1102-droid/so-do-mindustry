@@ -1,8 +1,16 @@
-# Mod NDT, bản 2.70
+# Mod NDT, bản 2.71
 
-488 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ.
+489 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ.
 
 ## Nổi bật
+
+### Mới trong bản 2.71
+
+- **Sửa trạm 18J, 18K, 18L ngừng gửi dù kho đã cạn.** Trạm từng giữ tin báo cũ sau khi xây lại hoặc dời 18M. Hãy thay cả trạm lẫn 18M bằng bản này.
+- **18M dùng cho nhiều kho:** mỗi kho chọn một kênh ở ô lọc, trạm chọn đúng kênh đó, tới 17 kho. Không sát kho thì bấm bộ xử lý rồi bấm kho, cách tối đa 8 ô.
+- **Phóng 18N (5x4):** trạm 3 đường nối thẳng tới kho trong khoảng 22 ô, không cần 18M, không cần quân bay, không cần kênh.
+- **Bảo vệ core cho 46 sơ đồ nữa**, gồm số 101 đến 130 và nhóm mini: nguyên liệu trong core còn dưới 10% (cát, than, bào tử, nhiệt thạch 5%) thì tự ngừng lấy. Đặt lệch dọc cạnh core vẫn có tác dụng.
+- **10 dàn pháo, điện, quân** có bảng báo hàng trong core, chỉ báo chứ không ngừng.
 
 ### Mới trong bản 2.70
 
