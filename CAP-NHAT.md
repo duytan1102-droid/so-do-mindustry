@@ -1,8 +1,27 @@
-# Mod NDT, bản 2.66
+# Mod NDT, bản 2.67
 
-474 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ.
+480 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ.
 
 ## Nổi bật
+
+### Mới trong bản 2.67
+
+**Bệ phóng xa core nhận hàng thẳng từ mỏ**, gắn sẵn cửa chống kẹt, 3 băng chuyền nhựa vào ở cạnh dưới, dầu vào ở cạnh trên:
+
+| Số | Bệ | Cỡ | Dầu mỗi giây | Điện mỗi giây |
+|---|---|---|---|---|
+| Phóng 19 | 4 | 13x15 | 90 | 5.500 |
+| Phóng 20 | 8 | 21x15 | 180 | 11.000 |
+| Phóng 21 | 16 | 21x27 | 360 | 21.000 |
+
+**Các kiểu cửa kho tự đốt hàng dư**, áp vào kho có sẵn:
+
+| Số | Đường vào | Cỡ | Hàng mỗi phút |
+|---|---|---|---|
+| 18F | 1 nhựa | 2x2 | 2.100 |
+| 18E | 2 nhựa | 3x2 | 4.100 |
+| 18G | 3 nhựa sát nhau | 3x3 | 4.200 |
+| 18H | 2 titan | 3x2 | 1.300 |
 
 ### Mới trong bản 2.66
 
@@ -35,7 +54,7 @@
 
 | Nhóm | Thẻ |
 |---|---|
-| Dùng để làm gì | Đi map (58 sơ đồ), Hậu cần (136), Đầu game, Nên dùng |
+| Dùng để làm gì | Đi map (58 sơ đồ), Hậu cần (142), Đầu game, Nên dùng |
 | Loại | Sản xuất, Điện, Quân, Phòng thủ, Phóng, Đáp, Core phóng, Tiện ích |
 | Cách lắp | Mini, Không kho, Ghép góc, Xa core, Wireless, Tự đào |
 | Điều kiện | Hải quân, Cỡ lớn, Core 5x5 |
