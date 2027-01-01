@@ -1,8 +1,15 @@
-# Mod NDT, bản 2.71
+# Mod NDT, bản 2.72
 
 489 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ.
 
 ## Nổi bật
+
+### Mới trong bản 2.72
+
+- **Sửa 18M đặt lệch kho làm kẹt băng chuyền.** Bản 2.71 chỉ nhận kho ở đúng một phía của bộ xử lý. Nay chạm kho ở cạnh hay góc nào cũng tự nối, không cần bấm.
+- **Chưa nối kho hoặc mất tin thì trạm tự dừng** và hiện chữ đỏ, không gửi bừa làm kẹt nữa.
+- **Bệ phóng xa core không còn khóa cứng vì hết bào tử.** Phóng 1, 2, 3, 4, 5, 15, 16 luôn chừa bào tử làm dầu; trạm 18J, 18K, 18L, 18N ưu tiên gửi bào tử khi kho nhận còn dưới 200.
+- Cần xây lại: trạm ở core, 18M, và các ô băng chuyền đang kẹt hàng.
 
 ### Mới trong bản 2.71
 
