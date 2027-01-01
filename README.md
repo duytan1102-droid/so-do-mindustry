@@ -1,9 +1,10 @@
 # NDT
 
-467 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.62.
+469 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.63.
 
-## Có gì mới trong bản 2.62
+## Có gì mới trong bản 2.63
 
+- **Chất nổ xa core, chở bằng băng chuyền (151 và trạm 151B):** 890 mỗi phút ở cách core 15 đến 40 ô, chỉ cần chì, có vòm, tự nghỉ khi core đầy.
 - **Silicon cực lớn trên cát, xa core, băng chuyền (150):** 25x22, 3.800 silicon mỗi phút, chỉ cần đưa chì tới.
 - **Tự xóa hết thẻ cũ:** lần mở game đầu tiên sau khi cập nhật, mod gỡ mọi thẻ ngoài 72 thẻ mới. Không xóa sơ đồ nào.
 - **Xếp lại thẻ:** từ 91 còn 72 thẻ, chia nhóm rõ ràng và tự đứng đúng thứ tự.
@@ -424,6 +425,8 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 06 148 Chất nổ lớn trên cát, chỉ cần chì, không kho | 29x16 | Sưu tầm |
 | 06 149 Hợp kim 4 lò, wireless, đặt đâu cũng được | 6x8 | Sưu tầm |
 | 06 150 Silicon cực lớn trên cát, xa core, băng chuyền | 25x22 | Sưu tầm |
+| 06 151 Chất nổ lớn trên cát, xa core, băng chuyền | 29x16 | Sưu tầm |
+| 06 151B Trạm ở core cho số 151 | 9x4 | Tác giả: Nông Duy Tân |
 
 ### 07 Quân
 

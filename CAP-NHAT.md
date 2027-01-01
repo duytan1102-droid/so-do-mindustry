@@ -1,8 +1,12 @@
-# Mod NDT, bản 2.62
+# Mod NDT, bản 2.63
 
-467 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ.
+469 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ.
 
 ## Nổi bật
+
+### Mới trong bản 2.63
+
+**Số 151 và 151B, chất nổ xa core chở bằng băng chuyền.** Đo được 890 mỗi phút ở cách core 15 đến 40 ô. Dàn 151 (29x16) đặt trên cát, trạm 151B (9x4) áp vào kho dính core, kéo thẳng 5 cột băng chuyền giữa hai bên. Mỗi phút cần 1.800 chì, 12 sợi lượng tử, 12 silicon; thiếu sợi hoặc silicon vẫn chạy, còn 540. Điện khoảng 12.200 mỗi giây.
 
 ### Mới trong bản 2.62
 
@@ -17,7 +21,7 @@
 
 | Nhóm | Thẻ |
 |---|---|
-| Dùng để làm gì | Đi map (58 sơ đồ), Hậu cần (129), Đầu game, Nên dùng |
+| Dùng để làm gì | Đi map (58 sơ đồ), Hậu cần (131), Đầu game, Nên dùng |
 | Loại | Sản xuất, Điện, Quân, Phòng thủ, Phóng, Đáp, Core phóng, Tiện ích |
 | Cách lắp | Mini, Không kho, Ghép góc, Xa core, Wireless, Tự đào |
 | Điều kiện | Hải quân, Cỡ lớn, Core 5x5 |
