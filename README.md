@@ -1,7 +1,11 @@
 # NDT
 
-484 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.68.
+488 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.69.
 
+- **Đầu ra core chỉ chọn món đủ hàng (Phóng 18J, 18K, 18L):** 3, 2 hoặc 1 đường băng chuyền nhựa, chỉ các ô dỡ chạm core, món nào thiếu thì tự bỏ qua.
+- **Ô báo kho xa đầy (Phóng 18M):** đúng 1 ô dán vào kho xa; món nào sắp đầy thì trạm ở core tự ngừng gửi, không kẹt, không đốt bỏ, không cần đường về.
+- **Bảng báo bảo vệ core:** thêm cho 46 sơ đồ. Bệ phóng báo món đang được giữ lại; dàn sản xuất báo lý do tạm nghỉ; pháo và lò điện chỉ báo hàng còn trong core.
+- **Sửa 13 bản zin:** hướng dẫn ghi nhầm là có tự nghỉ và có công tắc.
 ## Có gì mới trong bản 2.68
 
 - **Bệ phóng xa core lấy hàng từ core (Phóng 22, 23, 24):** 4, 8, 16 bệ, nối với trạm ở core bằng 4 băng chuyền thẳng, không kẹt.
@@ -110,6 +114,10 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 01 Phóng 18G - Cửa kho tự đốt hàng dư, 3 đường nhựa | 3x3 | Tác giả: Nông Duy Tân |
 | 01 Phóng 18H - Cửa kho tự đốt hàng dư, 2 đường titan | 3x2 | Tác giả: Nông Duy Tân |
 | 01 Phóng 18I - Trạm gửi 3 đường, không vòm, không điện | 8x6 | Tác giả: Nông Duy Tân |
+| 01 Phóng 18J - Đầu ra core 3 đường, chỉ chọn món đủ hàng | 4x4 | Tác giả: Nông Duy Tân |
+| 01 Phóng 18K - Đầu ra core 2 đường, chỉ chọn món đủ hàng | 3x4 | Tác giả: Nông Duy Tân |
+| 01 Phóng 18L - Đầu ra core 1 đường, chỉ chọn món đủ hàng | 2x4 | Tác giả: Nông Duy Tân |
+| 01 Phóng 18M - Ô báo kho xa đầy, 1 ô | 1x1 | Tác giả: Nông Duy Tân |
 | 01 Phóng 19 - 4 bệ dùng dầu sẵn, xa core, hàng từ mỏ tới | 13x15 | Tác giả: Nông Duy Tân |
 | 01 Phóng 20 - 8 bệ dùng dầu sẵn, xa core, hàng từ mỏ tới | 21x15 | Tác giả: Nông Duy Tân |
 | 01 Phóng 21 - 16 bệ dùng dầu sẵn, xa core, hàng từ mỏ tới | 21x27 | Tác giả: Nông Duy Tân |

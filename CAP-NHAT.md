@@ -1,8 +1,24 @@
-# Mod NDT, bản 2.68
+# Mod NDT, bản 2.69
 
-484 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ.
+488 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ.
 
 ## Nổi bật
+
+### Mới trong bản 2.69
+
+**Lấy hàng từ core bằng băng chuyền nhựa, không kẹt, không đốt bỏ:**
+
+| Cần | Dùng | Cỡ | Hàng mỗi phút |
+|---|---|---|---|
+| 3 đường | Phóng 18J | 4x4, chỉ 3 ô chạm core | 1.550 |
+| 2 đường | Phóng 18K | 3x4, chỉ 2 ô chạm core | 1.050 |
+| 1 đường | Phóng 18L | 2x4, chỉ 1 ô chạm core | 530 |
+| Báo kho xa đầy | Phóng 18M | 1 ô, dán vào kho xa | |
+
+- Món nào core còn dưới 10% thì trạm bỏ qua, chỉ gửi món đủ hàng.
+- Có 18M thì món nào kho xa sắp đầy, trạm tự ngừng gửi món đó. Cần 1 quân bay bất kỳ trên bản đồ. Mỗi bản đồ đặt 1 ô 18M.
+- **Bảng báo bảo vệ core:** thêm cho 46 sơ đồ đã có bảo vệ. Pháo và lò điện chỉ báo, không tự ngừng.
+- **Sửa 13 bản zin** ghi nhầm là có tự nghỉ.
 
 ### Mới trong bản 2.68
 

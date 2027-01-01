@@ -2,8 +2,8 @@
   "name": "so-do-cua-sep",
   "displayName": "NDT",
   "author": "Nông Duy Tân và cộng đồng",
-  "description": "484 sơ đồ có hướng dẫn tiếng Việt. Lọc theo thẻ: Đi map, Hậu cần, loại, cách lắp, hình tài nguyên. Thẻ Sưu tầm là sơ đồ của cộng đồng, do Nông Duy Tân tuyển chọn và Việt hóa. Mod không đổi luật chơi, chỉ chứa sơ đồ và một đoạn nhỏ xếp thứ tự thẻ.",
-  "version": "2.68",
+  "description": "488 sơ đồ có hướng dẫn tiếng Việt. Lọc theo thẻ: Đi map, Hậu cần, loại, cách lắp, hình tài nguyên. Thẻ Sưu tầm là sơ đồ của cộng đồng, do Nông Duy Tân tuyển chọn và Việt hóa. Mod không đổi luật chơi, chỉ chứa sơ đồ và một đoạn nhỏ xếp thứ tự thẻ.",
+  "version": "2.69",
   "minGameVersion": "146",
   "hidden": true,
   "iosCompatible": true
