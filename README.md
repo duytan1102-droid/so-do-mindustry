@@ -1,9 +1,10 @@
 # NDT
 
-466 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.61.
+467 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.62.
 
-## Có gì mới trong bản 2.61
+## Có gì mới trong bản 2.62
 
+- **Silicon cực lớn trên cát, xa core, băng chuyền (150):** 25x22, 3.800 silicon mỗi phút, chỉ cần đưa chì tới.
 - **Tự xóa hết thẻ cũ:** lần mở game đầu tiên sau khi cập nhật, mod gỡ mọi thẻ ngoài 72 thẻ mới. Không xóa sơ đồ nào.
 - **Xếp lại thẻ:** từ 91 còn 72 thẻ, chia nhóm rõ ràng và tự đứng đúng thứ tự.
 - **Hai thẻ mới:** **Đi map** (nhẹ, dựng nhanh ở khu mới) và **Hậu cần** (dựng khu chuyên sản xuất và phóng hàng). Thêm thẻ **Tự đào**.
@@ -422,6 +423,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 06 147 Chất nổ cực lớn trên cát, chỉ cần chì, không kho | 30x32 | Sưu tầm |
 | 06 148 Chất nổ lớn trên cát, chỉ cần chì, không kho | 29x16 | Sưu tầm |
 | 06 149 Hợp kim 4 lò, wireless, đặt đâu cũng được | 6x8 | Sưu tầm |
+| 06 150 Silicon cực lớn trên cát, xa core, băng chuyền | 25x22 | Sưu tầm |
 
 ### 07 Quân
 

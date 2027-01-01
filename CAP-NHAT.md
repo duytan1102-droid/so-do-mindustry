@@ -1,8 +1,12 @@
-# Mod NDT, bản 2.61
+# Mod NDT, bản 2.62
 
-466 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ.
+467 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ.
 
 ## Nổi bật
+
+### Mới trong bản 2.62
+
+**Số 150, silicon cực lớn trên cát, xa core, chở bằng băng chuyền.** 25x22, 3.800 silicon mỗi phút trên cát thường hoặc cát đen, tự đào cát, tự làm than, tự chiết nước. Chỉ cần đưa 1.600 chì mỗi phút tới đầu băng chuyền bên phải cạnh dưới. Điện khoảng 9.800 mỗi giây.
 
 ### Mới trong bản 2.61
 **Tự xóa hết thẻ cũ.** Lần mở game đầu tiên sau khi cập nhật, mod gỡ mọi thẻ ngoài 72 thẻ mới, kể cả thẻ tự tạo và thẻ trên sơ đồ lưu trong máy. Không xóa sơ đồ nào. Việc này chỉ làm một lần, thẻ tạo thêm về sau được giữ.
@@ -13,7 +17,7 @@
 
 | Nhóm | Thẻ |
 |---|---|
-| Dùng để làm gì | Đi map (58 sơ đồ), Hậu cần (128), Đầu game, Nên dùng |
+| Dùng để làm gì | Đi map (58 sơ đồ), Hậu cần (129), Đầu game, Nên dùng |
 | Loại | Sản xuất, Điện, Quân, Phòng thủ, Phóng, Đáp, Core phóng, Tiện ích |
 | Cách lắp | Mini, Không kho, Ghép góc, Xa core, Wireless, Tự đào |
 | Điều kiện | Hải quân, Cỡ lớn, Core 5x5 |
