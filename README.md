@@ -1,9 +1,13 @@
 # NDT
 
-480 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.67.
+484 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 2.68.
 
-## Có gì mới trong bản 2.67
+## Có gì mới trong bản 2.68
 
+- **Bệ phóng xa core lấy hàng từ core (Phóng 22, 23, 24):** 4, 8, 16 bệ, nối với trạm ở core bằng 4 băng chuyền thẳng, không kẹt.
+- **Trạm gửi 3 đường không vòm (Phóng 18I):** 3.200 hàng mỗi phút, không cần điện.
+- **Silicon 150:** gộp 8 đường ra còn 2, sản lượng như cũ.
+- **Đồng bộ hướng dẫn:** 96 sơ đồ được sắp lại theo cùng các mục Dùng để, Cách đặt, Điện.
 - **Bệ phóng xa core nhận hàng thẳng từ mỏ (Phóng 19, 20, 21):** 4, 8, 16 bệ, gắn sẵn cửa chống kẹt, dán một lần là xong.
 - **Thêm 3 kiểu cửa kho tự đốt hàng dư (Phóng 18F, 18G, 18H):** 1 đường nhựa, 3 đường nhựa, 2 đường titan.
 - **Cửa kho tự đốt hàng dư (Phóng 18E):** 3x2, cho kho xa core nhận hàng thẳng từ mỏ. Món nào đầy thì đốt phần dư, không chặn món khác.
@@ -105,9 +109,13 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 01 Phóng 18F - Cửa kho tự đốt hàng dư, 1 đường nhựa | 2x2 | Tác giả: Nông Duy Tân |
 | 01 Phóng 18G - Cửa kho tự đốt hàng dư, 3 đường nhựa | 3x3 | Tác giả: Nông Duy Tân |
 | 01 Phóng 18H - Cửa kho tự đốt hàng dư, 2 đường titan | 3x2 | Tác giả: Nông Duy Tân |
+| 01 Phóng 18I - Trạm gửi 3 đường, không vòm, không điện | 8x6 | Tác giả: Nông Duy Tân |
 | 01 Phóng 19 - 4 bệ dùng dầu sẵn, xa core, hàng từ mỏ tới | 13x15 | Tác giả: Nông Duy Tân |
 | 01 Phóng 20 - 8 bệ dùng dầu sẵn, xa core, hàng từ mỏ tới | 21x15 | Tác giả: Nông Duy Tân |
 | 01 Phóng 21 - 16 bệ dùng dầu sẵn, xa core, hàng từ mỏ tới | 21x27 | Tác giả: Nông Duy Tân |
+| 01 Phóng 22 - 4 bệ dùng dầu sẵn, xa core, hàng từ core | 14x16 | Tác giả: Nông Duy Tân |
+| 01 Phóng 23 - 8 bệ dùng dầu sẵn, xa core, hàng từ core | 21x16 | Tác giả: Nông Duy Tân |
+| 01 Phóng 24 - 16 bệ dùng dầu sẵn, xa core, hàng từ core | 21x28 | Tác giả: Nông Duy Tân |
 
 ### 02 Bãi đáp
 
@@ -441,7 +449,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 06 147 Chất nổ cực lớn trên cát, chỉ cần chì, không kho | 30x32 | Sưu tầm |
 | 06 148 Chất nổ lớn trên cát, chỉ cần chì, không kho | 29x16 | Sưu tầm |
 | 06 149 Hợp kim 4 lò, wireless, đặt đâu cũng được | 6x8 | Sưu tầm |
-| 06 150 Silicon cực lớn trên cát, xa core, băng chuyền | 25x22 | Sưu tầm |
+| 06 150 Silicon cực lớn trên cát, xa core, băng chuyền | 25x24 | Sưu tầm |
 | 06 151 Chất nổ lớn trên cát, xa core, băng chuyền | 29x16 | Sưu tầm |
 | 06 151B Trạm ở core cho số 151 | 9x4 | Tác giả: Nông Duy Tân |
 

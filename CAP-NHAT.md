@@ -1,8 +1,26 @@
-# Mod NDT, bản 2.67
+# Mod NDT, bản 2.68
 
-480 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ.
+484 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ.
 
 ## Nổi bật
+
+### Mới trong bản 2.68
+
+**Chọn nhanh bệ phóng theo trường hợp** (đều dùng dầu có sẵn, trừ khi ghi khác):
+
+| Trường hợp | 4 bệ | 8 bệ | 16 bệ |
+|---|---|---|---|
+| Kho chạm core | Phóng 11 | Phóng 9 | Phóng 10 |
+| Chạm core, tự ép dầu từ bào tử | Phóng 1, 2 | Phóng 7 | Phóng 8 |
+| Xa core, hàng từ core bằng băng chuyền | **Phóng 22** + trạm 18I | **Phóng 23** + trạm 18D | **Phóng 24** + trạm 18D |
+| Xa core, hàng từ core bằng máy phóng khối, tự ép dầu | Phóng 15 | Phóng 14 | Phóng 13 |
+| Xa core, hàng thẳng từ mỏ | Phóng 19 | Phóng 20 | Phóng 21 |
+
+**Bệ đã xây rồi, chỉ cần chống kẹt:** hàng từ mỏ dùng cửa 18E, 18F, 18G, 18H; hàng từ core dùng đầu 18 hoặc 18C.
+
+- **Phóng 18I:** trạm gửi 3 đường không vòm, 3.200 hàng mỗi phút, không cần điện.
+- **Silicon 150:** gộp 8 đường ra còn 2 băng chuyền nhựa, đo vẫn 3.800 silicon mỗi phút, 3.750 khi cách core 40 ô.
+- **Đồng bộ hướng dẫn:** 96 sơ đồ được sắp lại theo cùng các mục Dùng để, Cách đặt, Điện, tác giả; bỏ chỗ nhắc tới sơ đồ cũ không còn trong bộ.
 
 ### Mới trong bản 2.67
 
@@ -54,7 +72,7 @@
 
 | Nhóm | Thẻ |
 |---|---|
-| Dùng để làm gì | Đi map (58 sơ đồ), Hậu cần (142), Đầu game, Nên dùng |
+| Dùng để làm gì | Đi map (58 sơ đồ), Hậu cần (146), Đầu game, Nên dùng |
 | Loại | Sản xuất, Điện, Quân, Phòng thủ, Phóng, Đáp, Core phóng, Tiện ích |
 | Cách lắp | Mini, Không kho, Ghép góc, Xa core, Wireless, Tự đào |
 | Điều kiện | Hải quân, Cỡ lớn, Core 5x5 |
