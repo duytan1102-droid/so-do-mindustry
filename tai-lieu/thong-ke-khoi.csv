@@ -373,21 +373,24 @@
 12.02,"12.02 Đầu ra core 1 đường, chỉ chọn món đủ hàng 2x5",plastanium-conveyor,1
 12.02,"12.02 Đầu ra core 1 đường, chỉ chọn món đủ hàng 2x5",message,1
 12.02,"12.02 Đầu ra core 1 đường, chỉ chọn món đủ hàng 2x5",micro-processor,1
-12.03,"12.03 Đầu ra core 2 đường, chỉ chọn món đủ hàng 3x5",unloader,2
-12.03,"12.03 Đầu ra core 2 đường, chỉ chọn món đủ hàng 3x5",plastanium-conveyor,2
-12.03,"12.03 Đầu ra core 2 đường, chỉ chọn món đủ hàng 3x5",sorter,2
-12.03,"12.03 Đầu ra core 2 đường, chỉ chọn món đủ hàng 3x5",message,1
-12.03,"12.03 Đầu ra core 2 đường, chỉ chọn món đủ hàng 3x5",micro-processor,1
-12.04,"12.04 Đầu ra core 3 đường, chỉ chọn món đủ hàng 4x5",unloader,3
-12.04,"12.04 Đầu ra core 3 đường, chỉ chọn món đủ hàng 4x5",plastanium-conveyor,3
-12.04,"12.04 Đầu ra core 3 đường, chỉ chọn món đủ hàng 4x5",sorter,2
-12.04,"12.04 Đầu ra core 3 đường, chỉ chọn món đủ hàng 4x5",message,1
-12.04,"12.04 Đầu ra core 3 đường, chỉ chọn món đủ hàng 4x5",micro-processor,1
-12.05,"12.05 Đầu ra core 3 đường, nối thẳng kho 5x4",unloader,3
-12.05,"12.05 Đầu ra core 3 đường, nối thẳng kho 5x4",plastanium-conveyor,3
-12.05,"12.05 Đầu ra core 3 đường, nối thẳng kho 5x4",message,1
-12.05,"12.05 Đầu ra core 3 đường, nối thẳng kho 5x4",sorter,1
-12.05,"12.05 Đầu ra core 3 đường, nối thẳng kho 5x4",logic-processor,1
+12.03,"12.03 Đầu ra core 2 đường, chỉ chạm core 1 ô 3x5",unloader,2
+12.03,"12.03 Đầu ra core 2 đường, chỉ chạm core 1 ô 3x5",plastanium-conveyor,2
+12.03,"12.03 Đầu ra core 2 đường, chỉ chạm core 1 ô 3x5",sorter,2
+12.03,"12.03 Đầu ra core 2 đường, chỉ chạm core 1 ô 3x5",container,1
+12.03,"12.03 Đầu ra core 2 đường, chỉ chạm core 1 ô 3x5",message,1
+12.03,"12.03 Đầu ra core 2 đường, chỉ chạm core 1 ô 3x5",micro-processor,1
+12.04,"12.04 Đầu ra core 3 đường, chỉ chạm core 1 ô 4x5",plastanium-conveyor,6
+12.04,"12.04 Đầu ra core 3 đường, chỉ chạm core 1 ô 4x5",unloader,3
+12.04,"12.04 Đầu ra core 3 đường, chỉ chạm core 1 ô 4x5",sorter,2
+12.04,"12.04 Đầu ra core 3 đường, chỉ chạm core 1 ô 4x5",container,1
+12.04,"12.04 Đầu ra core 3 đường, chỉ chạm core 1 ô 4x5",message,1
+12.04,"12.04 Đầu ra core 3 đường, chỉ chạm core 1 ô 4x5",micro-processor,1
+12.05,"12.05 Đầu ra core 3 đường, nối thẳng kho, chạm core 1 ô 6x4",plastanium-conveyor,6
+12.05,"12.05 Đầu ra core 3 đường, nối thẳng kho, chạm core 1 ô 6x4",unloader,3
+12.05,"12.05 Đầu ra core 3 đường, nối thẳng kho, chạm core 1 ô 6x4",container,1
+12.05,"12.05 Đầu ra core 3 đường, nối thẳng kho, chạm core 1 ô 6x4",message,1
+12.05,"12.05 Đầu ra core 3 đường, nối thẳng kho, chạm core 1 ô 6x4",sorter,1
+12.05,"12.05 Đầu ra core 3 đường, nối thẳng kho, chạm core 1 ô 6x4",logic-processor,1
 12.06,"12.06 Cửa kho tự đốt hàng dư, 1 đường nhựa 2x2",overflow-gate,1
 12.06,"12.06 Cửa kho tự đốt hàng dư, 1 đường nhựa 2x2",incinerator,1
 12.06,"12.06 Cửa kho tự đốt hàng dư, 1 đường nhựa 2x2",plastanium-conveyor,1
@@ -410,14 +413,15 @@
 12.11,"12.11 Kho chia 9 món, 9 đầu ra 5x4",unloader,9
 12.11,"12.11 Kho chia 9 món, 9 đầu ra 5x4",vault,1
 12.11,"12.11 Kho chia 9 món, 9 đầu ra 5x4",message,1
-12.12,12.12 Trạm gửi nhiều món bằng băng chuyền 7x3,plastanium-conveyor,6
-12.12,12.12 Trạm gửi nhiều món bằng băng chuyền 7x3,unloader,4
-12.12,12.12 Trạm gửi nhiều món bằng băng chuyền 7x3,sorter,4
-12.12,12.12 Trạm gửi nhiều món bằng băng chuyền 7x3,titanium-conveyor,2
-12.12,12.12 Trạm gửi nhiều món bằng băng chuyền 7x3,armored-conveyor,1
-12.12,12.12 Trạm gửi nhiều món bằng băng chuyền 7x3,switch,1
-12.12,12.12 Trạm gửi nhiều món bằng băng chuyền 7x3,message,1
-12.12,12.12 Trạm gửi nhiều món bằng băng chuyền 7x3,micro-processor,1
+12.12,"12.12 Trạm gửi nhiều món, 2 đường, chạm core 1 ô 5x6",plastanium-conveyor,7
+12.12,"12.12 Trạm gửi nhiều món, 2 đường, chạm core 1 ô 5x6",sorter,4
+12.12,"12.12 Trạm gửi nhiều món, 2 đường, chạm core 1 ô 5x6",unloader,3
+12.12,"12.12 Trạm gửi nhiều món, 2 đường, chạm core 1 ô 5x6",armored-conveyor,2
+12.12,"12.12 Trạm gửi nhiều món, 2 đường, chạm core 1 ô 5x6",vault,1
+12.12,"12.12 Trạm gửi nhiều món, 2 đường, chạm core 1 ô 5x6",titanium-conveyor,1
+12.12,"12.12 Trạm gửi nhiều món, 2 đường, chạm core 1 ô 5x6",switch,1
+12.12,"12.12 Trạm gửi nhiều món, 2 đường, chạm core 1 ô 5x6",message,1
+12.12,"12.12 Trạm gửi nhiều món, 2 đường, chạm core 1 ô 5x6",micro-processor,1
 12.13,"12.13 Đầu chống kẹt 3 đường, cho kho xa core 7x4",plastanium-conveyor,9
 12.13,"12.13 Đầu chống kẹt 3 đường, cho kho xa core 7x4",armored-conveyor,7
 12.13,"12.13 Đầu chống kẹt 3 đường, cho kho xa core 7x4",overflow-gate,3
@@ -429,24 +433,26 @@
 12.14,12.14 Trạm ở core cho số 27.17 9x4,switch,1
 12.14,12.14 Trạm ở core cho số 27.17 9x4,message,1
 12.14,12.14 Trạm ở core cho số 27.17 9x4,micro-processor,1
-12.15,"12.15 Trạm gửi 3 đường, không vòm, không điện 8x6",plastanium-conveyor,22
-12.15,"12.15 Trạm gửi 3 đường, không vòm, không điện 8x6",unloader,6
-12.15,"12.15 Trạm gửi 3 đường, không vòm, không điện 8x6",sorter,4
-12.15,"12.15 Trạm gửi 3 đường, không vòm, không điện 8x6",armored-conveyor,3
-12.15,"12.15 Trạm gửi 3 đường, không vòm, không điện 8x6",titanium-conveyor,3
-12.15,"12.15 Trạm gửi 3 đường, không vòm, không điện 8x6",switch,1
-12.15,"12.15 Trạm gửi 3 đường, không vòm, không điện 8x6",message,1
-12.15,"12.15 Trạm gửi 3 đường, không vòm, không điện 8x6",logic-processor,1
-12.16,"12.16 Trạm gửi nhanh có vòm, 3 băng chuyền 10x6",plastanium-conveyor,22
-12.16,"12.16 Trạm gửi nhanh có vòm, 3 băng chuyền 10x6",unloader,7
-12.16,"12.16 Trạm gửi nhanh có vòm, 3 băng chuyền 10x6",sorter,4
-12.16,"12.16 Trạm gửi nhanh có vòm, 3 băng chuyền 10x6",armored-conveyor,3
-12.16,"12.16 Trạm gửi nhanh có vòm, 3 băng chuyền 10x6",titanium-conveyor,3
-12.16,"12.16 Trạm gửi nhanh có vòm, 3 băng chuyền 10x6",overdrive-dome,1
-12.16,"12.16 Trạm gửi nhanh có vòm, 3 băng chuyền 10x6",switch,1
-12.16,"12.16 Trạm gửi nhanh có vòm, 3 băng chuyền 10x6",message,1
-12.16,"12.16 Trạm gửi nhanh có vòm, 3 băng chuyền 10x6",power-node,1
-12.16,"12.16 Trạm gửi nhanh có vòm, 3 băng chuyền 10x6",logic-processor,1
+12.15,"12.15 Trạm gửi 3 đường, không vòm, chạm core 1 ô 8x7",plastanium-conveyor,22
+12.15,"12.15 Trạm gửi 3 đường, không vòm, chạm core 1 ô 8x7",unloader,6
+12.15,"12.15 Trạm gửi 3 đường, không vòm, chạm core 1 ô 8x7",sorter,4
+12.15,"12.15 Trạm gửi 3 đường, không vòm, chạm core 1 ô 8x7",armored-conveyor,3
+12.15,"12.15 Trạm gửi 3 đường, không vòm, chạm core 1 ô 8x7",titanium-conveyor,2
+12.15,"12.15 Trạm gửi 3 đường, không vòm, chạm core 1 ô 8x7",vault,1
+12.15,"12.15 Trạm gửi 3 đường, không vòm, chạm core 1 ô 8x7",switch,1
+12.15,"12.15 Trạm gửi 3 đường, không vòm, chạm core 1 ô 8x7",message,1
+12.15,"12.15 Trạm gửi 3 đường, không vòm, chạm core 1 ô 8x7",logic-processor,1
+12.16,"12.16 Trạm gửi nhanh có vòm, 3 đường, chạm core 1 ô 8x10",plastanium-conveyor,22
+12.16,"12.16 Trạm gửi nhanh có vòm, 3 đường, chạm core 1 ô 8x10",unloader,7
+12.16,"12.16 Trạm gửi nhanh có vòm, 3 đường, chạm core 1 ô 8x10",sorter,4
+12.16,"12.16 Trạm gửi nhanh có vòm, 3 đường, chạm core 1 ô 8x10",armored-conveyor,3
+12.16,"12.16 Trạm gửi nhanh có vòm, 3 đường, chạm core 1 ô 8x10",titanium-conveyor,2
+12.16,"12.16 Trạm gửi nhanh có vòm, 3 đường, chạm core 1 ô 8x10",vault,1
+12.16,"12.16 Trạm gửi nhanh có vòm, 3 đường, chạm core 1 ô 8x10",switch,1
+12.16,"12.16 Trạm gửi nhanh có vòm, 3 đường, chạm core 1 ô 8x10",message,1
+12.16,"12.16 Trạm gửi nhanh có vòm, 3 đường, chạm core 1 ô 8x10",logic-processor,1
+12.16,"12.16 Trạm gửi nhanh có vòm, 3 đường, chạm core 1 ô 8x10",overdrive-dome,1
+12.16,"12.16 Trạm gửi nhanh có vòm, 3 đường, chạm core 1 ô 8x10",power-node,1
 12.17,"12.17 Trạm nhận ở core, kho ở góc 6x4",vault,1
 12.17,"12.17 Trạm nhận ở core, kho ở góc 6x4",mass-driver,1
 12.17,"12.17 Trạm nhận ở core, kho ở góc 6x4",power-node,1
@@ -522,6 +528,11 @@
 12.25,"12.25 Kho lớn, đơn vị bay chở hàng 6x4",switch,2
 12.25,"12.25 Kho lớn, đơn vị bay chở hàng 6x4",vault,1
 12.25,"12.25 Kho lớn, đơn vị bay chở hàng 6x4",logic-processor,1
+12.26,"12.26 Đầu ra core 3 đường, áp mặt kho dính core 4x5",unloader,3
+12.26,"12.26 Đầu ra core 3 đường, áp mặt kho dính core 4x5",plastanium-conveyor,3
+12.26,"12.26 Đầu ra core 3 đường, áp mặt kho dính core 4x5",sorter,2
+12.26,"12.26 Đầu ra core 3 đường, áp mặt kho dính core 4x5",message,1
+12.26,"12.26 Đầu ra core 3 đường, áp mặt kho dính core 4x5",micro-processor,1
 13.01,13.01 Đáp 1 bãi dính core 5x6,message,2
 13.01,13.01 Đáp 1 bãi dính core 5x6,container,1
 13.01,13.01 Đáp 1 bãi dính core 5x6,landing-pad,1

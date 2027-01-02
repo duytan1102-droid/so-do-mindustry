@@ -1,6 +1,6 @@
 # NDT
 
-401 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 3.1.0.
+402 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 3.2.0.
 
 ## Cài và cập nhật
 
@@ -88,20 +88,20 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 |---|---|---|
 | 12.01 Ô báo kho xa đầy, có chọn kênh 1x2 |  | Nông Duy Tân |
 | 12.02 Đầu ra core 1 đường, chỉ chọn món đủ hàng 2x5 | 530/phút | Nông Duy Tân |
-| 12.03 Đầu ra core 2 đường, chỉ chọn món đủ hàng 3x5 | 1.050/phút | Nông Duy Tân |
-| 12.04 Đầu ra core 3 đường, chỉ chọn món đủ hàng 4x5 | 1.550/phút | Nông Duy Tân |
-| 12.05 Đầu ra core 3 đường, nối thẳng kho 5x4 | 1.550/phút | Nông Duy Tân |
+| 12.03 Đầu ra core 2 đường, chỉ chạm core 1 ô 3x5 **(mới)** | 1.100/phút | Nông Duy Tân |
+| 12.04 Đầu ra core 3 đường, chỉ chạm core 1 ô 4x5 **(mới)** | 1.650/phút | Nông Duy Tân |
+| 12.05 Đầu ra core 3 đường, nối thẳng kho, chạm core 1 ô 6x4 **(mới)** | 1.650/phút | Nông Duy Tân |
 | 12.06 Cửa kho tự đốt hàng dư, 1 đường nhựa 2x2 | 2.100/phút | Nông Duy Tân |
 | 12.07 Cửa kho tự đốt hàng dư, hàng từ mỏ tới 3x2 | 4.100/phút | Nông Duy Tân |
 | 12.08 Cửa kho tự đốt hàng dư, 2 đường titan 3x2 | 1.300/phút | Nông Duy Tân |
 | 12.09 Cửa kho tự đốt hàng dư, 3 đường nhựa 3x3 | 4.200/phút | Nông Duy Tân |
 | 12.10 Đầu chống kẹt băng chuyền, cho kho xa core 5x3 |  | Nông Duy Tân |
 | 12.11 Kho chia 9 món, 9 đầu ra 5x4 |  | Nông Duy Tân |
-| 12.12 Trạm gửi nhiều món bằng băng chuyền 7x3 | 1.400/phút | Nông Duy Tân |
+| 12.12 Trạm gửi nhiều món, 2 đường, chạm core 1 ô 5x6 **(mới)** | 1.280/phút | Nông Duy Tân |
 | 12.13 Đầu chống kẹt 3 đường, cho kho xa core 7x4 |  | Nông Duy Tân |
 | 12.14 Trạm ở core cho số 27.17 9x4 |  | Nông Duy Tân |
-| 12.15 Trạm gửi 3 đường, không vòm, không điện 8x6 | 3.200/phút | Nông Duy Tân |
-| 12.16 Trạm gửi nhanh có vòm, 3 băng chuyền 10x6 | 7.700/phút | Nông Duy Tân |
+| 12.15 Trạm gửi 3 đường, không vòm, chạm core 1 ô 8x7 **(mới)** | 3.260/phút | Nông Duy Tân |
+| 12.16 Trạm gửi nhanh có vòm, 3 đường, chạm core 1 ô 8x10 **(mới)** | 7.800/phút | Nông Duy Tân |
 | 12.17 Trạm nhận ở core, kho ở góc 6x4 | 3.600/phút | Nông Duy Tân |
 | 12.18 Trạm gửi dọc, rộng 3 ô 3x11 | 1.900/phút | Nông Duy Tân |
 | 12.19 Trạm gửi chân 2 ô ở góc 7x8 | 1.600/phút | Nông Duy Tân |
@@ -111,6 +111,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 12.23 Trạm gửi ghép góc core đã kín kho 11x10 |  | Nông Duy Tân |
 | 12.24 Trạm gửi chân 5 ô ở góc, đứng cách core 8x14 | 3.200/phút | Nông Duy Tân |
 | 12.25 Kho lớn, đơn vị bay chở hàng 6x4 |  | Nông Duy Tân |
+| 12.26 Đầu ra core 3 đường, áp mặt kho dính core 4x5 **(mới)** | 1.550/phút | Nông Duy Tân |
 
 ### 13 Bãi đáp
 

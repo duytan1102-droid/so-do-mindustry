@@ -1,5 +1,21 @@
 # Lịch sử cập nhật NDT
 
+### Mới trong bản 3.2.0
+
+**Trạm gửi chỉ chạm core 1 ô.** Mỗi trạm có một kho treo ở góc core; kho chạm core dùng chung hàng với core nên các ô dỡ quây quanh kho, không cần chạm core nữa.
+
+| Số | Ô chạm core, cũ | Mới | Hàng mỗi phút |
+|---|---|---|---|
+| 12.03 | 2 | 1 | 1.100 |
+| 12.04, 12.05 | 3 | 1 | 1.650 |
+| 12.12 | 7 | 1 | 1.280 |
+| 12.15 | 7 | 1 | 3.260 |
+| 12.16 | 8 | 1 | 7.800 |
+
+- **12.12, 12.15, 12.16 không cần quân bay** để đọc core nữa, và báo chữ đỏ khi kho chưa chạm core.
+- **12.26 (mới):** bản 12.04 cũ, áp vào mặt ngoài một kho dính core, dùng khi quanh core đã kín kho.
+- Số thứ tự và cách nối với số 12.10, 12.13 giữ nguyên.
+
 ### Mới trong bản 3.1.0
 
 - **Nhóm 80, Khu liên hợp nối sẵn:** đặt một lần là có cả chuỗi từ nguyên liệu tới bệ phóng, tự làm dầu trên cát, không cần sát core.

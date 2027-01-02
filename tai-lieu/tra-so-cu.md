@@ -39,19 +39,19 @@
 | Phóng 17 | 10.12 | Phóng 8 bệ có vòm, chỉ chạm core 5 ô 27x22 |
 | Phóng 17B | 10.13 | Phóng 8 bệ có vòm, chân 5 ô ở góc 27x22 |
 | Phóng 18 | 12.10 | Đầu chống kẹt băng chuyền, cho kho xa core 5x3 |
-| Phóng 18B | 12.12 | Trạm gửi nhiều món bằng băng chuyền 7x3 |
+| Phóng 18B | 12.12 | Trạm gửi nhiều món, 2 đường, chạm core 1 ô 5x6 |
 | Phóng 18C | 12.13 | Đầu chống kẹt 3 đường, cho kho xa core 7x4 |
-| Phóng 18D | 12.16 | Trạm gửi nhanh có vòm, 3 băng chuyền 10x6 |
+| Phóng 18D | 12.16 | Trạm gửi nhanh có vòm, 3 đường, chạm core 1 ô 8x10 |
 | Phóng 18E | 12.07 | Cửa kho tự đốt hàng dư, hàng từ mỏ tới 3x2 |
 | Phóng 18F | 12.06 | Cửa kho tự đốt hàng dư, 1 đường nhựa 2x2 |
 | Phóng 18G | 12.09 | Cửa kho tự đốt hàng dư, 3 đường nhựa 3x3 |
 | Phóng 18H | 12.08 | Cửa kho tự đốt hàng dư, 2 đường titan 3x2 |
-| Phóng 18I | 12.15 | Trạm gửi 3 đường, không vòm, không điện 8x6 |
-| Phóng 18J | 12.04 | Đầu ra core 3 đường, chỉ chọn món đủ hàng 4x5 |
-| Phóng 18K | 12.03 | Đầu ra core 2 đường, chỉ chọn món đủ hàng 3x5 |
+| Phóng 18I | 12.15 | Trạm gửi 3 đường, không vòm, chạm core 1 ô 8x7 |
+| Phóng 18J | 12.04 | Đầu ra core 3 đường, chỉ chạm core 1 ô 4x5 |
+| Phóng 18K | 12.03 | Đầu ra core 2 đường, chỉ chạm core 1 ô 3x5 |
 | Phóng 18L | 12.02 | Đầu ra core 1 đường, chỉ chọn món đủ hàng 2x5 |
 | Phóng 18M | 12.01 | Ô báo kho xa đầy, có chọn kênh 1x2 |
-| Phóng 18N | 12.05 | Đầu ra core 3 đường, nối thẳng kho 5x4 |
+| Phóng 18N | 12.05 | Đầu ra core 3 đường, nối thẳng kho, chạm core 1 ô 6x4 |
 | Phóng 19 | 11.02 | Phóng 4 bệ dùng dầu sẵn, hàng từ mỏ tới 13x15 |
 | Phóng 20 | 11.05 | Phóng 8 bệ dùng dầu sẵn, hàng từ mỏ tới 21x15 |
 | Phóng 21 | 11.08 | Phóng 16 bệ dùng dầu sẵn, hàng từ mỏ tới 21x27 |
