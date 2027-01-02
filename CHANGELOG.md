@@ -1,5 +1,12 @@
 # Lịch sử cập nhật NDT
 
+### Mới trong bản 3.3.1
+
+- **Sửa lỗi nặng của BẢO VỆ CORE ở 132 sơ đồ:** dàn nghỉ vì core đầy thành phẩm hoặc thiếu nguyên liệu, sau đó đủ điều kiện mà không chạy lại, dù bảng hiện "Đang chạy". Nguyên nhân: bộ xử lý tắt ô dỡ nhưng không bật lại. Nay hết lý do nghỉ là bật lại ngay.
+- **Chạy lại sớm hơn:** nghỉ khi thành phẩm đạt 97% sức chứa core, chạy lại khi tụt dưới 95% (trước là 90%).
+- 3 dàn sưu tầm 22.16, 41.03, 41.15 có mã gốc mắc lỗi cùng kiểu cũng đã sửa.
+- **Dàn đã xây:** xóa BỘ XỬ LÝ của bảng bảo vệ core rồi đặt bản mới đè khít lên, game chỉ xây lại phần thiếu.
+
 ### Mới trong bản 3.3.0
 
 - **Nốt các trạm còn lại, mỗi trạm chỉ chạm core 1 ô, tốc độ không giảm:** 12.14 (trước 9 ô), 12.18 (3), 12.19 (2), 12.22 (3), 12.24 (5). 12.14 không cần quân bay nữa.

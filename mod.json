@@ -3,7 +3,7 @@
   "displayName": "NDT",
   "author": "Nông Duy Tân và cộng đồng",
   "description": "404 sơ đồ Serpulo có hướng dẫn tiếng Việt, xếp theo nhóm: 10-13 phóng và hậu cần, 20-29 sản xuất và khai mỏ, 30 điện, 40-43 quân, 50 phòng thủ, 60 tiện ích, 70 core phóng, 80 khu liên hợp nối sẵn. Thẻ Sưu tầm là sơ đồ của cộng đồng, do Nông Duy Tân tuyển chọn và Việt hóa. Mod không đổi luật chơi.",
-  "version": "3.3.0",
+  "version": "3.3.1",
   "minGameVersion": "146",
   "hidden": true,
   "iosCompatible": true
