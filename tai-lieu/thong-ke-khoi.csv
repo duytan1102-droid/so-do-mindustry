@@ -2529,10 +2529,10 @@
 28.03,28.03 Khoan cát 2.300 mỗi phút 9x10,blast-drill,3
 28.03,28.03 Khoan cát 2.300 mỗi phút 9x10,laser-drill,1
 28.03,28.03 Khoan cát 2.300 mỗi phút 9x10,power-node,1
-28.04,"28.04 Khoan nổ 4 máy, tự lấy nước 10x11",titanium-conveyor,22
-28.04,"28.04 Khoan nổ 4 máy, tự lấy nước 10x11",blast-drill,4
-28.04,"28.04 Khoan nổ 4 máy, tự lấy nước 10x11",water-extractor,4
-28.04,"28.04 Khoan nổ 4 máy, tự lấy nước 10x11",power-node,1
+28.04,"28.04 Khoan nổ 4 máy, tự lấy nước 10x12",titanium-conveyor,24
+28.04,"28.04 Khoan nổ 4 máy, tự lấy nước 10x12",blast-drill,4
+28.04,"28.04 Khoan nổ 4 máy, tự lấy nước 10x12",water-extractor,4
+28.04,"28.04 Khoan nổ 4 máy, tự lấy nước 10x12",power-node-large,1
 28.05,28.05 Khoan cát 15 máy có vòm 19x18,phase-conveyor,30
 28.05,28.05 Khoan cát 15 máy có vòm 19x18,mechanical-pump,24
 28.05,28.05 Khoan cát 15 máy có vòm 19x18,battery,16
@@ -4454,6 +4454,78 @@
 70.12,"70.12 Shard: Mono, thủy tinh, 1 Salvo 11x12",kiln,1
 70.12,"70.12 Shard: Mono, thủy tinh, 1 Salvo 11x12",junction,1
 70.12,"70.12 Shard: Mono, thủy tinh, 1 Salvo 11x12",switch,1
+80.01,"80.01 Khối phóng 4 bệ, tự làm dầu trên cát 13x22",pulse-conduit,18
+80.01,"80.01 Khối phóng 4 bệ, tự làm dầu trên cát 13x22",water-extractor,8
+80.01,"80.01 Khối phóng 4 bệ, tự làm dầu trên cát 13x22",liquid-router,8
+80.01,"80.01 Khối phóng 4 bệ, tự làm dầu trên cát 13x22",unloader,7
+80.01,"80.01 Khối phóng 4 bệ, tự làm dầu trên cát 13x22",plated-conduit,6
+80.01,"80.01 Khối phóng 4 bệ, tự làm dầu trên cát 13x22",oil-extractor,4
+80.01,"80.01 Khối phóng 4 bệ, tự làm dầu trên cát 13x22",advanced-launch-pad,4
+80.01,"80.01 Khối phóng 4 bệ, tự làm dầu trên cát 13x22",power-node,3
+80.01,"80.01 Khối phóng 4 bệ, tự làm dầu trên cát 13x22",phase-conveyor,3
+80.01,"80.01 Khối phóng 4 bệ, tự làm dầu trên cát 13x22",laser-drill,2
+80.01,"80.01 Khối phóng 4 bệ, tự làm dầu trên cát 13x22",vault,2
+80.01,"80.01 Khối phóng 4 bệ, tự làm dầu trên cát 13x22",phase-conduit,2
+80.01,"80.01 Khối phóng 4 bệ, tự làm dầu trên cát 13x22",switch,2
+80.01,"80.01 Khối phóng 4 bệ, tự làm dầu trên cát 13x22",message,2
+80.01,"80.01 Khối phóng 4 bệ, tự làm dầu trên cát 13x22",overdrive-dome,1
+80.01,"80.01 Khối phóng 4 bệ, tự làm dầu trên cát 13x22",sorter,1
+80.01,"80.01 Khối phóng 4 bệ, tự làm dầu trên cát 13x22",power-node-large,1
+80.01,"80.01 Khối phóng 4 bệ, tự làm dầu trên cát 13x22",logic-processor,1
+80.01,"80.01 Khối phóng 4 bệ, tự làm dầu trên cát 13x22",micro-processor,1
+80.02,80.02 Khu khoan nổ và 4 bệ phóng 16x34,titanium-conveyor,24
+80.02,80.02 Khu khoan nổ và 4 bệ phóng 16x34,pulse-conduit,18
+80.02,80.02 Khu khoan nổ và 4 bệ phóng 16x34,water-extractor,12
+80.02,80.02 Khu khoan nổ và 4 bệ phóng 16x34,liquid-router,8
+80.02,80.02 Khu khoan nổ và 4 bệ phóng 16x34,unloader,7
+80.02,80.02 Khu khoan nổ và 4 bệ phóng 16x34,plated-conduit,6
+80.02,80.02 Khu khoan nổ và 4 bệ phóng 16x34,oil-extractor,4
+80.02,80.02 Khu khoan nổ và 4 bệ phóng 16x34,advanced-launch-pad,4
+80.02,80.02 Khu khoan nổ và 4 bệ phóng 16x34,blast-drill,4
+80.02,80.02 Khu khoan nổ và 4 bệ phóng 16x34,power-node,3
+80.02,80.02 Khu khoan nổ và 4 bệ phóng 16x34,phase-conveyor,3
+80.02,80.02 Khu khoan nổ và 4 bệ phóng 16x34,laser-drill,2
+80.02,80.02 Khu khoan nổ và 4 bệ phóng 16x34,vault,2
+80.02,80.02 Khu khoan nổ và 4 bệ phóng 16x34,phase-conduit,2
+80.02,80.02 Khu khoan nổ và 4 bệ phóng 16x34,switch,2
+80.02,80.02 Khu khoan nổ và 4 bệ phóng 16x34,message,2
+80.02,80.02 Khu khoan nổ và 4 bệ phóng 16x34,power-node-large,2
+80.02,80.02 Khu khoan nổ và 4 bệ phóng 16x34,overdrive-dome,1
+80.02,80.02 Khu khoan nổ và 4 bệ phóng 16x34,sorter,1
+80.02,80.02 Khu khoan nổ và 4 bệ phóng 16x34,logic-processor,1
+80.02,80.02 Khu khoan nổ và 4 bệ phóng 16x34,micro-processor,1
+80.03,80.03 Khu silicon trên cát và 4 bệ phóng 15x47,plastanium-conveyor,64
+80.03,80.03 Khu silicon trên cát và 4 bệ phóng 15x47,pulse-conduit,18
+80.03,80.03 Khu silicon trên cát và 4 bệ phóng 15x47,water-extractor,17
+80.03,80.03 Khu silicon trên cát và 4 bệ phóng 15x47,bridge-conveyor,16
+80.03,80.03 Khu silicon trên cát và 4 bệ phóng 15x47,unloader,13
+80.03,80.03 Khu silicon trên cát và 4 bệ phóng 15x47,oil-extractor,8
+80.03,80.03 Khu silicon trên cát và 4 bệ phóng 15x47,power-node,8
+80.03,80.03 Khu silicon trên cát và 4 bệ phóng 15x47,liquid-router,8
+80.03,80.03 Khu silicon trên cát và 4 bệ phóng 15x47,coal-centrifuge,7
+80.03,80.03 Khu silicon trên cát và 4 bệ phóng 15x47,plated-conduit,6
+80.03,80.03 Khu silicon trên cát và 4 bệ phóng 15x47,advanced-launch-pad,4
+80.03,80.03 Khu silicon trên cát và 4 bệ phóng 15x47,silicon-crucible,4
+80.03,80.03 Khu silicon trên cát và 4 bệ phóng 15x47,pyratite-mixer,4
+80.03,80.03 Khu silicon trên cát và 4 bệ phóng 15x47,underflow-gate,4
+80.03,80.03 Khu silicon trên cát và 4 bệ phóng 15x47,phase-conveyor,3
+80.03,80.03 Khu silicon trên cát và 4 bệ phóng 15x47,laser-drill,2
+80.03,80.03 Khu silicon trên cát và 4 bệ phóng 15x47,vault,2
+80.03,80.03 Khu silicon trên cát và 4 bệ phóng 15x47,phase-conduit,2
+80.03,80.03 Khu silicon trên cát và 4 bệ phóng 15x47,switch,2
+80.03,80.03 Khu silicon trên cát và 4 bệ phóng 15x47,message,2
+80.03,80.03 Khu silicon trên cát và 4 bệ phóng 15x47,pneumatic-drill,2
+80.03,80.03 Khu silicon trên cát và 4 bệ phóng 15x47,blast-drill,2
+80.03,80.03 Khu silicon trên cát và 4 bệ phóng 15x47,overflow-gate,2
+80.03,80.03 Khu silicon trên cát và 4 bệ phóng 15x47,bridge-conduit,2
+80.03,80.03 Khu silicon trên cát và 4 bệ phóng 15x47,overdrive-dome,1
+80.03,80.03 Khu silicon trên cát và 4 bệ phóng 15x47,sorter,1
+80.03,80.03 Khu silicon trên cát và 4 bệ phóng 15x47,power-node-large,1
+80.03,80.03 Khu silicon trên cát và 4 bệ phóng 15x47,logic-processor,1
+80.03,80.03 Khu silicon trên cát và 4 bệ phóng 15x47,micro-processor,1
+80.03,80.03 Khu silicon trên cát và 4 bệ phóng 15x47,overdrive-projector,1
+80.03,80.03 Khu silicon trên cát và 4 bệ phóng 15x47,router,1
+80.03,80.03 Khu silicon trên cát và 4 bệ phóng 15x47,conduit,1
 90.01,90.01 Ép dầu 144 mỗi giây 11x9,bridge-conduit,13
 90.01,90.01 Ép dầu 144 mỗi giây 11x9,spore-press,8
 90.01,90.01 Ép dầu 144 mỗi giây 11x9,pulse-conduit,8

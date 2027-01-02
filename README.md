@@ -1,6 +1,6 @@
 # NDT
 
-398 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 3.0.0.
+401 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 3.1.0.
 
 ## Cài và cập nhật
 
@@ -24,6 +24,7 @@ Mỗi sơ đồ có số dạng **nhóm.thứ tự**, ví dụ `20.05` là sơ �
 | 30 | Điện |
 | 40 đến 43 | Quân bộ, Quân bay, Hải quân, Quân cấp 3 đến 5 |
 | 50, 60, 70 | Phòng thủ, Tiện ích, Core phóng |
+| 80 | Khu liên hợp: mỏ hoặc nhà máy nối sẵn bệ phóng |
 | 90 | Bản thay thế khi chưa có sợi lượng tử |
 
 Quen số cũ thì tra ở [bảng số cũ sang số mới](tai-lieu/tra-so-cu.md). Cuối hướng dẫn của mỗi sơ đồ cũng ghi số cũ.
@@ -95,7 +96,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 12.08 Cửa kho tự đốt hàng dư, 2 đường titan 3x2 | 1.300/phút | Nông Duy Tân |
 | 12.09 Cửa kho tự đốt hàng dư, 3 đường nhựa 3x3 | 4.200/phút | Nông Duy Tân |
 | 12.10 Đầu chống kẹt băng chuyền, cho kho xa core 5x3 |  | Nông Duy Tân |
-| 12.11 Kho chia 9 món, 9 đầu ra 5x4 **(mới)** |  | Nông Duy Tân |
+| 12.11 Kho chia 9 món, 9 đầu ra 5x4 |  | Nông Duy Tân |
 | 12.12 Trạm gửi nhiều món bằng băng chuyền 7x3 | 1.400/phút | Nông Duy Tân |
 | 12.13 Đầu chống kẹt 3 đường, cho kho xa core 7x4 |  | Nông Duy Tân |
 | 12.14 Trạm ở core cho số 27.17 9x4 |  | Nông Duy Tân |
@@ -326,10 +327,10 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 
 | Sơ đồ | Công suất | Nguồn |
 |---|---|---|
-| 28.01 Khoan hơi 8 máy, không điện 5x8 **(mới)** | 210 đến 290/phút | Nông Duy Tân |
-| 28.02 Khoan laser 6 máy 7x10 **(mới)** | 400 đến 690/phút | Nông Duy Tân |
+| 28.01 Khoan hơi 8 máy, không điện 5x8 | 210 đến 290/phút | Nông Duy Tân |
+| 28.02 Khoan laser 6 máy 7x10 | 400 đến 690/phút | Nông Duy Tân |
 | 28.03 Khoan cát 2.300 mỗi phút 9x10 | 2.300/phút | Sưu tầm |
-| 28.04 Khoan nổ 4 máy, tự lấy nước 10x11 **(mới)** | 1.030 đến 1.330/phút | Nông Duy Tân |
+| 28.04 Khoan nổ 4 máy, tự lấy nước 10x12 | 1.030 đến 1.330/phút | Nông Duy Tân |
 | 28.05 Khoan cát 15 máy có vòm 19x18 | 7.600/phút | Sưu tầm |
 | 28.06 Cát lớn, xa core 9x13 | 2.160/phút | Sưu tầm |
 | 28.07 Quân đào titan, than, chì 7x2 | 2.300/phút | Nông Duy Tân |
@@ -341,7 +342,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 28.13 Than cực lớn trên cát đen, 4.000 mỗi phút 20x17 | 4.000/phút | Sưu tầm |
 | 28.14 Than nhỡ trên cát, xa core 13x14 | 1.980/phút | Sưu tầm |
 | 28.15 Than nhỡ trên cát, wireless 13x14 | 1.980/phút | Sưu tầm |
-| 28.16 Tách phế liệu 2 máy, dính core 5x3 **(mới)** | 208/phút | Nông Duy Tân |
+| 28.16 Tách phế liệu 2 máy, dính core 5x3 | 208/phút | Nông Duy Tân |
 | 28.17 Cát từ phế liệu dải mỏng 2x10 | 540/phút | Sưu tầm |
 | 28.18 Cát từ phế liệu 5x5 | 540/phút | Nông Duy Tân |
 | 28.19 Cát từ phế liệu 19 máy 8x10 | 3.600/phút | Sưu tầm |
@@ -387,7 +388,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 30.11 Ắc quy vi sai, quân chở hàng, đặt xa core 12x12 |  | Nông Duy Tân |
 | 30.12 Ắc quy vi sai 3.000 điện, quân chở hàng 16x12 | 3.000/giây | Nông Duy Tân |
 | 30.13 Điện, 8 vi sai, quân chở hàng, có tường 15x18 | 10.000/giây | Nông Duy Tân |
-| 30.14 Lò đốt 7 máy dính core 7x2 **(mới)** | 420/giây | Nông Duy Tân |
+| 30.14 Lò đốt 7 máy dính core 7x2 | 420/giây | Nông Duy Tân |
 | 30.15 Điện, 10 máy hơi nước tự túc 12x12 | 4.950/giây | Sưu tầm |
 | 30.16 Điện, 40 máy hơi nước tự túc 25x24 | 13.200/giây | Sưu tầm |
 | 30.17 Ruộng bào tử phát điện, rất nhỏ 5x13 | 2.200/giây | Sưu tầm |
@@ -396,7 +397,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 30.20 Ruộng bào tử phát điện, siêu lớn 20x13 | 13.100/giây | Sưu tầm |
 | 30.21 Ruộng bào tử phát điện, lớn 12x23 | 8.400/giây | Sưu tầm |
 | 30.22 Chống nổ cho lò thori 3x2 |  | Nông Duy Tân |
-| 30.23 Điện, 2 lò thori, tự chống nổ 8x5 **(mới)** | 1.800/giây | Nông Duy Tân |
+| 30.23 Điện, 2 lò thori, tự chống nổ 8x5 | 1.800/giây | Nông Duy Tân |
 | 30.24 Điện, 1 lò có vòm, bản gọn, có hòa lưới 14x11 | 14.000/giây | Nông Duy Tân |
 | 30.25 Điện, 1 lò có vòm, dính core, có hòa lưới 14x16 | 14.000/giây | Nông Duy Tân |
 | 30.26 Điện, 3 lò có vòm, bản gọn, có hòa lưới 18x15 | 44.000/giây | Nông Duy Tân |
@@ -408,7 +409,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 30.32 Điện, 10 lò có vòm, bản gọn, có hòa lưới 26x24 | 145.000/giây | Nông Duy Tân |
 | 30.33 Điện, 15 lò có vòm, bảng ngoài, có hòa lưới 36x26 | 220.000/giây | Nông Duy Tân |
 | 30.34 Bộ hòa lưới 1 dàn, có công tắc 7x8 |  | Nông Duy Tân |
-| 30.35 Khối 8 pin lớn 9x9 **(mới)** |  | Nông Duy Tân |
+| 30.35 Khối 8 pin lớn 9x9 |  | Nông Duy Tân |
 | 30.36 Bộ hòa lưới 3 nguồn, có công tắc 7x16 | 670.000/giây | Nông Duy Tân |
 
 ### 40 Quân bộ
@@ -497,10 +498,10 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 50.19 4 Cyclone có vòm, quân bay tiếp đạn 7x9 |  | Sưu tầm |
 | 50.20 5 Swarmer, 1 Tsunami, quân bay tiếp đạn 7x10 |  | Sưu tầm |
 | 50.21 11 Swarmer, 2 Tsunami, quân bay tiếp đạn 8x15 |  | Sưu tầm |
-| 50.22 Tường titan 12 ô, tự vá 12x3 **(mới)** |  | Nông Duy Tân |
-| 50.23 4 Lancer có tường, không cần đạn 9x4 **(mới)** |  | Nông Duy Tân |
-| 50.24 Tường thori 2 lớp, tự vá 12x6 **(mới)** |  | Nông Duy Tân |
-| 50.25 Tường 3 lớp có khiên, cuối game 12x9 **(mới)** |  | Nông Duy Tân |
+| 50.22 Tường titan 12 ô, tự vá 12x3 |  | Nông Duy Tân |
+| 50.23 4 Lancer có tường, không cần đạn 9x4 |  | Nông Duy Tân |
+| 50.24 Tường thori 2 lớp, tự vá 12x6 |  | Nông Duy Tân |
+| 50.25 Tường 3 lớp có khiên, cuối game 12x9 |  | Nông Duy Tân |
 
 ### 60 Tiện ích
 
@@ -512,7 +513,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 60.04 Lá chắn tự bật khi có địch 4x3 |  | Nông Duy Tân |
 | 60.05 Vòm tăng tốc dính core 3x6 |  | Nông Duy Tân |
 | 60.06 Trạm sửa quân 4 pháo sửa 5x5 |  | Sưu tầm |
-| 60.07 Lò tái chế quân và công trình 6x5 **(mới)** |  | Nông Duy Tân |
+| 60.07 Lò tái chế quân và công trình 6x5 |  | Nông Duy Tân |
 | 60.08 Bảng điện của lưới 6x7 |  | Sưu tầm |
 | 60.09 Bảng theo dõi core 10x17 |  | Sưu tầm |
 | 60.10 Mạng Poly về core 3x2 |  | Sưu tầm |
@@ -535,6 +536,14 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 70.10 Foundation: Mono và Poly 7x11 |  | Sưu tầm |
 | 70.11 Foundation: đủ quân cấp 1, 2 14x14 |  | Sưu tầm |
 | 70.12 Shard: Mono, thủy tinh, 1 Salvo 11x12 |  | Sưu tầm |
+
+### 80 Khu liên hợp nối sẵn
+
+| Sơ đồ | Công suất | Nguồn |
+|---|---|---|
+| 80.01 Khối phóng 4 bệ, tự làm dầu trên cát 13x22 **(mới)** | 2.000/phút | Nông Duy Tân |
+| 80.02 Khu khoan nổ và 4 bệ phóng 16x34 **(mới)** | 2.000/phút | Nông Duy Tân |
+| 80.03 Khu silicon trên cát và 4 bệ phóng 15x47 **(mới)** | 2.000/phút | Nông Duy Tân |
 
 ### 90 Bản không cần sợi lượng tử
 

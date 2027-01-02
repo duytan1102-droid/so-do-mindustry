@@ -20,10 +20,10 @@ Cấp tính theo diện tích: Compact tới 100 ô, Industrial tới 400 ô, Me
 | 14 | 10.14 | Phóng 16 bệ dùng dầu sẵn 21x24 | Phóng dính core | Mega Factory | Giữ nguyên | 21x24 | 7.200/phút | 135 | Thường | Phóng 10 |
 | 15 | 10.15 | Phóng 16 bệ có vòm, 1 kho chạm core 29x23 | Phóng dính core | Mega Factory | Đã sửa ở 2.71 đến 2.73 | 29x23 | 7.000/phút | 109 | Thường | Phóng 8 |
 | 16 | 11.01 | Phóng 4 bệ có vòm 11x12 | Phóng xa core | Industrial | Đã sửa ở 2.71 đến 2.73 | 11x12 | 1.900/phút | 29 | Thường | Phóng 15 |
-| 17 | 11.02 | Phóng 4 bệ dùng dầu sẵn, hàng từ mỏ tới 13x15 | Phóng xa core | Industrial | Giữ nguyên | 13x15 | 2.000/phút | 48 | Thường | Phóng 19 |
+| 17 | 11.02 | Phóng 4 bệ dùng dầu sẵn, hàng từ mỏ tới 13x15 | Phóng xa core | Industrial | Đã sửa ở 3.1 | 13x15 | 2.000/phút | 48 | Thường | Phóng 19 |
 | 18 | 11.03 | Phóng 4 bệ dùng dầu sẵn, hàng từ core 14x16 | Phóng xa core | Industrial | Giữ nguyên | 14x16 | 2.000/phút | 62 | Thường | Phóng 22 |
 | 19 | 11.04 | Trạm trung chuyển 6 bệ 16x10 | Phóng xa core | Industrial | Giữ nguyên | 16x10 |  | 32 | Thường | Phóng 6 |
-| 20 | 11.05 | Phóng 8 bệ dùng dầu sẵn, hàng từ mỏ tới 21x15 | Phóng xa core | Industrial | Giữ nguyên | 21x15 | 3.600/phút | 74 | Thường | Phóng 20 |
+| 20 | 11.05 | Phóng 8 bệ dùng dầu sẵn, hàng từ mỏ tới 21x15 | Phóng xa core | Industrial | Đã sửa ở 3.1 | 21x15 | 3.600/phút | 74 | Thường | Phóng 20 |
 | 21 | 11.06 | Phóng 8 bệ dùng dầu sẵn, hàng từ core 21x16 | Phóng xa core | Industrial | Giữ nguyên | 21x16 | 3.600/phút | 88 | Thường | Phóng 23 |
 | 22 | 11.07 | Phóng 8 bệ có vòm 27x15 | Phóng xa core | Mega Factory | Giữ nguyên | 27x15 | 3.900/phút | 64 | Thường | Phóng 14 |
 | 23 | 11.08 | Phóng 16 bệ dùng dầu sẵn, hàng từ mỏ tới 21x27 | Phóng xa core | Mega Factory | Giữ nguyên | 21x27 | 7.200/phút | 144 | Thường | Phóng 21 |
@@ -39,7 +39,7 @@ Cấp tính theo diện tích: Compact tới 100 ô, Industrial tới 400 ô, Me
 | 33 | 12.08 | Cửa kho tự đốt hàng dư, 2 đường titan 3x2 | Trạm gửi và kho | Compact | Giữ nguyên | 3x2 | 1.300/phút | 6 | Thường | Phóng 18H |
 | 34 | 12.09 | Cửa kho tự đốt hàng dư, 3 đường nhựa 3x3 | Trạm gửi và kho | Compact | Giữ nguyên | 3x3 | 4.200/phút | 9 | Thường | Phóng 18G |
 | 35 | 12.10 | Đầu chống kẹt băng chuyền, cho kho xa core 5x3 | Trạm gửi và kho | Compact | Giữ nguyên | 5x3 |  | 11 | Thường | Phóng 18 |
-| 36 | 12.11 | Kho chia 9 món, 9 đầu ra 5x4 | Trạm gửi và kho | Compact | Mới | 5x4 |  | 11 | Thường | mới |
+| 36 | 12.11 | Kho chia 9 món, 9 đầu ra 5x4 | Trạm gửi và kho | Compact | Mới ở 3.0 | 5x4 |  | 11 | Thường | mới |
 | 37 | 12.12 | Trạm gửi nhiều món bằng băng chuyền 7x3 | Trạm gửi và kho | Compact | Giữ nguyên | 7x3 | 1.400/phút | 20 | Thường | Phóng 18B |
 | 38 | 12.13 | Đầu chống kẹt 3 đường, cho kho xa core 7x4 | Trạm gửi và kho | Compact | Giữ nguyên | 7x4 |  | 23 | Thường | Phóng 18C |
 | 39 | 12.14 | Trạm ở core cho số 27.17 9x4 | Trạm gửi và kho | Compact | Giữ nguyên | 9x4 |  | 33 | Thường | sản xuất 151B |
@@ -220,10 +220,10 @@ Cấp tính theo diện tích: Compact tới 100 ô, Industrial tới 400 ô, Me
 | 214 | 27.17 | Chất nổ lớn trên cát, xa core, băng chuyền 29x16 | Chất nổ | Mega Factory | Giữ nguyên | 29x16 | 890/phút | 162 | Thường | sản xuất 151 |
 | 215 | 27.18 | Chất nổ nhỡ trên cát, wireless 15x16 | Chất nổ | Industrial | Giữ nguyên | 15x16 | 260/phút | 66 | Thường | sản xuất 96W |
 | 216 | 27.19 | Chất nổ lớn trên cát, wireless 27x16 | Chất nổ | Mega Factory | Giữ nguyên | 27x16 | 480/phút | 129 | Thường | sản xuất 100W |
-| 217 | 28.01 | Khoan hơi 8 máy, không điện 5x8 | Khoan, cát, than, phế liệu | Compact | Mới | 5x8 | 210 đến 290/phút | 16 | Thường | mới |
-| 218 | 28.02 | Khoan laser 6 máy 7x10 | Khoan, cát, than, phế liệu | Compact | Mới | 7x10 | 400 đến 690/phút | 17 | Cao | mới |
+| 217 | 28.01 | Khoan hơi 8 máy, không điện 5x8 | Khoan, cát, than, phế liệu | Compact | Mới ở 3.0 | 5x8 | 210 đến 290/phút | 16 | Thường | mới |
+| 218 | 28.02 | Khoan laser 6 máy 7x10 | Khoan, cát, than, phế liệu | Compact | Mới ở 3.0 | 7x10 | 400 đến 690/phút | 17 | Cao | mới |
 | 219 | 28.03 | Khoan cát 2.300 mỗi phút 9x10 | Khoan, cát, than, phế liệu | Compact | Giữ nguyên | 9x10 | 2.300/phút | 25 | Cao | sản xuất 70 |
-| 220 | 28.04 | Khoan nổ 4 máy, tự lấy nước 10x11 | Khoan, cát, than, phế liệu | Industrial | Mới | 10x11 | 1.030 đến 1.330/phút | 31 | Thường | mới |
+| 220 | 28.04 | Khoan nổ 4 máy, tự lấy nước 10x12 | Khoan, cát, than, phế liệu | Industrial | Mới ở 3.0 | 10x12 | 1.030 đến 1.330/phút | 33 | Thường | mới |
 | 221 | 28.05 | Khoan cát 15 máy có vòm 19x18 | Khoan, cát, than, phế liệu | Industrial | Giữ nguyên | 19x18 | 7.600/phút | 102 | Cao | sản xuất 69 |
 | 222 | 28.06 | Cát lớn, xa core 9x13 | Khoan, cát, than, phế liệu | Industrial | Giữ nguyên | 9x13 | 2.160/phút | 28 | Thường | sản xuất 98 |
 | 223 | 28.07 | Quân đào titan, than, chì 7x2 | Khoan, cát, than, phế liệu | Compact | Giữ nguyên | 7x2 | 2.300/phút | 13 | Thường | Phụ 7 |
@@ -235,7 +235,7 @@ Cấp tính theo diện tích: Compact tới 100 ô, Industrial tới 400 ô, Me
 | 229 | 28.13 | Than cực lớn trên cát đen, 4.000 mỗi phút 20x17 | Khoan, cát, than, phế liệu | Industrial | Giữ nguyên | 20x17 | 4.000/phút | 112 | Thường | sản xuất 66 |
 | 230 | 28.14 | Than nhỡ trên cát, xa core 13x14 | Khoan, cát, than, phế liệu | Industrial | Giữ nguyên | 13x14 | 1.980/phút | 50 | Thường | sản xuất 92 |
 | 231 | 28.15 | Than nhỡ trên cát, wireless 13x14 | Khoan, cát, than, phế liệu | Industrial | Giữ nguyên | 13x14 | 1.980/phút | 52 | Thường | sản xuất 92W |
-| 232 | 28.16 | Tách phế liệu 2 máy, dính core 5x3 | Khoan, cát, than, phế liệu | Compact | Mới | 5x3 | 208/phút | 5 | Thường | mới |
+| 232 | 28.16 | Tách phế liệu 2 máy, dính core 5x3 | Khoan, cát, than, phế liệu | Compact | Mới ở 3.0 | 5x3 | 208/phút | 5 | Thường | mới |
 | 233 | 28.17 | Cát từ phế liệu dải mỏng 2x10 | Khoan, cát, than, phế liệu | Compact | Giữ nguyên | 2x10 | 540/phút | 20 | Thường | sản xuất 84 |
 | 234 | 28.18 | Cát từ phế liệu 5x5 | Khoan, cát, than, phế liệu | Compact | Giữ nguyên | 5x5 | 540/phút | 15 | Thường | sản xuất 08 |
 | 235 | 28.19 | Cát từ phế liệu 19 máy 8x10 | Khoan, cát, than, phế liệu | Compact | Giữ nguyên | 8x10 | 3.600/phút | 73 | Thường | sản xuất 41 |
@@ -271,7 +271,7 @@ Cấp tính theo diện tích: Compact tới 100 ô, Industrial tới 400 ô, Me
 | 265 | 30.11 | Ắc quy vi sai, quân chở hàng, đặt xa core 12x12 | Điện | Industrial | Giữ nguyên | 12x12 |  | 81 | Thường | Điện 20 |
 | 266 | 30.12 | Ắc quy vi sai 3.000 điện, quân chở hàng 16x12 | Điện | Industrial | Giữ nguyên | 16x12 | 3.000/giây | 112 | Thường | Điện 22 |
 | 267 | 30.13 | Điện, 8 vi sai, quân chở hàng, có tường 15x18 | Điện | Industrial | Giữ nguyên | 15x18 | 10.000/giây | 138 | Thường | Điện 11 |
-| 268 | 30.14 | Lò đốt 7 máy dính core 7x2 | Điện | Compact | Mới | 7x2 | 420/giây | 11 | Thường | mới |
+| 268 | 30.14 | Lò đốt 7 máy dính core 7x2 | Điện | Compact | Mới ở 3.0 | 7x2 | 420/giây | 11 | Thường | mới |
 | 269 | 30.15 | Điện, 10 máy hơi nước tự túc 12x12 | Điện | Industrial | Giữ nguyên | 12x12 | 4.950/giây | 36 | Thường | Điện 14 |
 | 270 | 30.16 | Điện, 40 máy hơi nước tự túc 25x24 | Điện | Mega Factory | Giữ nguyên | 25x24 | 13.200/giây | 153 | Thường | Điện 15 |
 | 271 | 30.17 | Ruộng bào tử phát điện, rất nhỏ 5x13 | Điện | Compact | Giữ nguyên | 5x13 | 2.200/giây | 27 | Thường | Điện 33 |
@@ -280,7 +280,7 @@ Cấp tính theo diện tích: Compact tới 100 ô, Industrial tới 400 ô, Me
 | 274 | 30.20 | Ruộng bào tử phát điện, siêu lớn 20x13 | Điện | Industrial | Giữ nguyên | 20x13 | 13.100/giây | 102 | Thường | Điện 37 |
 | 275 | 30.21 | Ruộng bào tử phát điện, lớn 12x23 | Điện | Industrial | Giữ nguyên | 12x23 | 8.400/giây | 94 | Thường | Điện 36 |
 | 276 | 30.22 | Chống nổ cho lò thori 3x2 | Điện | Compact | Giữ nguyên | 3x2 |  | 3 | Thường | Điện 5 |
-| 277 | 30.23 | Điện, 2 lò thori, tự chống nổ 8x5 | Điện | Compact | Mới | 8x5 | 1.800/giây | 11 | Thường | mới |
+| 277 | 30.23 | Điện, 2 lò thori, tự chống nổ 8x5 | Điện | Compact | Mới ở 3.0 | 8x5 | 1.800/giây | 11 | Thường | mới |
 | 278 | 30.24 | Điện, 1 lò có vòm, bản gọn, có hòa lưới 14x11 | Điện | Industrial | Giữ nguyên | 14x11 | 14.000/giây | 73 | Thường | Điện 29 |
 | 279 | 30.25 | Điện, 1 lò có vòm, dính core, có hòa lưới 14x16 | Điện | Industrial | Giữ nguyên | 14x16 | 14.000/giây | 91 | Thường | Điện 31 |
 | 280 | 30.26 | Điện, 3 lò có vòm, bản gọn, có hòa lưới 18x15 | Điện | Industrial | Giữ nguyên | 18x15 | 44.000/giây | 135 | Thường | Điện 28 |
@@ -292,7 +292,7 @@ Cấp tính theo diện tích: Compact tới 100 ô, Industrial tới 400 ô, Me
 | 286 | 30.32 | Điện, 10 lò có vòm, bản gọn, có hòa lưới 26x24 | Điện | Mega Factory | Giữ nguyên | 26x24 | 145.000/giây | 235 | Thường | Điện 27 |
 | 287 | 30.33 | Điện, 15 lò có vòm, bảng ngoài, có hòa lưới 36x26 | Điện | Mega Factory | Giữ nguyên | 36x26 | 220.000/giây | 379 | Thường | Điện 26 |
 | 288 | 30.34 | Bộ hòa lưới 1 dàn, có công tắc 7x8 | Điện | Compact | Giữ nguyên | 7x8 |  | 16 | Thường | Điện 25 |
-| 289 | 30.35 | Khối 8 pin lớn 9x9 | Điện | Compact | Mới | 9x9 |  | 10 | Thường | mới |
+| 289 | 30.35 | Khối 8 pin lớn 9x9 | Điện | Compact | Mới ở 3.0 | 9x9 |  | 10 | Thường | mới |
 | 290 | 30.36 | Bộ hòa lưới 3 nguồn, có công tắc 7x16 | Điện | Industrial | Giữ nguyên | 7x16 | 670.000/giây | 32 | Thường | Điện 24 |
 | 291 | 40.01 | Dagger trên cát đen, 6 xưởng 10x14 | Quân bộ | Industrial | Giữ nguyên | 10x14 |  | 36 | Thường | quân 17 |
 | 292 | 40.02 | Dagger trên cát đen, 6 xưởng, kho ở góc 13x14 | Quân bộ | Industrial | Giữ nguyên | 13x14 |  | 37 | Thường | quân 17B |
@@ -356,17 +356,17 @@ Cấp tính theo diện tích: Compact tới 100 ô, Industrial tới 400 ô, Me
 | 350 | 50.19 | 4 Cyclone có vòm, quân bay tiếp đạn 7x9 | Phòng thủ | Compact | Giữ nguyên | 7x9 |  | 16 | Thường | Thủ 18 |
 | 351 | 50.20 | 5 Swarmer, 1 Tsunami, quân bay tiếp đạn 7x10 | Phòng thủ | Compact | Giữ nguyên | 7x10 |  | 29 | Thường | Thủ 19 |
 | 352 | 50.21 | 11 Swarmer, 2 Tsunami, quân bay tiếp đạn 8x15 | Phòng thủ | Industrial | Giữ nguyên | 8x15 |  | 50 | Thường | Thủ 20 |
-| 353 | 50.22 | Tường titan 12 ô, tự vá 12x3 | Phòng thủ | Compact | Mới | 12x3 |  | 10 | Thường | mới |
-| 354 | 50.23 | 4 Lancer có tường, không cần đạn 9x4 | Phòng thủ | Compact | Mới | 9x4 |  | 12 | Thường | mới |
-| 355 | 50.24 | Tường thori 2 lớp, tự vá 12x6 | Phòng thủ | Compact | Mới | 12x6 |  | 15 | Cao | mới |
-| 356 | 50.25 | Tường 3 lớp có khiên, cuối game 12x9 | Phòng thủ | Industrial | Mới | 12x9 |  | 22 | Thường | mới |
+| 353 | 50.22 | Tường titan 12 ô, tự vá 12x3 | Phòng thủ | Compact | Mới ở 3.0 | 12x3 |  | 10 | Thường | mới |
+| 354 | 50.23 | 4 Lancer có tường, không cần đạn 9x4 | Phòng thủ | Compact | Mới ở 3.0 | 9x4 |  | 12 | Thường | mới |
+| 355 | 50.24 | Tường thori 2 lớp, tự vá 12x6 | Phòng thủ | Compact | Mới ở 3.0 | 12x6 |  | 15 | Cao | mới |
+| 356 | 50.25 | Tường 3 lớp có khiên, cuối game 12x9 | Phòng thủ | Industrial | Mới ở 3.0 | 12x9 |  | 22 | Thường | mới |
 | 357 | 60.01 | Gỡ khóa và đếm quân chở hàng 2x2 | Tiện ích | Compact | Giữ nguyên | 2x2 |  | 4 | Thường | Tiện ích 5 |
 | 358 | 60.02 | Bộ canh cho lá chắn có sẵn 2x2 | Tiện ích | Compact | Giữ nguyên | 2x2 |  | 4 | Thường | Tiện ích 9 |
 | 359 | 60.03 | Một bộ xử lý nuôi cả cụm máy 3x2 | Tiện ích | Compact | Giữ nguyên | 3x2 |  | 2 | Thường | Tiện ích 4 |
 | 360 | 60.04 | Lá chắn tự bật khi có địch 4x3 | Tiện ích | Compact | Giữ nguyên | 4x3 |  | 4 | Thường | Tiện ích 8 |
 | 361 | 60.05 | Vòm tăng tốc dính core 3x6 | Tiện ích | Compact | Giữ nguyên | 3x6 |  | 5 | Thường | Phụ 5 |
 | 362 | 60.06 | Trạm sửa quân 4 pháo sửa 5x5 | Tiện ích | Compact | Giữ nguyên | 5x5 |  | 6 | Thường | Tiện ích 10 |
-| 363 | 60.07 | Lò tái chế quân và công trình 6x5 | Tiện ích | Compact | Mới | 6x5 |  | 2 | Thường | mới |
+| 363 | 60.07 | Lò tái chế quân và công trình 6x5 | Tiện ích | Compact | Mới ở 3.0 | 6x5 |  | 2 | Thường | mới |
 | 364 | 60.08 | Bảng điện của lưới 6x7 | Tiện ích | Compact | Giữ nguyên | 6x7 |  | 4 | Thường | Tiện ích 6 |
 | 365 | 60.09 | Bảng theo dõi core 10x17 | Tiện ích | Industrial | Giữ nguyên | 10x17 |  | 71 | Thường | Tiện ích 3 |
 | 366 | 60.10 | Mạng Poly về core 3x2 | Tiện ích | Compact | Giữ nguyên | 3x2 |  | 3 | Thường | Tiện ích 2 |
@@ -384,21 +384,24 @@ Cấp tính theo diện tích: Compact tới 100 ô, Industrial tới 400 ô, Me
 | 378 | 70.10 | Foundation: Mono và Poly 7x11 | Core phóng | Compact | Giữ nguyên | 7x11 |  | 20 | Thường | core phóng 10 |
 | 379 | 70.11 | Foundation: đủ quân cấp 1, 2 14x14 | Core phóng | Industrial | Giữ nguyên | 14x14 |  | 74 | Thường | core phóng 09 |
 | 380 | 70.12 | Shard: Mono, thủy tinh, 1 Salvo 11x12 | Core phóng | Industrial | Giữ nguyên | 11x12 |  | 70 | Thường | core phóng 12 |
-| 381 | 90.01 | Ép dầu 144 mỗi giây 11x9 | Bản không cần sợi lượng tử | Compact | Giữ nguyên | 11x9 | 430/giây | 43 | Thường | Phụ 3 cầu thường |
-| 382 | 90.02 | Sợi lượng tử 9 máy 11x11 | Bản không cần sợi lượng tử | Industrial | Giữ nguyên | 11x11 | 590/phút | 60 | Thường | sản xuất 24 cầu thường |
-| 383 | 90.03 | Đáp 4 bãi tự gọi hàng, kho ở góc 11x13 | Bản không cần sợi lượng tử | Industrial | Giữ nguyên | 11x13 |  | 47 | Thường | Đáp 1 cầu thường |
-| 384 | 90.04 | Đáp 4 bãi tự gọi hàng, kho nhô ra 11x14 | Bản không cần sợi lượng tử | Industrial | Giữ nguyên | 11x14 |  | 42 | Thường | Đáp 2 cầu thường |
-| 385 | 90.05 | Chất làm lạnh 250 mỗi giây 9x18 | Bản không cần sợi lượng tử | Industrial | Giữ nguyên | 9x18 | 250/giây | 101 | Thường | Phụ 4 cầu thường |
-| 386 | 90.06 | Phóng 4 bệ dùng dầu sẵn 14x12 | Bản không cần sợi lượng tử | Industrial | Giữ nguyên | 14x12 | 2.000/phút | 48 | Thường | Phóng 11 cầu thường |
-| 387 | 90.07 | Phóng 4 bệ không vòm 13x13 | Bản không cần sợi lượng tử | Industrial | Đã sửa ở 2.71 đến 2.73 | 13x13 |  | 36 | Thường | Phóng 3 cầu thường |
-| 388 | 90.08 | Phóng 4 bệ có vòm, kho ở góc 13x15 | Bản không cần sợi lượng tử | Industrial | Đã sửa ở 2.71 đến 2.73 | 13x15 | 2.000/phút | 52 | Thường | Phóng 2 cầu thường |
-| 389 | 90.09 | Atrax kèm silicon 13x18 | Bản không cần sợi lượng tử | Industrial | Giữ nguyên | 13x18 | 650/phút | 80 | Thường | quân 09 cầu thường |
-| 390 | 90.10 | Điện, 8 máy phát vi sai dính core 12x21 | Bản không cần sợi lượng tử | Industrial | Giữ nguyên | 12x21 | 190/phút | 83 | Thường | Điện 1 cầu thường |
-| 391 | 90.11 | Nucleus: Poly, Mega, 3 Swarmer có khiên 16x16 | Bản không cần sợi lượng tử | Industrial | Giữ nguyên | 16x16 |  | 72 | Thường | core phóng 07 cầu thường |
-| 392 | 90.12 | Phóng 8 bệ dùng dầu sẵn 23x12 | Bản không cần sợi lượng tử | Industrial | Giữ nguyên | 23x12 | 3.600/phút | 83 | Thường | Phóng 9 cầu thường |
-| 393 | 90.13 | Silicon lớn trên cát đen 13x22 | Bản không cần sợi lượng tử | Industrial | Giữ nguyên | 13x22 |  | 106 | Thường | sản xuất 44 cầu thường |
-| 394 | 90.14 | Phóng 8 bệ có vòm, 1 kho chạm core 27x12 | Bản không cần sợi lượng tử | Industrial | Đã sửa ở 2.71 đến 2.73 | 27x12 | 3.400/phút | 54 | Thường | Phóng 7 cầu thường |
-| 395 | 90.15 | T5 bộ binh trọn bộ 27x22 | Bản không cần sợi lượng tử | Mega Factory | Giữ nguyên | 27x22 | 600/giây | 141 | Thường | Lính 1 cầu thường |
-| 396 | 90.16 | T5 máy bay trọn bộ 27x22 | Bản không cần sợi lượng tử | Mega Factory | Giữ nguyên | 27x22 | 600/giây | 141 | Thường | Lính 2 cầu thường |
-| 397 | 90.17 | Phóng 16 bệ có vòm, 1 kho chạm core 29x23 | Bản không cần sợi lượng tử | Mega Factory | Đã sửa ở 2.71 đến 2.73 | 29x23 | 7.000/phút | 114 | Thường | Phóng 8 cầu thường |
-| 398 | 90.18 | Điện, 8 vi sai, quân chở hàng, có tường 15x18 | Bản không cần sợi lượng tử | Industrial | Giữ nguyên | 15x18 | 10.000/giây | 140 | Thường | Điện 11 cầu thường |
+| 381 | 80.01 | Khối phóng 4 bệ, tự làm dầu trên cát 13x22 | Khu liên hợp nối sẵn | Industrial | Mới ở 3.1 | 13x22 | 2.000/phút | 76 | Cao | mới |
+| 382 | 80.02 | Khu khoan nổ và 4 bệ phóng 16x34 | Khu liên hợp nối sẵn | Mega Factory | Mới ở 3.1 | 16x34 | 2.000/phút | 109 | Thường | mới |
+| 383 | 80.03 | Khu silicon trên cát và 4 bệ phóng 15x47 | Khu liên hợp nối sẵn | Mega Factory | Mới ở 3.1 | 15x47 | 2.000/phút | 210 | Thường | mới |
+| 384 | 90.01 | Ép dầu 144 mỗi giây 11x9 | Bản không cần sợi lượng tử | Compact | Giữ nguyên | 11x9 | 430/giây | 43 | Thường | Phụ 3 cầu thường |
+| 385 | 90.02 | Sợi lượng tử 9 máy 11x11 | Bản không cần sợi lượng tử | Industrial | Giữ nguyên | 11x11 | 590/phút | 60 | Thường | sản xuất 24 cầu thường |
+| 386 | 90.03 | Đáp 4 bãi tự gọi hàng, kho ở góc 11x13 | Bản không cần sợi lượng tử | Industrial | Giữ nguyên | 11x13 |  | 47 | Thường | Đáp 1 cầu thường |
+| 387 | 90.04 | Đáp 4 bãi tự gọi hàng, kho nhô ra 11x14 | Bản không cần sợi lượng tử | Industrial | Giữ nguyên | 11x14 |  | 42 | Thường | Đáp 2 cầu thường |
+| 388 | 90.05 | Chất làm lạnh 250 mỗi giây 9x18 | Bản không cần sợi lượng tử | Industrial | Giữ nguyên | 9x18 | 250/giây | 101 | Thường | Phụ 4 cầu thường |
+| 389 | 90.06 | Phóng 4 bệ dùng dầu sẵn 14x12 | Bản không cần sợi lượng tử | Industrial | Giữ nguyên | 14x12 | 2.000/phút | 48 | Thường | Phóng 11 cầu thường |
+| 390 | 90.07 | Phóng 4 bệ không vòm 13x13 | Bản không cần sợi lượng tử | Industrial | Đã sửa ở 2.71 đến 2.73 | 13x13 |  | 36 | Thường | Phóng 3 cầu thường |
+| 391 | 90.08 | Phóng 4 bệ có vòm, kho ở góc 13x15 | Bản không cần sợi lượng tử | Industrial | Đã sửa ở 2.71 đến 2.73 | 13x15 | 2.000/phút | 52 | Thường | Phóng 2 cầu thường |
+| 392 | 90.09 | Atrax kèm silicon 13x18 | Bản không cần sợi lượng tử | Industrial | Giữ nguyên | 13x18 | 650/phút | 80 | Thường | quân 09 cầu thường |
+| 393 | 90.10 | Điện, 8 máy phát vi sai dính core 12x21 | Bản không cần sợi lượng tử | Industrial | Giữ nguyên | 12x21 | 190/phút | 83 | Thường | Điện 1 cầu thường |
+| 394 | 90.11 | Nucleus: Poly, Mega, 3 Swarmer có khiên 16x16 | Bản không cần sợi lượng tử | Industrial | Giữ nguyên | 16x16 |  | 72 | Thường | core phóng 07 cầu thường |
+| 395 | 90.12 | Phóng 8 bệ dùng dầu sẵn 23x12 | Bản không cần sợi lượng tử | Industrial | Giữ nguyên | 23x12 | 3.600/phút | 83 | Thường | Phóng 9 cầu thường |
+| 396 | 90.13 | Silicon lớn trên cát đen 13x22 | Bản không cần sợi lượng tử | Industrial | Giữ nguyên | 13x22 |  | 106 | Thường | sản xuất 44 cầu thường |
+| 397 | 90.14 | Phóng 8 bệ có vòm, 1 kho chạm core 27x12 | Bản không cần sợi lượng tử | Industrial | Đã sửa ở 2.71 đến 2.73 | 27x12 | 3.400/phút | 54 | Thường | Phóng 7 cầu thường |
+| 398 | 90.15 | T5 bộ binh trọn bộ 27x22 | Bản không cần sợi lượng tử | Mega Factory | Giữ nguyên | 27x22 | 600/giây | 141 | Thường | Lính 1 cầu thường |
+| 399 | 90.16 | T5 máy bay trọn bộ 27x22 | Bản không cần sợi lượng tử | Mega Factory | Giữ nguyên | 27x22 | 600/giây | 141 | Thường | Lính 2 cầu thường |
+| 400 | 90.17 | Phóng 16 bệ có vòm, 1 kho chạm core 29x23 | Bản không cần sợi lượng tử | Mega Factory | Đã sửa ở 2.71 đến 2.73 | 29x23 | 7.000/phút | 114 | Thường | Phóng 8 cầu thường |
+| 401 | 90.18 | Điện, 8 vi sai, quân chở hàng, có tường 15x18 | Bản không cần sợi lượng tử | Industrial | Giữ nguyên | 15x18 | 10.000/giây | 140 | Thường | Điện 11 cầu thường |

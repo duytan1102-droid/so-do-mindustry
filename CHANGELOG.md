@@ -1,5 +1,15 @@
 # Lịch sử cập nhật NDT
 
+### Mới trong bản 3.1.0
+
+- **Nhóm 80, Khu liên hợp nối sẵn:** đặt một lần là có cả chuỗi từ nguyên liệu tới bệ phóng, tự làm dầu trên cát, không cần sát core.
+  - **80.01 Khối phóng 4 bệ** (13x22): gắn vào sau bất kỳ mỏ hay nhà máy nào, phóng 2.000 hàng/phút.
+  - **80.02 Khu khoan nổ và 4 bệ** (16x34): từ quặng ra thẳng bệ phóng, 2.000 hàng/phút.
+  - **80.03 Khu silicon trên cát và 4 bệ** (15x47): chỉ cần đưa chì 560/phút, phóng 2.000 silicon/phút.
+- **Sửa thiếu điện ở 28.04 và 50.25:** trong 28.04 có 2 máy khoan và 1 máy chiết nước, trong 50.25 có 1 máy vá chưa được nối vào lưới. Dàn đã xây thì bấm nút điện rồi bấm máy chưa nối.
+- **11.02 và 11.05:** lò đốt hàng dư nối thẳng vào nút điện lớn, không còn phụ thuộc tấm nhựa cạnh bệ.
+- Đã soát lưới điện của cả gói bằng lõi game.
+
 ### Mới trong bản 3.0.0
 
 - **Xếp lại và đặt tên lại toàn bộ:** mỗi sơ đồ có số dạng nhóm.thứ tự, ví dụ 20.05; nhỏ đứng trước, xa core đứng sau. Mọi số nhắc trong hướng dẫn và bảng chữ đã đổi theo. Tra số cũ ở `tai-lieu/tra-so-cu.md`. Dàn đã xây trên map không bị ảnh hưởng.
