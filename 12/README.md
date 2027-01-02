@@ -52,7 +52,7 @@
 
 ![12.13](12.13.png)
 
-## 12.14 Trạm ở core cho số 27.17 9x4
+## 12.14 Trạm ở core cho số 27.17, chạm core 1 ô 7x6
 
 ![12.14](12.14.png)
 
@@ -68,11 +68,11 @@
 
 ![12.17](12.17.png)
 
-## 12.18 Trạm gửi dọc, rộng 3 ô 3x11
+## 12.18 Trạm gửi dọc, rộng 3 ô, chạm core 1 ô 3x14
 
 ![12.18](12.18.png)
 
-## 12.19 Trạm gửi chân 2 ô ở góc 7x8
+## 12.19 Trạm gửi nhỏ, chạm core 1 ô 7x10
 
 ![12.19](12.19.png)
 
@@ -84,7 +84,7 @@
 
 ![12.21](12.21.png)
 
-## 12.22 Trạm gửi chân 3 ô ở góc, đứng cách core 5x14
+## 12.22 Trạm gửi đứng cách core, chạm core 1 ô 5x17
 
 ![12.22](12.22.png)
 
@@ -92,7 +92,7 @@
 
 ![12.23](12.23.png)
 
-## 12.24 Trạm gửi chân 5 ô ở góc, đứng cách core 8x14
+## 12.24 Trạm gửi 2 máy, đứng cách core, chạm core 1 ô 8x17
 
 ![12.24](12.24.png)
 
