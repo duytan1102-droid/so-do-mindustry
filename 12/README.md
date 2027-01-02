@@ -8,15 +8,15 @@
 
 ![12.02](12.02.png)
 
-## 12.03 Đầu ra core 2 đường, chỉ chọn món đủ hàng 3x5
+## 12.03 Đầu ra core 2 đường, chỉ chạm core 1 ô 3x5
 
 ![12.03](12.03.png)
 
-## 12.04 Đầu ra core 3 đường, chỉ chọn món đủ hàng 4x5
+## 12.04 Đầu ra core 3 đường, chỉ chạm core 1 ô 4x5
 
 ![12.04](12.04.png)
 
-## 12.05 Đầu ra core 3 đường, nối thẳng kho 5x4
+## 12.05 Đầu ra core 3 đường, nối thẳng kho, chạm core 1 ô 6x4
 
 ![12.05](12.05.png)
 
@@ -44,7 +44,7 @@
 
 ![12.11](12.11.png)
 
-## 12.12 Trạm gửi nhiều món bằng băng chuyền 7x3
+## 12.12 Trạm gửi nhiều món, 2 đường, chạm core 1 ô 5x6
 
 ![12.12](12.12.png)
 
@@ -56,11 +56,11 @@
 
 ![12.14](12.14.png)
 
-## 12.15 Trạm gửi 3 đường, không vòm, không điện 8x6
+## 12.15 Trạm gửi 3 đường, không vòm, chạm core 1 ô 8x7
 
 ![12.15](12.15.png)
 
-## 12.16 Trạm gửi nhanh có vòm, 3 băng chuyền 10x6
+## 12.16 Trạm gửi nhanh có vòm, 3 đường, chạm core 1 ô 8x10
 
 ![12.16](12.16.png)
 
@@ -99,4 +99,8 @@
 ## 12.25 Kho lớn, đơn vị bay chở hàng 6x4
 
 ![12.25](12.25.png)
+
+## 12.26 Đầu ra core 3 đường, áp mặt kho dính core 4x5
+
+![12.26](12.26.png)
 
