@@ -27,11 +27,11 @@
 | Phóng 11B | 10.08 | Phóng 4 bệ dùng dầu sẵn, chân 3 ô ở góc 13x22 |
 | Phóng 12 | 12.21 | Trạm gửi lớn, kho ở góc 7x10 |
 | Phóng 12B | 12.23 | Trạm gửi ghép góc core đã kín kho 11x10 |
-| Phóng 12C | 12.19 | Trạm gửi chân 2 ô ở góc 7x8 |
+| Phóng 12C | 12.19 | Trạm gửi nhỏ, chạm core 1 ô 7x10 |
 | Phóng 12D | 12.20 | Trạm gửi chân 1 ô ở góc 7x9 |
-| Phóng 12E | 12.24 | Trạm gửi chân 5 ô ở góc, đứng cách core 8x14 |
-| Phóng 12F | 12.18 | Trạm gửi dọc, rộng 3 ô 3x11 |
-| Phóng 12G | 12.22 | Trạm gửi chân 3 ô ở góc, đứng cách core 5x14 |
+| Phóng 12E | 12.24 | Trạm gửi 2 máy, đứng cách core, chạm core 1 ô 8x17 |
+| Phóng 12F | 12.18 | Trạm gửi dọc, rộng 3 ô, chạm core 1 ô 3x14 |
+| Phóng 12G | 12.22 | Trạm gửi đứng cách core, chạm core 1 ô 5x17 |
 | Phóng 13 | 11.10 | Phóng 16 bệ có vòm 29x29 |
 | Phóng 14 | 11.07 | Phóng 8 bệ có vòm 27x15 |
 | Phóng 15 | 11.01 | Phóng 4 bệ có vòm 11x12 |
@@ -337,7 +337,7 @@
 | Sản xuất 149 | 25.20 | Hợp kim 4 lò, wireless, đặt đâu cũng được 6x8 |
 | Sản xuất 150 | 20.34 | Silicon cực lớn trên cát, xa core, băng chuyền 25x24 |
 | Sản xuất 151 | 27.17 | Chất nổ lớn trên cát, xa core, băng chuyền 29x16 |
-| Sản xuất 151B | 12.14 | Trạm ở core cho số 27.17 9x4 |
+| Sản xuất 151B | 12.14 | Trạm ở core cho số 27.17, chạm core 1 ô 7x6 |
 | Điện 1 | 30.05 | Điện, 8 máy phát vi sai dính core 11x19 |
 | Điện 1 cầu thường | 90.10 | Điện, 8 máy phát vi sai dính core 12x21 |
 | Điện 5 | 30.22 | Chống nổ cho lò thori 3x2 |

@@ -1,5 +1,12 @@
 # Lịch sử cập nhật NDT
 
+### Mới trong bản 3.3.0
+
+- **Nốt các trạm còn lại, mỗi trạm chỉ chạm core 1 ô, tốc độ không giảm:** 12.14 (trước 9 ô), 12.18 (3), 12.19 (2), 12.22 (3), 12.24 (5). 12.14 không cần quân bay nữa.
+- **42.03 Tàu cấp 4 Sei** (13x16): 5 chiếc trong 5 phút; đổi xưởng sang Retusa thì ra Aegires.
+- **42.04 Tàu cấp 5 Omura có vòm** (20x26): 4 chiếc trong 10 phút; đổi xưởng sang Retusa thì ra Navanax.
+- Hai dàn tàu đặt trên nước nông, dùng máy bơm quay thay máy chiết nước: dàn cấp 4 còn 2 bơm thay 9 máy chiết, dàn cấp 5 còn 10 thay 31, điện giảm khoảng một nửa so với dàn cấp 5 trên cạn.
+
 ### Mới trong bản 3.2.0
 
 **Trạm gửi chỉ chạm core 1 ô.** Mỗi trạm có một kho treo ở góc core; kho chạm core dùng chung hàng với core nên các ô dỡ quây quanh kho, không cần chạm core nữa.

@@ -427,12 +427,13 @@
 12.13,"12.13 Đầu chống kẹt 3 đường, cho kho xa core 7x4",overflow-gate,3
 12.13,"12.13 Đầu chống kẹt 3 đường, cho kho xa core 7x4",bridge-conveyor,2
 12.13,"12.13 Đầu chống kẹt 3 đường, cho kho xa core 7x4",titanium-conveyor,2
-12.14,12.14 Trạm ở core cho số 27.17 9x4,titanium-conveyor,12
-12.14,12.14 Trạm ở core cho số 27.17 9x4,plastanium-conveyor,10
-12.14,12.14 Trạm ở core cho số 27.17 9x4,unloader,8
-12.14,12.14 Trạm ở core cho số 27.17 9x4,switch,1
-12.14,12.14 Trạm ở core cho số 27.17 9x4,message,1
-12.14,12.14 Trạm ở core cho số 27.17 9x4,micro-processor,1
+12.14,"12.14 Trạm ở core cho số 27.17, chạm core 1 ô 7x6",plastanium-conveyor,14
+12.14,"12.14 Trạm ở core cho số 27.17, chạm core 1 ô 7x6",titanium-conveyor,7
+12.14,"12.14 Trạm ở core cho số 27.17, chạm core 1 ô 7x6",unloader,6
+12.14,"12.14 Trạm ở core cho số 27.17, chạm core 1 ô 7x6",vault,1
+12.14,"12.14 Trạm ở core cho số 27.17, chạm core 1 ô 7x6",switch,1
+12.14,"12.14 Trạm ở core cho số 27.17, chạm core 1 ô 7x6",message,1
+12.14,"12.14 Trạm ở core cho số 27.17, chạm core 1 ô 7x6",micro-processor,1
 12.15,"12.15 Trạm gửi 3 đường, không vòm, chạm core 1 ô 8x7",plastanium-conveyor,22
 12.15,"12.15 Trạm gửi 3 đường, không vòm, chạm core 1 ô 8x7",unloader,6
 12.15,"12.15 Trạm gửi 3 đường, không vòm, chạm core 1 ô 8x7",sorter,4
@@ -457,24 +458,26 @@
 12.17,"12.17 Trạm nhận ở core, kho ở góc 6x4",mass-driver,1
 12.17,"12.17 Trạm nhận ở core, kho ở góc 6x4",power-node,1
 12.17,"12.17 Trạm nhận ở core, kho ở góc 6x4",message,1
-12.18,"12.18 Trạm gửi dọc, rộng 3 ô 3x11",unloader,2
-12.18,"12.18 Trạm gửi dọc, rộng 3 ô 3x11",phase-conveyor,2
-12.18,"12.18 Trạm gửi dọc, rộng 3 ô 3x11",message,2
-12.18,"12.18 Trạm gửi dọc, rộng 3 ô 3x11",switch,2
-12.18,"12.18 Trạm gửi dọc, rộng 3 ô 3x11",overdrive-dome,1
-12.18,"12.18 Trạm gửi dọc, rộng 3 ô 3x11",mass-driver,1
-12.18,"12.18 Trạm gửi dọc, rộng 3 ô 3x11",sorter,1
-12.18,"12.18 Trạm gửi dọc, rộng 3 ô 3x11",power-node,1
-12.18,"12.18 Trạm gửi dọc, rộng 3 ô 3x11",logic-processor,1
-12.19,12.19 Trạm gửi chân 2 ô ở góc 7x8,titanium-conveyor,4
-12.19,12.19 Trạm gửi chân 2 ô ở góc 7x8,unloader,3
-12.19,12.19 Trạm gửi chân 2 ô ở góc 7x8,switch,2
-12.19,12.19 Trạm gửi chân 2 ô ở góc 7x8,message,2
-12.19,12.19 Trạm gửi chân 2 ô ở góc 7x8,mass-driver,1
-12.19,12.19 Trạm gửi chân 2 ô ở góc 7x8,overdrive-dome,1
-12.19,12.19 Trạm gửi chân 2 ô ở góc 7x8,sorter,1
-12.19,12.19 Trạm gửi chân 2 ô ở góc 7x8,power-node,1
-12.19,12.19 Trạm gửi chân 2 ô ở góc 7x8,logic-processor,1
+12.18,"12.18 Trạm gửi dọc, rộng 3 ô, chạm core 1 ô 3x14",unloader,2
+12.18,"12.18 Trạm gửi dọc, rộng 3 ô, chạm core 1 ô 3x14",phase-conveyor,2
+12.18,"12.18 Trạm gửi dọc, rộng 3 ô, chạm core 1 ô 3x14",message,2
+12.18,"12.18 Trạm gửi dọc, rộng 3 ô, chạm core 1 ô 3x14",switch,2
+12.18,"12.18 Trạm gửi dọc, rộng 3 ô, chạm core 1 ô 3x14",overdrive-dome,1
+12.18,"12.18 Trạm gửi dọc, rộng 3 ô, chạm core 1 ô 3x14",mass-driver,1
+12.18,"12.18 Trạm gửi dọc, rộng 3 ô, chạm core 1 ô 3x14",sorter,1
+12.18,"12.18 Trạm gửi dọc, rộng 3 ô, chạm core 1 ô 3x14",power-node,1
+12.18,"12.18 Trạm gửi dọc, rộng 3 ô, chạm core 1 ô 3x14",logic-processor,1
+12.18,"12.18 Trạm gửi dọc, rộng 3 ô, chạm core 1 ô 3x14",vault,1
+12.19,"12.19 Trạm gửi nhỏ, chạm core 1 ô 7x10",titanium-conveyor,4
+12.19,"12.19 Trạm gửi nhỏ, chạm core 1 ô 7x10",unloader,3
+12.19,"12.19 Trạm gửi nhỏ, chạm core 1 ô 7x10",switch,2
+12.19,"12.19 Trạm gửi nhỏ, chạm core 1 ô 7x10",message,2
+12.19,"12.19 Trạm gửi nhỏ, chạm core 1 ô 7x10",mass-driver,1
+12.19,"12.19 Trạm gửi nhỏ, chạm core 1 ô 7x10",overdrive-dome,1
+12.19,"12.19 Trạm gửi nhỏ, chạm core 1 ô 7x10",sorter,1
+12.19,"12.19 Trạm gửi nhỏ, chạm core 1 ô 7x10",power-node,1
+12.19,"12.19 Trạm gửi nhỏ, chạm core 1 ô 7x10",logic-processor,1
+12.19,"12.19 Trạm gửi nhỏ, chạm core 1 ô 7x10",container,1
 12.20,12.20 Trạm gửi chân 1 ô ở góc 7x9,phase-conveyor,2
 12.20,12.20 Trạm gửi chân 1 ô ở góc 7x9,unloader,2
 12.20,12.20 Trạm gửi chân 1 ô ở góc 7x9,switch,2
@@ -494,15 +497,16 @@
 12.21,"12.21 Trạm gửi lớn, kho ở góc 7x10",sorter,1
 12.21,"12.21 Trạm gửi lớn, kho ở góc 7x10",power-node,1
 12.21,"12.21 Trạm gửi lớn, kho ở góc 7x10",micro-processor,1
-12.22,"12.22 Trạm gửi chân 3 ô ở góc, đứng cách core 5x14",unloader,2
-12.22,"12.22 Trạm gửi chân 3 ô ở góc, đứng cách core 5x14",phase-conveyor,2
-12.22,"12.22 Trạm gửi chân 3 ô ở góc, đứng cách core 5x14",message,2
-12.22,"12.22 Trạm gửi chân 3 ô ở góc, đứng cách core 5x14",switch,2
-12.22,"12.22 Trạm gửi chân 3 ô ở góc, đứng cách core 5x14",mass-driver,1
-12.22,"12.22 Trạm gửi chân 3 ô ở góc, đứng cách core 5x14",overdrive-dome,1
-12.22,"12.22 Trạm gửi chân 3 ô ở góc, đứng cách core 5x14",sorter,1
-12.22,"12.22 Trạm gửi chân 3 ô ở góc, đứng cách core 5x14",power-node-large,1
-12.22,"12.22 Trạm gửi chân 3 ô ở góc, đứng cách core 5x14",logic-processor,1
+12.22,"12.22 Trạm gửi đứng cách core, chạm core 1 ô 5x17",unloader,2
+12.22,"12.22 Trạm gửi đứng cách core, chạm core 1 ô 5x17",phase-conveyor,2
+12.22,"12.22 Trạm gửi đứng cách core, chạm core 1 ô 5x17",message,2
+12.22,"12.22 Trạm gửi đứng cách core, chạm core 1 ô 5x17",switch,2
+12.22,"12.22 Trạm gửi đứng cách core, chạm core 1 ô 5x17",mass-driver,1
+12.22,"12.22 Trạm gửi đứng cách core, chạm core 1 ô 5x17",overdrive-dome,1
+12.22,"12.22 Trạm gửi đứng cách core, chạm core 1 ô 5x17",sorter,1
+12.22,"12.22 Trạm gửi đứng cách core, chạm core 1 ô 5x17",power-node-large,1
+12.22,"12.22 Trạm gửi đứng cách core, chạm core 1 ô 5x17",logic-processor,1
+12.22,"12.22 Trạm gửi đứng cách core, chạm core 1 ô 5x17",vault,1
 12.23,12.23 Trạm gửi ghép góc core đã kín kho 11x10,unloader,8
 12.23,12.23 Trạm gửi ghép góc core đã kín kho 11x10,mass-driver,3
 12.23,12.23 Trạm gửi ghép góc core đã kín kho 11x10,vault,2
@@ -514,15 +518,17 @@
 12.23,12.23 Trạm gửi ghép góc core đã kín kho 11x10,sorter,1
 12.23,12.23 Trạm gửi ghép góc core đã kín kho 11x10,logic-processor,1
 12.23,12.23 Trạm gửi ghép góc core đã kín kho 11x10,power-node,1
-12.24,"12.24 Trạm gửi chân 5 ô ở góc, đứng cách core 8x14",phase-conveyor,4
-12.24,"12.24 Trạm gửi chân 5 ô ở góc, đứng cách core 8x14",unloader,3
-12.24,"12.24 Trạm gửi chân 5 ô ở góc, đứng cách core 8x14",mass-driver,2
-12.24,"12.24 Trạm gửi chân 5 ô ở góc, đứng cách core 8x14",switch,2
-12.24,"12.24 Trạm gửi chân 5 ô ở góc, đứng cách core 8x14",message,2
-12.24,"12.24 Trạm gửi chân 5 ô ở góc, đứng cách core 8x14",overdrive-dome,1
-12.24,"12.24 Trạm gửi chân 5 ô ở góc, đứng cách core 8x14",sorter,1
-12.24,"12.24 Trạm gửi chân 5 ô ở góc, đứng cách core 8x14",power-node-large,1
-12.24,"12.24 Trạm gửi chân 5 ô ở góc, đứng cách core 8x14",logic-processor,1
+12.24,"12.24 Trạm gửi 2 máy, đứng cách core, chạm core 1 ô 8x17",phase-conveyor,4
+12.24,"12.24 Trạm gửi 2 máy, đứng cách core, chạm core 1 ô 8x17",unloader,3
+12.24,"12.24 Trạm gửi 2 máy, đứng cách core, chạm core 1 ô 8x17",mass-driver,2
+12.24,"12.24 Trạm gửi 2 máy, đứng cách core, chạm core 1 ô 8x17",switch,2
+12.24,"12.24 Trạm gửi 2 máy, đứng cách core, chạm core 1 ô 8x17",message,2
+12.24,"12.24 Trạm gửi 2 máy, đứng cách core, chạm core 1 ô 8x17",overdrive-dome,1
+12.24,"12.24 Trạm gửi 2 máy, đứng cách core, chạm core 1 ô 8x17",sorter,1
+12.24,"12.24 Trạm gửi 2 máy, đứng cách core, chạm core 1 ô 8x17",power-node-large,1
+12.24,"12.24 Trạm gửi 2 máy, đứng cách core, chạm core 1 ô 8x17",logic-processor,1
+12.24,"12.24 Trạm gửi 2 máy, đứng cách core, chạm core 1 ô 8x17",vault,1
+12.24,"12.24 Trạm gửi 2 máy, đứng cách core, chạm core 1 ô 8x17",titanium-conveyor,1
 12.25,"12.25 Kho lớn, đơn vị bay chở hàng 6x4",message,7
 12.25,"12.25 Kho lớn, đơn vị bay chở hàng 6x4",sorter,2
 12.25,"12.25 Kho lớn, đơn vị bay chở hàng 6x4",switch,2
@@ -3805,6 +3811,51 @@
 42.02,"42.02 Tàu T3 Bryde có vòm, đặt trên nước 9x11",additive-reconstructor,1
 42.02,"42.02 Tàu T3 Bryde có vòm, đặt trên nước 9x11",sorter,1
 42.02,"42.02 Tàu T3 Bryde có vòm, đặt trên nước 9x11",micro-processor,1
+42.03,"42.03 Tàu cấp 4 Sei, đặt trên nước 13x16",bridge-conduit,12
+42.03,"42.03 Tàu cấp 4 Sei, đặt trên nước 13x16",unloader,8
+42.03,"42.03 Tàu cấp 4 Sei, đặt trên nước 13x16",cryofluid-mixer,5
+42.03,"42.03 Tàu cấp 4 Sei, đặt trên nước 13x16",bridge-conveyor,2
+42.03,"42.03 Tàu cấp 4 Sei, đặt trên nước 13x16",micro-processor,2
+42.03,"42.03 Tàu cấp 4 Sei, đặt trên nước 13x16",rotary-pump,2
+42.03,"42.03 Tàu cấp 4 Sei, đặt trên nước 13x16",power-node,2
+42.03,"42.03 Tàu cấp 4 Sei, đặt trên nước 13x16",message,2
+42.03,"42.03 Tàu cấp 4 Sei, đặt trên nước 13x16",vault,1
+42.03,"42.03 Tàu cấp 4 Sei, đặt trên nước 13x16",junction,1
+42.03,"42.03 Tàu cấp 4 Sei, đặt trên nước 13x16",additive-reconstructor,1
+42.03,"42.03 Tàu cấp 4 Sei, đặt trên nước 13x16",incinerator,1
+42.03,"42.03 Tàu cấp 4 Sei, đặt trên nước 13x16",pulse-conduit,1
+42.03,"42.03 Tàu cấp 4 Sei, đặt trên nước 13x16",naval-factory,1
+42.03,"42.03 Tàu cấp 4 Sei, đặt trên nước 13x16",underflow-gate,1
+42.03,"42.03 Tàu cấp 4 Sei, đặt trên nước 13x16",overdrive-projector,1
+42.03,"42.03 Tàu cấp 4 Sei, đặt trên nước 13x16",inverted-sorter,1
+42.03,"42.03 Tàu cấp 4 Sei, đặt trên nước 13x16",multiplicative-reconstructor,1
+42.03,"42.03 Tàu cấp 4 Sei, đặt trên nước 13x16",exponential-reconstructor,1
+42.03,"42.03 Tàu cấp 4 Sei, đặt trên nước 13x16",switch,1
+42.03,"42.03 Tàu cấp 4 Sei, đặt trên nước 13x16",logic-processor,1
+42.04,"42.04 Tàu cấp 5 Omura có vòm, đặt trên nước 20x26",unloader,22
+42.04,"42.04 Tàu cấp 5 Omura có vòm, đặt trên nước 20x26",cryofluid-mixer,17
+42.04,"42.04 Tàu cấp 5 Omura có vòm, đặt trên nước 20x26",power-node,13
+42.04,"42.04 Tàu cấp 5 Omura có vòm, đặt trên nước 20x26",inverted-sorter,10
+42.04,"42.04 Tàu cấp 5 Omura có vòm, đặt trên nước 20x26",rotary-pump,10
+42.04,"42.04 Tàu cấp 5 Omura có vòm, đặt trên nước 20x26",phase-conduit,9
+42.04,"42.04 Tàu cấp 5 Omura có vòm, đặt trên nước 20x26",bridge-conduit,8
+42.04,"42.04 Tàu cấp 5 Omura có vòm, đặt trên nước 20x26",phase-conveyor,6
+42.04,"42.04 Tàu cấp 5 Omura có vòm, đặt trên nước 20x26",bridge-conveyor,4
+42.04,"42.04 Tàu cấp 5 Omura có vòm, đặt trên nước 20x26",sorter,3
+42.04,"42.04 Tàu cấp 5 Omura có vòm, đặt trên nước 20x26",message,2
+42.04,"42.04 Tàu cấp 5 Omura có vòm, đặt trên nước 20x26",underflow-gate,2
+42.04,"42.04 Tàu cấp 5 Omura có vòm, đặt trên nước 20x26",conduit,2
+42.04,"42.04 Tàu cấp 5 Omura có vòm, đặt trên nước 20x26",vault,1
+42.04,"42.04 Tàu cấp 5 Omura có vòm, đặt trên nước 20x26",tetrative-reconstructor,1
+42.04,"42.04 Tàu cấp 5 Omura có vòm, đặt trên nước 20x26",overdrive-dome,1
+42.04,"42.04 Tàu cấp 5 Omura có vòm, đặt trên nước 20x26",naval-factory,1
+42.04,"42.04 Tàu cấp 5 Omura có vòm, đặt trên nước 20x26",router,1
+42.04,"42.04 Tàu cấp 5 Omura có vòm, đặt trên nước 20x26",additive-reconstructor,1
+42.04,"42.04 Tàu cấp 5 Omura có vòm, đặt trên nước 20x26",exponential-reconstructor,1
+42.04,"42.04 Tàu cấp 5 Omura có vòm, đặt trên nước 20x26",multiplicative-reconstructor,1
+42.04,"42.04 Tàu cấp 5 Omura có vòm, đặt trên nước 20x26",liquid-junction,1
+42.04,"42.04 Tàu cấp 5 Omura có vòm, đặt trên nước 20x26",switch,1
+42.04,"42.04 Tàu cấp 5 Omura có vòm, đặt trên nước 20x26",logic-processor,1
 43.01,43.01 T4 lấy hàng từ core 13x18,bridge-conduit,14
 43.01,43.01 T4 lấy hàng từ core 13x18,water-extractor,9
 43.01,43.01 T4 lấy hàng từ core 13x18,unloader,8

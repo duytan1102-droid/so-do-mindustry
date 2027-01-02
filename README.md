@@ -1,6 +1,6 @@
 # NDT
 
-402 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 3.2.0.
+404 sơ đồ cho chiến dịch Serpulo, hướng dẫn tiếng Việt nằm trong từng sơ đồ. Bản 3.3.0.
 
 ## Cài và cập nhật
 
@@ -88,30 +88,30 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 |---|---|---|
 | 12.01 Ô báo kho xa đầy, có chọn kênh 1x2 |  | Nông Duy Tân |
 | 12.02 Đầu ra core 1 đường, chỉ chọn món đủ hàng 2x5 | 530/phút | Nông Duy Tân |
-| 12.03 Đầu ra core 2 đường, chỉ chạm core 1 ô 3x5 **(mới)** | 1.100/phút | Nông Duy Tân |
-| 12.04 Đầu ra core 3 đường, chỉ chạm core 1 ô 4x5 **(mới)** | 1.650/phút | Nông Duy Tân |
-| 12.05 Đầu ra core 3 đường, nối thẳng kho, chạm core 1 ô 6x4 **(mới)** | 1.650/phút | Nông Duy Tân |
+| 12.03 Đầu ra core 2 đường, chỉ chạm core 1 ô 3x5 | 1.100/phút | Nông Duy Tân |
+| 12.04 Đầu ra core 3 đường, chỉ chạm core 1 ô 4x5 | 1.650/phút | Nông Duy Tân |
+| 12.05 Đầu ra core 3 đường, nối thẳng kho, chạm core 1 ô 6x4 | 1.650/phút | Nông Duy Tân |
 | 12.06 Cửa kho tự đốt hàng dư, 1 đường nhựa 2x2 | 2.100/phút | Nông Duy Tân |
 | 12.07 Cửa kho tự đốt hàng dư, hàng từ mỏ tới 3x2 | 4.100/phút | Nông Duy Tân |
 | 12.08 Cửa kho tự đốt hàng dư, 2 đường titan 3x2 | 1.300/phút | Nông Duy Tân |
 | 12.09 Cửa kho tự đốt hàng dư, 3 đường nhựa 3x3 | 4.200/phút | Nông Duy Tân |
 | 12.10 Đầu chống kẹt băng chuyền, cho kho xa core 5x3 |  | Nông Duy Tân |
 | 12.11 Kho chia 9 món, 9 đầu ra 5x4 |  | Nông Duy Tân |
-| 12.12 Trạm gửi nhiều món, 2 đường, chạm core 1 ô 5x6 **(mới)** | 1.280/phút | Nông Duy Tân |
+| 12.12 Trạm gửi nhiều món, 2 đường, chạm core 1 ô 5x6 | 1.280/phút | Nông Duy Tân |
 | 12.13 Đầu chống kẹt 3 đường, cho kho xa core 7x4 |  | Nông Duy Tân |
-| 12.14 Trạm ở core cho số 27.17 9x4 |  | Nông Duy Tân |
-| 12.15 Trạm gửi 3 đường, không vòm, chạm core 1 ô 8x7 **(mới)** | 3.260/phút | Nông Duy Tân |
-| 12.16 Trạm gửi nhanh có vòm, 3 đường, chạm core 1 ô 8x10 **(mới)** | 7.800/phút | Nông Duy Tân |
+| 12.14 Trạm ở core cho số 27.17, chạm core 1 ô 7x6 **(mới)** |  | Nông Duy Tân |
+| 12.15 Trạm gửi 3 đường, không vòm, chạm core 1 ô 8x7 | 3.260/phút | Nông Duy Tân |
+| 12.16 Trạm gửi nhanh có vòm, 3 đường, chạm core 1 ô 8x10 | 7.800/phút | Nông Duy Tân |
 | 12.17 Trạm nhận ở core, kho ở góc 6x4 | 3.600/phút | Nông Duy Tân |
-| 12.18 Trạm gửi dọc, rộng 3 ô 3x11 | 1.900/phút | Nông Duy Tân |
-| 12.19 Trạm gửi chân 2 ô ở góc 7x8 | 1.600/phút | Nông Duy Tân |
+| 12.18 Trạm gửi dọc, rộng 3 ô, chạm core 1 ô 3x14 **(mới)** | 1.900/phút | Nông Duy Tân |
+| 12.19 Trạm gửi nhỏ, chạm core 1 ô 7x10 **(mới)** | 1.600/phút | Nông Duy Tân |
 | 12.20 Trạm gửi chân 1 ô ở góc 7x9 | 900/phút | Nông Duy Tân |
 | 12.21 Trạm gửi lớn, kho ở góc 7x10 | 5.100/phút | Nông Duy Tân |
-| 12.22 Trạm gửi chân 3 ô ở góc, đứng cách core 5x14 | 1.950/phút | Nông Duy Tân |
+| 12.22 Trạm gửi đứng cách core, chạm core 1 ô 5x17 **(mới)** | 1.950/phút | Nông Duy Tân |
 | 12.23 Trạm gửi ghép góc core đã kín kho 11x10 |  | Nông Duy Tân |
-| 12.24 Trạm gửi chân 5 ô ở góc, đứng cách core 8x14 | 3.200/phút | Nông Duy Tân |
+| 12.24 Trạm gửi 2 máy, đứng cách core, chạm core 1 ô 8x17 **(mới)** | 3.200/phút | Nông Duy Tân |
 | 12.25 Kho lớn, đơn vị bay chở hàng 6x4 |  | Nông Duy Tân |
-| 12.26 Đầu ra core 3 đường, áp mặt kho dính core 4x5 **(mới)** | 1.550/phút | Nông Duy Tân |
+| 12.26 Đầu ra core 3 đường, áp mặt kho dính core 4x5 | 1.550/phút | Nông Duy Tân |
 
 ### 13 Bãi đáp
 
@@ -278,7 +278,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 25.17 Hợp kim 14 lò có vòm 15x16 | 1.600/phút | Sưu tầm |
 | 25.18 Hợp kim 25 lò có vòm 25x20 | 2.900/phút | Sưu tầm |
 | 25.19 Hợp kim nhỡ trên cát, xa core 18x16 | 290/phút | Sưu tầm |
-| 25.20 Hợp kim 4 lò, wireless, đặt đâu cũng được 6x8 | 180/phút | Sưu tầm |
+| 25.20 Hợp kim 4 lò, wireless, đặt đâu cũng được 6x8 | 180/phút | Cải tiến: Nông Duy Tân |
 | 25.21 Hợp kim nhỡ trên cát, wireless 11x14 | 230/phút | Sưu tầm |
 
 ### 26 Nhiệt thạch
@@ -315,12 +315,12 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 27.09 Chất nổ tự túc trên cát thường 13x16 | 270/phút | Sưu tầm |
 | 27.10 Chất nổ cỡ lớn 900 mỗi phút 25x9 | 890/phút | Nông Duy Tân |
 | 27.11 Chất nổ 8 máy, bản nhỏ bằng nửa 16x20 | 890/phút | Cải tiến: Nông Duy Tân |
-| 27.12 Chất nổ lớn trên cát, cần chì, không kho 29x16 | 890/phút | Sưu tầm |
+| 27.12 Chất nổ lớn trên cát, cần chì, không kho 29x16 | 890/phút | Cải tiến: Nông Duy Tân |
 | 27.13 Chất nổ 16 máy, tự trồng bào tử, đặt giữa core 29x20 | 1.780/phút | Cải tiến: Nông Duy Tân |
-| 27.14 Chất nổ cực lớn trên cát, cần chì, không kho 30x32 | 1.780/phút | Sưu tầm |
+| 27.14 Chất nổ cực lớn trên cát, cần chì, không kho 30x32 | 1.780/phút | Cải tiến: Nông Duy Tân |
 | 27.15 Chất nổ nhỡ trên cát, xa core 16x16 | 260/phút | Sưu tầm |
 | 27.16 Chất nổ lớn trên cát, xa core 29x16 | 540/phút | Sưu tầm |
-| 27.17 Chất nổ lớn trên cát, xa core, băng chuyền 29x16 | 890/phút | Sưu tầm |
+| 27.17 Chất nổ lớn trên cát, xa core, băng chuyền 29x16 | 890/phút | Cải tiến: Nông Duy Tân |
 | 27.18 Chất nổ nhỡ trên cát, wireless 15x16 | 260/phút | Sưu tầm |
 | 27.19 Chất nổ lớn trên cát, wireless 27x16 | 480/phút | Sưu tầm |
 
@@ -392,11 +392,11 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 | 30.14 Lò đốt 7 máy dính core 7x2 | 420/giây | Nông Duy Tân |
 | 30.15 Điện, 10 máy hơi nước tự túc 12x12 | 4.950/giây | Sưu tầm |
 | 30.16 Điện, 40 máy hơi nước tự túc 25x24 | 13.200/giây | Sưu tầm |
-| 30.17 Ruộng bào tử phát điện, rất nhỏ 5x13 | 2.200/giây | Sưu tầm |
-| 30.18 Ruộng bào tử phát điện, vừa 10x13 | 6.500/giây | Sưu tầm |
-| 30.19 Ruộng bào tử phát điện, dải hẹp 6x22 | 4.000/giây | Sưu tầm |
-| 30.20 Ruộng bào tử phát điện, siêu lớn 20x13 | 13.100/giây | Sưu tầm |
-| 30.21 Ruộng bào tử phát điện, lớn 12x23 | 8.400/giây | Sưu tầm |
+| 30.17 Ruộng bào tử phát điện, rất nhỏ 5x13 | 2.200/giây | Cải tiến: Nông Duy Tân |
+| 30.18 Ruộng bào tử phát điện, vừa 10x13 | 6.500/giây | Cải tiến: Nông Duy Tân |
+| 30.19 Ruộng bào tử phát điện, dải hẹp 6x22 | 4.000/giây | Cải tiến: Nông Duy Tân |
+| 30.20 Ruộng bào tử phát điện, siêu lớn 20x13 | 13.100/giây | Cải tiến: Nông Duy Tân |
+| 30.21 Ruộng bào tử phát điện, lớn 12x23 | 8.400/giây | Cải tiến: Nông Duy Tân |
 | 30.22 Chống nổ cho lò thori 3x2 |  | Nông Duy Tân |
 | 30.23 Điện, 2 lò thori, tự chống nổ 8x5 | 1.800/giây | Nông Duy Tân |
 | 30.24 Điện, 1 lò có vòm, bản gọn, có hòa lưới 14x11 | 14.000/giây | Nông Duy Tân |
@@ -460,8 +460,10 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 
 | Sơ đồ | Công suất | Nguồn |
 |---|---|---|
-| 42.01 Tàu T2 Minke, đặt trên nước 10x7 |  | Sưu tầm |
-| 42.02 Tàu T3 Bryde có vòm, đặt trên nước 9x11 |  | Sưu tầm |
+| 42.01 Tàu T2 Minke, đặt trên nước 10x7 |  | Cải tiến: Nông Duy Tân |
+| 42.02 Tàu T3 Bryde có vòm, đặt trên nước 9x11 |  | Cải tiến: Nông Duy Tân |
+| 42.03 Tàu cấp 4 Sei, đặt trên nước 13x16 **(mới)** |  | Cải tiến: Nông Duy Tân |
+| 42.04 Tàu cấp 5 Omura có vòm, đặt trên nước 20x26 **(mới)** | 1.300/phút | Cải tiến: Nông Duy Tân |
 
 ### 43 Quân cấp 3 đến 5
 
@@ -544,7 +546,7 @@ Sơ đồ ghi Sưu tầm là của cộng đồng, do Nông Duy Tân tuyển ch�
 |---|---|---|
 | 80.01 Khối phóng 4 bệ, tự làm dầu trên cát 13x22 **(mới)** | 2.000/phút | Nông Duy Tân |
 | 80.02 Khu khoan nổ và 4 bệ phóng 16x34 **(mới)** | 2.000/phút | Nông Duy Tân |
-| 80.03 Khu silicon trên cát và 4 bệ phóng 15x47 **(mới)** | 2.000/phút | Nông Duy Tân |
+| 80.03 Khu silicon trên cát và 4 bệ phóng 15x47 **(mới)** | 2.000/phút | Cải tiến: Nông Duy Tân |
 
 ### 90 Bản không cần sợi lượng tử
 
