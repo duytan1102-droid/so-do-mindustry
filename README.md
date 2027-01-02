@@ -24,4 +24,5 @@ Mỗi bản vẽ ghi số cột, số hàng, hướng băng chuyền và ống, 
 - [50 Phòng thủ](50/README.md)
 - [60 Tiện ích](60/README.md)
 - [70 Core phóng](70/README.md)
+- [80 Khu liên hợp nối sẵn](80/README.md)
 - [90 Bản không cần sợi lượng tử](90/README.md)
